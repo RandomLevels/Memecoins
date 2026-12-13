@@ -4,10 +4,10 @@ import json, os, time, urllib.parse, urllib.request
 
 # --- AYARLAR ---
 MIN_LIQ = 30_000          # likidite ($)
-MIN_AGE_H, MAX_AGE_H = 1, 24
+MIN_AGE_H, MAX_AGE_H = 0.5, 12
 MIN_VOL_H1 = 10_000       # son 1 saat hacim ($)
-TAKE_X, STOP_X = 2.0, 0.65  # 2x hedef, -%35 stop
-TRACK_H = 24              # uyaridan sonra takip suresi
+TAKE_X, STOP_X = 1.3, 0.8  # 2x hedef, -%35 stop
+TRACK_H = 4             # uyaridan sonra takip suresi
 STATE = "state.json"
 
 DEX = "https://api.dexscreener.com"
