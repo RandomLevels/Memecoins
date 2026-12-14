@@ -145,7 +145,24 @@
   "61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump": 1797282891.7047787,
   "5aowA6yU8SWSzUTgukNK4P3MfFwRrUfVmQwdy6P3SwkL": 1797282891.7047787,
   "F38Tj4mdp7h4xPLf6PnCY5mbkFuNRqLb2oG1M6F6pump": 1797282891.7047787,
-  "GBs7gKTfqkFFRpeKSYcmDMHBF6u5hPj8EBGYojr2pump": 1797282891.7047787
+  "GBs7gKTfqkFFRpeKSYcmDMHBF6u5hPj8EBGYojr2pump": 1797282891.7047787,
+  "AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump": 1797287128.1559951,
+  "Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump": 1797287128.1559951,
+  "59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump": 1797287128.1559951,
+  "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": 1797287128.1559951,
+  "6g8Qo7TBjxCyy4tzpPkdMuKo6NbdQWHQ5uwqMqNipump": 1797287128.1559951,
+  "GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm": 1797287128.1559951,
+  "4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump": 1797287128.1559951,
+  "6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump": 1797287128.1559951,
+  "Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump": 1797287128.1559951,
+  "Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu": 1797287128.1559951,
+  "276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX": 1797287128.1559951,
+  "Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw": 1797287128.1559951,
+  "9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump": 1797287128.1559951,
+  "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": 1797287128.1559951,
+  "KYfF2uKEdamWQseoF7FnSq6u2gG2fLtdsVUnLDJpump": 1797287128.1559951,
+  "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1797287128.1559951,
+  "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": 1797287128.1559951
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -251,17 +268,17 @@
    "symbol": "Solchy",
    "time": 1797274411.9758568,
    "entry": 0.0001196,
-   "last_x": 0.95,
+   "last_x": 0.87,
    "max_x": 1.0,
-   "min_x": 0.91,
+   "min_x": 0.87,
    "result": ""
   },
   "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
    "symbol": "BEIGHTS",
    "time": 1797274411.9758568,
    "entry": 0.0002783,
-   "last_x": 1.39,
-   "max_x": 1.42,
+   "last_x": 2.19,
+   "max_x": 2.19,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -269,9 +286,9 @@
    "symbol": "Hamunigiri",
    "time": 1797278574.4200988,
    "entry": 0.0002434,
-   "last_x": 0.27,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.27,
+   "min_x": 0.0,
    "result": "stop"
   }
  }
