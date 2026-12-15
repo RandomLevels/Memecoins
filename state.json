@@ -1,16 +1,5 @@
 {
  "watch": {
-  "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump": 1797332607.1806424,
-  "63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump": 1797332607.1806424,
-  "9KFzHmexurC66AbB5Xupz9kgfpeRmgkTdM7LMoWpump": 1797332607.1806424,
-  "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump": 1797332607.1806424,
-  "HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump": 1797332607.1806424,
-  "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips": 1797332607.1806424,
-  "AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump": 1797332607.1806424,
-  "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": 1797332607.1806424,
-  "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump": 1797332607.1806424,
-  "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1797332607.1806424,
-  "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump": 1797332607.1806424,
   "Ex8HN74ZCk7VvJLBiAHcPkB9peuNGz3z5G6pEwe5pump": 1797337879.2585263,
   "2iSQJnj1TTvorqn6QgixN8bY34garpscrV9ydZxapump": 1797337879.2585263,
   "4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1": 1797337879.2585263,
@@ -139,7 +128,23 @@
   "BP7zZKYzztTTdHymfo6fpYeVSHhNNhr999e87xqMpump": 1797372270.3658605,
   "69PtxdxaN7DdAttdAqkXJt2goCwMnzWLdyG4FLeGpump": 1797372270.3658605,
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797372270.3658605,
-  "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump": 1797372270.3658605
+  "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump": 1797372270.3658605,
+  "HNZSh48Q449CiHvtea7nToWR8aBiBsCxcFYkQD4TnLmi": 1797376735.2920809,
+  "GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump": 1797376735.2920809,
+  "8bQ7KEn57YakeQbqU1R3BELCi2W7NcLoUQpgc6aopump": 1797376735.2920809,
+  "4QH2CJyqv8Tk5DvPcCDhXmvgy6haerNSDpsafRGBpump": 1797376735.2920809,
+  "GSRafbd98Pjtd8eJuQo5i4ntt5RSJjg8X5Duizeapump": 1797376735.2920809,
+  "3vKdARcTT1TFfzfHsFMom3sxUZbs7RQR1Vg7MJPmpump": 1797376735.2920809,
+  "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump": 1797376735.2920809,
+  "3ke3E1CvC4Kwu5L4qFEvkspheBg2rKo6jE2TbdBqpump": 1797376735.2920809,
+  "21LK5mwWJ1hfB2bgJzkxGTWGmiu5EjGn1tyy2rnEpump": 1797376735.2920809,
+  "4Fxos5kxaZW3pJaXjUjnvA5HJrNysFDiqKeR4CBRoach": 1797376735.2920809,
+  "BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump": 1797376735.2920809,
+  "Ge4Xod1e1ppLcQz8A1u6RsLCwGi4KnLEC2SMFx1tpump": 1797376735.2920809,
+  "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797376735.2920809,
+  "74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump": 1797376735.2920809,
+  "Fd2UyMoRrP4McB2f5SUHuhC1oHrMFrjoLi8iSE3Fpump": 1797376735.2920809,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797376735.2920809
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -353,10 +358,28 @@
    "symbol": "DMR",
    "time": 1797368352.5741496,
    "entry": 0.000951,
-   "last_x": 1.53,
+   "last_x": 1.19,
    "max_x": 1.53,
    "min_x": 1.0,
    "result": "hedef"
+  },
+  "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": {
+   "symbol": "BitBalls",
+   "time": 1797376735.2920809,
+   "entry": 0.0003092,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump": {
+   "symbol": "Anthropig",
+   "time": 1797376735.2920809,
+   "entry": 0.0005108,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
