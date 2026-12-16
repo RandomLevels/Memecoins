@@ -1,19 +1,5 @@
 {
  "watch": {
-  "9MFy2FT32zFqb44YuBke33vWCp6GyAbEJXyuaCUfpump": 1797368352.5741496,
-  "5iHaQFPqTEVFPQx84hsqhPEt6XghhfpKSruyELQhpump": 1797368352.5741496,
-  "12uHvNmMiAHa9b4J4Bv2dDb42vcmj2R3CP4WTu2Fpump": 1797368352.5741496,
-  "BZZvZHAduhzQTSR3YszUdPvDS6xR79Uk6ihkPyUyWoX7": 1797368352.5741496,
-  "HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump": 1797368352.5741496,
-  "BwonVvwdfExiJrCMLnoUrBvGpviRUTVRr23oY287pump": 1797368352.5741496,
-  "GkfoFzSLoWqpjq49GKafPfxuRjL1r1zPm6Bg4snupump": 1797368352.5741496,
-  "BB2zevYPyfTwgFxNaW62Gz7u6o57TC3DvSqdssX4iixf": 1797368352.5741496,
-  "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump": 1797368352.5741496,
-  "GDTo46nFeJg1vRPRLVBbsMThQeWygPihQrN7Avfapump": 1797368352.5741496,
-  "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump": 1797368352.5741496,
-  "4mTUKwATpPosogVMo8FU1o2C2CE77n4ShRxDjFUfrpow": 1797368352.5741496,
-  "7DyJbWLQTcE5f9K1KZH3YRz66cBQhV35rdSq2kJxpump": 1797368352.5741496,
-  "7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump": 1797368352.5741496,
   "Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump": 1797372270.3658605,
   "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797372270.3658605,
   "HkahWqk5M8n5rHrZxcpBdDbRvu56UB3eduZXpWSVbMSb": 1797372270.3658605,
@@ -110,7 +96,11 @@
   "yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump": 1797409147.127463,
   "DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump": 1797409147.127463,
   "8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump": 1797409147.127463,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797409147.127463
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797409147.127463,
+  "2GJjz8ywm19g9ZGza1bMwGtcUgnS3CHvrFfBT4enrSwL": 1797412617.4835336,
+  "13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump": 1797412617.4835336,
+  "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz": 1797412617.4835336,
+  "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump": 1797412617.4835336
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -387,18 +377,18 @@
    "symbol": "SONNY",
    "time": 1797405941.5503213,
    "entry": 0.0001671,
-   "last_x": 0.82,
+   "last_x": 0.56,
    "max_x": 1.0,
-   "min_x": 0.82,
-   "result": ""
+   "min_x": 0.56,
+   "result": "stop"
   },
   "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
    "symbol": "Achi",
    "time": 1797409147.127463,
    "entry": 0.0007635,
-   "last_x": 1.0,
+   "last_x": 0.95,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.95,
    "result": ""
   }
  }
