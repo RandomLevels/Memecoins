@@ -88,7 +88,9 @@
   "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump": 1797415616.8607774,
   "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump": 1797415616.8607774,
   "4W1GkTQSZHNuJjGe7YCMM6Z8VuAShb86BaWsur6bpump": 1797415616.8607774,
-  "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump": 1797415616.8607774
+  "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump": 1797415616.8607774,
+  "FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump": 1797418391.8490992,
+  "6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay": 1797418391.8490992
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -374,10 +376,10 @@
    "symbol": "Achi",
    "time": 1797409147.127463,
    "entry": 0.0007635,
-   "last_x": 0.83,
+   "last_x": 0.68,
    "max_x": 1.0,
-   "min_x": 0.83,
-   "result": ""
+   "min_x": 0.68,
+   "result": "stop"
   }
  }
 }
