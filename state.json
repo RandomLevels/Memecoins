@@ -113,7 +113,17 @@
   "Ap7yap32btqyoyqsyo8PyexTTfZ2otGRquRozmerpump": 1797461996.6322138,
   "3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump": 1797461996.6322138,
   "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump": 1797461996.6322138,
-  "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY": 1797461996.6322138
+  "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY": 1797461996.6322138,
+  "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": 1797463671.6768444,
+  "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7": 1797463671.6768444,
+  "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h": 1797463671.6768444,
+  "4yeRc3DJuEwtYnuQpzSfXJLM2gwvaET4Jv8gSioypump": 1797463671.6768444,
+  "3VWnq8UhvSsF3LHKtzGcZqSUUV9PGKDoCuwCBFEkYaja": 1797463671.6768444,
+  "8cMht2kPkhdoeFMuZfkSXFNjU6c5zfqtR2j34wnspump": 1797463671.6768444,
+  "EMZtvq2ADurYbUZVtWzt2DAfUVFAieUM3jnCmat4Vagc": 1797463671.6768444,
+  "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump": 1797463671.6768444,
+  "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump": 1797463671.6768444,
+  "9nVhsvB83dA59bnnSEztNF2X5o92a6zw16CMKBuXpump": 1797463671.6768444
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -408,8 +418,8 @@
    "symbol": "NOAH",
    "time": 1797449995.6580098,
    "entry": 0.0009961,
-   "last_x": 2.8,
-   "max_x": 2.8,
+   "last_x": 3.07,
+   "max_x": 3.07,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -417,7 +427,7 @@
    "symbol": "DOOMSDAY",
    "time": 1797449995.6580098,
    "entry": 0.0002325,
-   "last_x": 0.78,
+   "last_x": 0.89,
    "max_x": 1.26,
    "min_x": 0.78,
    "result": "stop"
@@ -435,25 +445,25 @@
    "symbol": "BEANIE",
    "time": 1797451911.543784,
    "entry": 0.0001691,
-   "last_x": 0.72,
+   "last_x": 0.38,
    "max_x": 1.08,
-   "min_x": 0.71,
+   "min_x": 0.38,
    "result": "stop"
   },
   "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
    "symbol": "ASSTRA",
    "time": 1797454179.4283943,
    "entry": 0.0002203,
-   "last_x": 1.12,
-   "max_x": 1.13,
+   "last_x": 1.32,
+   "max_x": 1.32,
    "min_x": 0.84,
-   "result": ""
+   "result": "hedef"
   },
   "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
    "symbol": "BROKBTC",
    "time": 1797460199.9108758,
    "entry": 0.0008106,
-   "last_x": 0.77,
+   "last_x": 0.91,
    "max_x": 1.0,
    "min_x": 0.77,
    "result": "stop"
@@ -462,10 +472,10 @@
    "symbol": "BrokAgenC",
    "time": 1797461996.6322138,
    "entry": 0.0002328,
-   "last_x": 1.0,
+   "last_x": 0.67,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.67,
+   "result": "stop"
   }
  }
 }
