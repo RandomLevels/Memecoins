@@ -107,7 +107,14 @@
   "EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ": 1797456299.437405,
   "3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray": 1797456299.437405,
   "Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump": 1797456299.437405,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797456299.437405
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797456299.437405,
+  "AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump": 1797458423.3308856,
+  "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797458423.3308856,
+  "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump": 1797458423.3308856,
+  "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": 1797458423.3308856,
+  "tobbUPT1c7o5QrSi63sieMZXHDRurKSzqgJwtfy4y3R": 1797458423.3308856,
+  "3jypBxmD3NwS5Xhus8FTX4pJhunmFJYaNfank6tSpump": 1797458423.3308856,
+  "GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx": 1797458423.3308856
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -402,8 +409,8 @@
    "symbol": "NOAH",
    "time": 1797449995.6580098,
    "entry": 0.0009961,
-   "last_x": 2.15,
-   "max_x": 2.2,
+   "last_x": 2.67,
+   "max_x": 2.67,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -411,7 +418,7 @@
    "symbol": "DOOMSDAY",
    "time": 1797449995.6580098,
    "entry": 0.0002325,
-   "last_x": 1.26,
+   "last_x": 1.11,
    "max_x": 1.26,
    "min_x": 0.85,
    "result": ""
@@ -420,25 +427,25 @@
    "symbol": "AI",
    "time": 1797451911.543784,
    "entry": 0.0003375,
-   "last_x": 0.33,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.33,
+   "min_x": 0.0,
    "result": "stop"
   },
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
    "symbol": "BEANIE",
    "time": 1797451911.543784,
    "entry": 0.0001691,
-   "last_x": 1.08,
+   "last_x": 0.71,
    "max_x": 1.08,
-   "min_x": 0.91,
-   "result": ""
+   "min_x": 0.71,
+   "result": "stop"
   },
   "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
    "symbol": "ASSTRA",
    "time": 1797454179.4283943,
    "entry": 0.0002203,
-   "last_x": 0.84,
+   "last_x": 0.91,
    "max_x": 1.0,
    "min_x": 0.84,
    "result": ""
