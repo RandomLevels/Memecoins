@@ -1,9 +1,5 @@
 {
  "watch": {
-  "2GJjz8ywm19g9ZGza1bMwGtcUgnS3CHvrFfBT4enrSwL": 1797412617.4835336,
-  "13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump": 1797412617.4835336,
-  "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz": 1797412617.4835336,
-  "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump": 1797412617.4835336,
   "4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump": 1797415616.8607774,
   "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump": 1797415616.8607774,
   "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump": 1797415616.8607774,
@@ -106,7 +102,12 @@
   "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump": 1797454179.4283943,
   "GjmXaGCZBZgQPXPGvfAtwRQX3iW9GW3EUdy3uZzypump": 1797454179.4283943,
   "E4DWJNnBD5NNruPFytrAxnFaGo1UEiKJo8wCWhoRpump": 1797454179.4283943,
-  "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump": 1797454179.4283943
+  "28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump": 1797454179.4283943,
+  "G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump": 1797456299.437405,
+  "EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ": 1797456299.437405,
+  "3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray": 1797456299.437405,
+  "Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump": 1797456299.437405,
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797456299.437405
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -401,7 +402,7 @@
    "symbol": "NOAH",
    "time": 1797449995.6580098,
    "entry": 0.0009961,
-   "last_x": 2.2,
+   "last_x": 2.15,
    "max_x": 2.2,
    "min_x": 1.0,
    "result": "hedef"
@@ -410,8 +411,8 @@
    "symbol": "DOOMSDAY",
    "time": 1797449995.6580098,
    "entry": 0.0002325,
-   "last_x": 0.97,
-   "max_x": 1.0,
+   "last_x": 1.26,
+   "max_x": 1.26,
    "min_x": 0.85,
    "result": ""
   },
@@ -419,17 +420,17 @@
    "symbol": "AI",
    "time": 1797451911.543784,
    "entry": 0.0003375,
-   "last_x": 0.76,
+   "last_x": 0.33,
    "max_x": 1.0,
-   "min_x": 0.76,
+   "min_x": 0.33,
    "result": "stop"
   },
   "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
    "symbol": "BEANIE",
    "time": 1797451911.543784,
    "entry": 0.0001691,
-   "last_x": 0.91,
-   "max_x": 1.0,
+   "last_x": 1.08,
+   "max_x": 1.08,
    "min_x": 0.91,
    "result": ""
   },
@@ -437,9 +438,9 @@
    "symbol": "ASSTRA",
    "time": 1797454179.4283943,
    "entry": 0.0002203,
-   "last_x": 1.0,
+   "last_x": 0.84,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.84,
    "result": ""
   }
  }
