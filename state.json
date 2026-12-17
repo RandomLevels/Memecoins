@@ -1,11 +1,5 @@
 {
  "watch": {
-  "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump": 1797426612.9138916,
-  "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc": 1797426612.9138916,
-  "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump": 1797426612.9138916,
-  "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": 1797426612.9138916,
-  "2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump": 1797426612.9138916,
-  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": 1797426612.9138916,
   "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump": 1797429598.728549,
   "BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump": 1797429598.728549,
   "4UinVNccfuVBmFu4WUL3BTqGu5Mk1jyoz7M1vQiApump": 1797429598.728549,
@@ -123,7 +117,6 @@
   "2i7tabhEUvfNXCb9Nz2Pgruxq2orYoXiVv1D699jpump": 1797465450.7819922,
   "FWLYodNACuhR6yxfVWmd8Xuf6MbfWAn8B37DovNWpump": 1797467918.7884557,
   "3oXXG23sHvTmZzR9ufDEKjJL3dtvDEomovZvjhcPZ9is": 1797467918.7884557,
-  "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797467918.7884557,
   "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump": 1797467918.7884557,
   "8vMy7bipmhofGqmsWK7jXeHqnbzW6ozMkchGE53Rpump": 1797467918.7884557,
   "97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ": 1797467918.7884557,
@@ -133,7 +126,18 @@
   "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump": 1797467918.7884557,
   "2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump": 1797467918.7884557,
   "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR": 1797467918.7884557,
-  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797467918.7884557
+  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797467918.7884557,
+  "8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump": 1797471421.2129953,
+  "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797471421.2129953,
+  "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump": 1797471421.2129953,
+  "7igqKtoNTxJhVqnvUVNyWokkQewFMp7SW5RtYTgMpump": 1797471421.2129953,
+  "6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump": 1797471421.2129953,
+  "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump": 1797471421.2129953,
+  "Cftjbxjk1xXBFG94NomRNzX7YipNVShLt599oDvcpump": 1797471421.2129953,
+  "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": 1797471421.2129953,
+  "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump": 1797471421.2129953,
+  "DZfTHhfMFRxMjiwUGdsBQaxvpZs8RVNyPaEKpvRSbhpQ": 1797471421.2129953,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797471421.2129953
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -473,7 +477,7 @@
    "symbol": "BROKBTC",
    "time": 1797460199.9108758,
    "entry": 0.0008106,
-   "last_x": 0.78,
+   "last_x": 0.92,
    "max_x": 1.0,
    "min_x": 0.77,
    "result": "stop"
@@ -486,6 +490,15 @@
    "max_x": 1.0,
    "min_x": 0.0,
    "result": "stop"
+  },
+  "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": {
+   "symbol": "AgenTWO",
+   "time": 1797471421.2129953,
+   "entry": 0.0003673,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
