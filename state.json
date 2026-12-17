@@ -1,14 +1,5 @@
 {
  "watch": {
-  "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump": 1797423293.8485591,
-  "J5jDF14Na5AFAY5QAaiAPNKETV9Wc2PjNenu4oMqpump": 1797423293.8485591,
-  "DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump": 1797423293.8485591,
-  "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump": 1797423293.8485591,
-  "9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv": 1797423293.8485591,
-  "2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump": 1797423293.8485591,
-  "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1797423293.8485591,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797423293.8485591,
-  "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797423293.8485591,
   "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump": 1797426612.9138916,
   "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc": 1797426612.9138916,
   "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump": 1797426612.9138916,
@@ -129,7 +120,20 @@
   "DjdCAXMt1rPwc4XXSofJgfSeqsJaSQTkruR2fyzZpump": 1797465450.7819922,
   "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797465450.7819922,
   "5FBBr3fLbMJ8hYBhuBMVLyUJRcDEBvekxpkbMBZkKWJi": 1797465450.7819922,
-  "2i7tabhEUvfNXCb9Nz2Pgruxq2orYoXiVv1D699jpump": 1797465450.7819922
+  "2i7tabhEUvfNXCb9Nz2Pgruxq2orYoXiVv1D699jpump": 1797465450.7819922,
+  "FWLYodNACuhR6yxfVWmd8Xuf6MbfWAn8B37DovNWpump": 1797467918.7884557,
+  "3oXXG23sHvTmZzR9ufDEKjJL3dtvDEomovZvjhcPZ9is": 1797467918.7884557,
+  "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797467918.7884557,
+  "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump": 1797467918.7884557,
+  "8vMy7bipmhofGqmsWK7jXeHqnbzW6ozMkchGE53Rpump": 1797467918.7884557,
+  "97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ": 1797467918.7884557,
+  "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump": 1797467918.7884557,
+  "3hQPAm8iLkzLWHYCjaB6DGuTPysvnciDMU3WHKhXpump": 1797467918.7884557,
+  "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump": 1797467918.7884557,
+  "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump": 1797467918.7884557,
+  "2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump": 1797467918.7884557,
+  "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR": 1797467918.7884557,
+  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797467918.7884557
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -460,7 +464,7 @@
    "symbol": "ASSTRA",
    "time": 1797454179.4283943,
    "entry": 0.0002203,
-   "last_x": 2.02,
+   "last_x": 1.61,
    "max_x": 2.02,
    "min_x": 0.84,
    "result": "hedef"
@@ -469,7 +473,7 @@
    "symbol": "BROKBTC",
    "time": 1797460199.9108758,
    "entry": 0.0008106,
-   "last_x": 0.91,
+   "last_x": 0.78,
    "max_x": 1.0,
    "min_x": 0.77,
    "result": "stop"
@@ -478,9 +482,9 @@
    "symbol": "BrokAgenC",
    "time": 1797461996.6322138,
    "entry": 0.0002328,
-   "last_x": 0.48,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.48,
+   "min_x": 0.0,
    "result": "stop"
   }
  }
