@@ -1,10 +1,5 @@
 {
  "watch": {
-  "39QG3oSNc8MDmkNXVzhFYsyyRDFmHnMAZxTwL2tBpump": 1797580890.611535,
-  "6ToViZHUSb3gqZWdWdqfSPsC4G9DgD1MKV8uDxdGpump": 1797580890.611535,
-  "EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump": 1797580890.611535,
-  "FqyTG7NW76QdTsZC8dWy2qDMwkyt8R22trQLZaVUpump": 1797580890.611535,
-  "H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn": 1797580890.611535,
   "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump": 1797583649.6414456,
   "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump": 1797583649.6414456,
   "3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump": 1797583649.6414456,
@@ -113,7 +108,15 @@
   "EHVvZCYeud4GgHhG7Pw2qS8yZWFstFYLrD2JeLkQpump": 1797623425.5943935,
   "FoLiouEEwAbCRfjTwmVMCYD5Q6cpVHeGfh2gLZXMmeta": 1797623425.5943935,
   "8Tur3G1J6Quv1vaLEM2uWkwJEGNTxGDrvouVphB8pump": 1797623425.5943935,
-  "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": 1797623425.5943935
+  "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": 1797623425.5943935,
+  "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump": 1797625234.0434906,
+  "Dc2Qt2StYCKGW7pbmgemrAxcokkUntpRydKdTgqjpump": 1797625234.0434906,
+  "EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump": 1797625234.0434906,
+  "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump": 1797625234.0434906,
+  "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump": 1797625234.0434906,
+  "5RhYc3eCeuXcoJauq2ugnvNkkYjxyAx8Ams9no9rpump": 1797625234.0434906,
+  "Gzx9GbAyNqVyV2V8zeUGXUrr4h9y8rQ7hpoqu5R7pump": 1797625234.0434906,
+  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": 1797625234.0434906
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -534,17 +537,17 @@
    "symbol": "2SAKURAS",
    "time": 1797618063.3495765,
    "entry": 0.0002411,
-   "last_x": 0.89,
+   "last_x": 0.37,
    "max_x": 1.0,
-   "min_x": 0.64,
+   "min_x": 0.37,
    "result": "stop"
   },
   "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": {
    "symbol": "SI",
    "time": 1797618063.3495765,
    "entry": 0.0003249,
-   "last_x": 1.23,
-   "max_x": 1.23,
+   "last_x": 1.28,
+   "max_x": 1.28,
    "min_x": 1.0,
    "result": ""
   },
@@ -552,8 +555,8 @@
    "symbol": "WALTER",
    "time": 1797621131.504566,
    "entry": 0.000251,
-   "last_x": 0.91,
-   "max_x": 1.0,
+   "last_x": 1.01,
+   "max_x": 1.01,
    "min_x": 0.91,
    "result": ""
   },
@@ -561,10 +564,10 @@
    "symbol": "CLANKER",
    "time": 1797623425.5943935,
    "entry": 0.0001477,
-   "last_x": 1.0,
+   "last_x": 0.7,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.7,
+   "result": "stop"
   }
  }
 }
