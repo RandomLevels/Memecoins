@@ -1,12 +1,5 @@
 {
  "watch": {
-  "Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump": 1797588846.5707603,
-  "4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump": 1797588846.5707603,
-  "2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump": 1797588846.5707603,
-  "AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump": 1797588846.5707603,
-  "87JRkjMGWFsNTKhdtGz6mVQrq6GnHXoWTWaPBrgZaWb3": 1797588846.5707603,
-  "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1797588846.5707603,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797588846.5707603,
   "EY9LmoxiTM2NDqfF5wWkiDvNpPjeiyWj3aRcGGgBM48e": 1797591228.2717607,
   "BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1": 1797591228.2717607,
   "89t339wzp3xvLBc9wayspo3WPg2SNpCu8DSK4Cuypump": 1797591228.2717607,
@@ -129,7 +122,10 @@
   "3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis": 1797630932.86278,
   "EhsySGLCaJ68tWjnHnZhm1SbgnqsD57Qr3yDbGtLYpdv": 1797630932.86278,
   "6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump": 1797630932.86278,
-  "7DYrxSS1QRshHn2eeHDFDA9muMU91dhxCZon8xtVpump": 1797630932.86278
+  "7DYrxSS1QRshHn2eeHDFDA9muMU91dhxCZon8xtVpump": 1797630932.86278,
+  "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": 1797632453.9556355,
+  "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra": 1797632453.9556355,
+  "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump": 1797632453.9556355
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -559,7 +555,7 @@
    "symbol": "SI",
    "time": 1797618063.3495765,
    "entry": 0.0003249,
-   "last_x": 3.15,
+   "last_x": 2.22,
    "max_x": 3.15,
    "min_x": 1.0,
    "result": "hedef"
@@ -568,9 +564,9 @@
    "symbol": "WALTER",
    "time": 1797621131.504566,
    "entry": 0.000251,
-   "last_x": 0.49,
+   "last_x": 0.37,
    "max_x": 1.01,
-   "min_x": 0.49,
+   "min_x": 0.37,
    "result": "stop"
   },
   "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump": {
@@ -586,19 +582,19 @@
    "symbol": "PQCA",
    "time": 1797627356.7419796,
    "entry": 0.0002895,
-   "last_x": 0.99,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.99,
-   "result": ""
+   "min_x": 0.0,
+   "result": "stop"
   },
   "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": {
    "symbol": "CLANKER",
    "time": 1797629032.1780903,
    "entry": 0.0007565,
-   "last_x": 0.82,
+   "last_x": 0.32,
    "max_x": 1.0,
-   "min_x": 0.82,
-   "result": ""
+   "min_x": 0.32,
+   "result": "stop"
   }
  }
 }
