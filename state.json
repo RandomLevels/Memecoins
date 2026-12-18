@@ -114,10 +114,21 @@
   "7SkTNnQh9h2BrbcCh5iXU1wdeGDQnXahqY98GC9npump": 1797627356.7419796,
   "8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump": 1797627356.7419796,
   "3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump": 1797627356.7419796,
-  "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797627356.7419796,
   "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8": 1797627356.7419796,
   "AMbbT5TviS6cpjGtMuKkRcmLat5oJUeZkPdjNxTApump": 1797627356.7419796,
-  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797627356.7419796
+  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797627356.7419796,
+  "J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump": 1797629032.1780903,
+  "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump": 1797629032.1780903,
+  "4AcRxg8VgqGUMdetAPufUMX47DGpmh2Tub2gcvFrUssd": 1797629032.1780903,
+  "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797629032.1780903,
+  "4AAgaZoYQd8Axdv93s1dXZ9qapbX6MANo9aS5pXmoney": 1797629032.1780903,
+  "7ARm5e74xCdqM64as6H4hDPTreM6MxPhaQHixRFNpump": 1797629032.1780903,
+  "2928yCrr43GjEWm7L2rpr4xUo5RTGhzEkrCkXAaPpump": 1797629032.1780903,
+  "painUjbUqxcEh28h5bXZPY2qrmK7jgjiYgSYrwAr8Z1": 1797629032.1780903,
+  "7c6K79CoiBSFrfGd2262uwZuSiCGvxsZsahFwjP2pump": 1797629032.1780903,
+  "5hSy1LvyZc71KKrWw7rQYC7xjaVEX84oi1Nb8q7Fpump": 1797629032.1780903,
+  "HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM": 1797629032.1780903,
+  "8PCTSGmyNRXJbtckaxSkge4j6MTXawXnb9kmhV3s2dBK": 1797629032.1780903
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -547,8 +558,8 @@
    "symbol": "SI",
    "time": 1797618063.3495765,
    "entry": 0.0003249,
-   "last_x": 1.92,
-   "max_x": 1.92,
+   "last_x": 2.67,
+   "max_x": 2.67,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -556,10 +567,10 @@
    "symbol": "WALTER",
    "time": 1797621131.504566,
    "entry": 0.000251,
-   "last_x": 0.88,
+   "last_x": 0.53,
    "max_x": 1.01,
-   "min_x": 0.88,
-   "result": ""
+   "min_x": 0.53,
+   "result": "stop"
   },
   "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump": {
    "symbol": "CLANKER",
@@ -574,6 +585,15 @@
    "symbol": "PQCA",
    "time": 1797627356.7419796,
    "entry": 0.0002895,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": {
+   "symbol": "CLANKER",
+   "time": 1797629032.1780903,
+   "entry": 0.0007565,
    "last_x": 1.0,
    "max_x": 1.0,
    "min_x": 1.0,
