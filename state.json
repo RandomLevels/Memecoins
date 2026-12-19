@@ -1,14 +1,5 @@
 {
  "watch": {
-  "7zhev1pvoojQHt1b2Cb2SpEJh8MxzaVV2z4voFQApump": 1797608304.4854043,
-  "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797608304.4854043,
-  "J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump": 1797608304.4854043,
-  "CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump": 1797608304.4854043,
-  "FSqPX8ysc7DVRCxehcHMms37kXf13ACQ9YPMnaFUmeme": 1797608304.4854043,
-  "2bc8BVqRiQRRoZP1hEP8WQJcGrkBbGLPGicBXTpfpump": 1797608304.4854043,
-  "Bud6HRY8U8sUjwPG34R6DrHfy6srqSGsXTGUQFTbpump": 1797608304.4854043,
-  "HxTGBE2kV2K59GCCFuma9n7geFRYG2YyL4jvu941pump": 1797608304.4854043,
-  "EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu": 1797608304.4854043,
   "kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump": 1797610512.5625315,
   "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797610512.5625315,
   "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797610512.5625315,
@@ -146,7 +137,13 @@
   "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797649765.7846656,
   "xmzxmnBnMhXip15sqa6XhoEC5biqmMR4hDPYvwJperp": 1797649765.7846656,
   "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": 1797649765.7846656,
-  "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump": 1797649765.7846656
+  "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump": 1797649765.7846656,
+  "62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump": 1797651925.9713304,
+  "8EUm4fBSfqLkEvYC1cMtqUe5jRNiCSJWzcyMwVMjpump": 1797651925.9713304,
+  "4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump": 1797651925.9713304,
+  "4AkgkX7CP93dXwpZTP4WtRdXc6y88tLs47qnjRK8pump": 1797651925.9713304,
+  "Fvj4hcjyjxfwMYRCdwYb7rw4BU5GSHGCtdLNPAsDpump": 1797651925.9713304,
+  "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1797651925.9713304
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -621,7 +618,7 @@
    "symbol": "TRD",
    "time": 1797642354.6600876,
    "entry": 0.0002361,
-   "last_x": 0.44,
+   "last_x": 0.49,
    "max_x": 1.09,
    "min_x": 0.44,
    "result": "stop"
@@ -630,7 +627,7 @@
    "symbol": "Claude",
    "time": 1797642354.6600876,
    "entry": 0.0002317,
-   "last_x": 1.43,
+   "last_x": 1.02,
    "max_x": 1.43,
    "min_x": 1.0,
    "result": "hedef"
@@ -639,7 +636,7 @@
    "symbol": "ANGELS",
    "time": 1797645271.198553,
    "entry": 0.0002408,
-   "last_x": 0.0,
+   "last_x": 0.01,
    "max_x": 1.03,
    "min_x": 0.0,
    "result": "stop"
