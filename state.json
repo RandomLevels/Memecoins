@@ -1,11 +1,5 @@
 {
  "watch": {
-  "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump": 1797637477.7416584,
-  "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump": 1797637477.7416584,
-  "8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV": 1797637477.7416584,
-  "4SEbZXjtYpsxCeMPnoswTH3iGezRjsNs4UHLh5Depump": 1797637477.7416584,
-  "z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking": 1797637477.7416584,
-  "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa": 1797637477.7416584,
   "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz": 1797639193.4543805,
   "CWaY4bQ8fJd8PnJjvAzt4F6Ymku6WhzJ5ZTqtNjo22oM": 1797639193.4543805,
   "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump": 1797639193.4543805,
@@ -87,7 +81,6 @@
   "5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF": 1797673750.1493998,
   "Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump": 1797675382.5496914,
   "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797675382.5496914,
-  "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1797677189.3384404,
   "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump": 1797677189.3384404,
   "HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump": 1797677189.3384404,
   "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1797677189.3384404,
@@ -96,7 +89,8 @@
   "CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e": 1797678793.3048322,
   "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump": 1797678793.3048322,
   "HzSh48EnZp96dZs1BCEvZeULuMG4wsiLyGQNHhkHhrqn": 1797680492.759902,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797680492.759902
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797680492.759902,
+  "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 1797682177.5411713
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -616,7 +610,7 @@
    "symbol": "SANTAMUS",
    "time": 1797673750.1493998,
    "entry": 0.0002195,
-   "last_x": 1.35,
+   "last_x": 1.19,
    "max_x": 1.41,
    "min_x": 1.0,
    "result": "hedef"
@@ -629,6 +623,15 @@
    "max_x": 1.0,
    "min_x": 0.0,
    "result": "stop"
+  },
+  "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": {
+   "symbol": "WHOSRIGHT",
+   "time": 1797682177.5411713,
+   "entry": 0.0002203,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
