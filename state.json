@@ -1,9 +1,5 @@
 {
  "watch": {
-  "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797606201.1540923,
-  "GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS": 1797606201.1540923,
-  "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797606201.1540923,
-  "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump": 1797606201.1540923,
   "7zhev1pvoojQHt1b2Cb2SpEJh8MxzaVV2z4voFQApump": 1797608304.4854043,
   "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797608304.4854043,
   "J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump": 1797608304.4854043,
@@ -145,9 +141,12 @@
   "2xA6vFdnmPxjbCLL5RgtqUqyUSC8hkevmodLXyxdpump": 1797647363.2642462,
   "2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump": 1797647363.2642462,
   "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump": 1797647363.2642462,
-  "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797647363.2642462,
   "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump": 1797647363.2642462,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797647363.2642462
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797647363.2642462,
+  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797649765.7846656,
+  "xmzxmnBnMhXip15sqa6XhoEC5biqmMR4hDPYvwJperp": 1797649765.7846656,
+  "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": 1797649765.7846656,
+  "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump": 1797649765.7846656
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -622,17 +621,17 @@
    "symbol": "TRD",
    "time": 1797642354.6600876,
    "entry": 0.0002361,
-   "last_x": 0.69,
+   "last_x": 0.44,
    "max_x": 1.09,
-   "min_x": 0.69,
+   "min_x": 0.44,
    "result": "stop"
   },
   "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
    "symbol": "Claude",
    "time": 1797642354.6600876,
    "entry": 0.0002317,
-   "last_x": 1.12,
-   "max_x": 1.31,
+   "last_x": 1.43,
+   "max_x": 1.43,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -640,8 +639,17 @@
    "symbol": "ANGELS",
    "time": 1797645271.198553,
    "entry": 0.0002408,
-   "last_x": 1.03,
+   "last_x": 0.0,
    "max_x": 1.03,
+   "min_x": 0.0,
+   "result": "stop"
+  },
+  "uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": {
+   "symbol": "tip",
+   "time": 1797649765.7846656,
+   "entry": 0.000339,
+   "last_x": 1.0,
+   "max_x": 1.0,
    "min_x": 1.0,
    "result": ""
   }
