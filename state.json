@@ -1,7 +1,5 @@
 {
  "watch": {
-  "CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e": 1797678793.3048322,
-  "6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump": 1797678793.3048322,
   "HzSh48EnZp96dZs1BCEvZeULuMG4wsiLyGQNHhkHhrqn": 1797680492.759902,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797680492.759902,
   "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump": 1797684607.7154388,
@@ -659,7 +657,7 @@
    "symbol": "INSTAR",
    "time": 1797709766.8386269,
    "entry": 0.0002243,
-   "last_x": 2.42,
+   "last_x": 2.08,
    "max_x": 2.99,
    "min_x": 1.0,
    "result": "hedef"
@@ -668,8 +666,8 @@
    "symbol": "DECLAUDE",
    "time": 1797720991.860766,
    "entry": 0.0003149,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.28,
+   "max_x": 1.28,
    "min_x": 1.0,
    "result": ""
   }
