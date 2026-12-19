@@ -1,7 +1,5 @@
 {
  "watch": {
-  "Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump": 1797675382.5496914,
-  "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797675382.5496914,
   "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump": 1797677189.3384404,
   "HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump": 1797677189.3384404,
   "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1797677189.3384404,
@@ -97,7 +95,13 @@
   "EdGH3rrwzVvyvfxxs575qg358dZAgp3NKfj2N4L9pump": 1797717787.856516,
   "CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump": 1797717787.856516,
   "Cd9Zfwvap9LU1hrqjpPufjPGHE5e4dJp1CwQRBrN6pE5": 1797717787.856516,
-  "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": 1797717787.856516
+  "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": 1797717787.856516,
+  "HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime": 1797719386.386192,
+  "9GQX35UNBkdys2qhFnVcuxaU82C1TD9rASzTXQzEpump": 1797719386.386192,
+  "6tDCWo7dKCHwfTvh8sodDcbwhUNDninpqVEJcSgjpump": 1797719386.386192,
+  "8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y": 1797719386.386192,
+  "6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump": 1797719386.386192,
+  "BateFy849eF3hgKUVrep6cFga7Gk69xTnPD6rnJzpump": 1797719386.386192
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -653,8 +657,8 @@
    "symbol": "INSTAR",
    "time": 1797709766.8386269,
    "entry": 0.0002243,
-   "last_x": 1.92,
-   "max_x": 2.3,
+   "last_x": 2.99,
+   "max_x": 2.99,
    "min_x": 1.0,
    "result": "hedef"
   }
