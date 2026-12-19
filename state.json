@@ -1,15 +1,5 @@
 {
  "watch": {
-  "kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump": 1797610512.5625315,
-  "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797610512.5625315,
-  "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797610512.5625315,
-  "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797610512.5625315,
-  "GQzreUZhrRx49zHoKVir8A5ABdLKFZSumkddEdjupump": 1797610512.5625315,
-  "meme2cnzoyqvDWiidMCWEgBLV9SHzDtnkNwt4b7hAsn": 1797610512.5625315,
-  "GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f": 1797610512.5625315,
-  "J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump": 1797610512.5625315,
-  "ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump": 1797610512.5625315,
-  "AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump": 1797610512.5625315,
   "9R5bu8VxZPkNLxheKpWMdkGifeBMV4gZPFkb9Rmepump": 1797612608.722607,
   "Cpc2RVDDZuSZAHFoBULwfSEwEqkEDAhnaCHmYFH8pump": 1797612608.722607,
   "7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump": 1797612608.722607,
@@ -143,7 +133,12 @@
   "4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump": 1797651925.9713304,
   "4AkgkX7CP93dXwpZTP4WtRdXc6y88tLs47qnjRK8pump": 1797651925.9713304,
   "Fvj4hcjyjxfwMYRCdwYb7rw4BU5GSHGCtdLNPAsDpump": 1797651925.9713304,
-  "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1797651925.9713304
+  "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1797651925.9713304,
+  "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump": 1797654137.0221717,
+  "41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump": 1797654137.0221717,
+  "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR": 1797654137.0221717,
+  "749z4iauB95WxLS81H82JVX7fTtBDc6i4eXr27jCpump": 1797654137.0221717,
+  "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump": 1797654137.0221717
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -618,16 +613,16 @@
    "symbol": "TRD",
    "time": 1797642354.6600876,
    "entry": 0.0002361,
-   "last_x": 0.49,
+   "last_x": 0.41,
    "max_x": 1.09,
-   "min_x": 0.44,
+   "min_x": 0.41,
    "result": "stop"
   },
   "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
    "symbol": "Claude",
    "time": 1797642354.6600876,
    "entry": 0.0002317,
-   "last_x": 1.02,
+   "last_x": 1.34,
    "max_x": 1.43,
    "min_x": 1.0,
    "result": "hedef"
@@ -645,8 +640,8 @@
    "symbol": "tip",
    "time": 1797649765.7846656,
    "entry": 0.000339,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.06,
+   "max_x": 1.06,
    "min_x": 1.0,
    "result": ""
   }
