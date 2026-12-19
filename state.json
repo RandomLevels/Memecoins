@@ -1,8 +1,5 @@
 {
  "watch": {
-  "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": 1797632453.9556355,
-  "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra": 1797632453.9556355,
-  "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump": 1797632453.9556355,
   "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump": 1797634440.5297453,
   "Gj9NWySPGbFwyUhdnRdyTv8xXwwWJCK3TLZ9ULdQpump": 1797634440.5297453,
   "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump": 1797634440.5297453,
@@ -99,7 +96,13 @@
   "EHZFCtKU8JmzSqjwu7JXxtjpjQYbhRr9WhwShAvzpump": 1797673750.1493998,
   "5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF": 1797673750.1493998,
   "Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump": 1797675382.5496914,
-  "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797675382.5496914
+  "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797675382.5496914,
+  "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1797677189.3384404,
+  "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump": 1797677189.3384404,
+  "HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump": 1797677189.3384404,
+  "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1797677189.3384404,
+  "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump": 1797677189.3384404,
+  "4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS": 1797677189.3384404
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -610,7 +613,7 @@
    "symbol": "RATTLE",
    "time": 1797665313.2591815,
    "entry": 0.0002187,
-   "last_x": 1.08,
+   "last_x": 1.05,
    "max_x": 1.38,
    "min_x": 1.0,
    "result": "hedef"
@@ -619,7 +622,7 @@
    "symbol": "SANTAMUS",
    "time": 1797673750.1493998,
    "entry": 0.0002195,
-   "last_x": 1.41,
+   "last_x": 1.3,
    "max_x": 1.41,
    "min_x": 1.0,
    "result": "hedef"
@@ -628,9 +631,9 @@
    "symbol": "CLAV",
    "time": 1797673750.1493998,
    "entry": 0.0005655,
-   "last_x": 0.76,
+   "last_x": 0.34,
    "max_x": 1.0,
-   "min_x": 0.76,
+   "min_x": 0.34,
    "result": "stop"
   }
  }
