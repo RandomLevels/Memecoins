@@ -1,10 +1,5 @@
 {
  "watch": {
-  "3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump": 1797597733.3204942,
-  "HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump": 1797597733.3204942,
-  "AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump": 1797597733.3204942,
-  "D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37": 1797597733.3204942,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797597733.3204942,
   "A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump": 1797600958.0015237,
   "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1797600958.0015237,
   "CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea": 1797600958.0015237,
@@ -108,7 +103,6 @@
   "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump": 1797630932.86278,
   "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump": 1797630932.86278,
   "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS": 1797630932.86278,
-  "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": 1797630932.86278,
   "3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis": 1797630932.86278,
   "EhsySGLCaJ68tWjnHnZhm1SbgnqsD57Qr3yDbGtLYpdv": 1797630932.86278,
   "6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump": 1797630932.86278,
@@ -136,7 +130,15 @@
   "CWaY4bQ8fJd8PnJjvAzt4F6Ymku6WhzJ5ZTqtNjo22oM": 1797639193.4543805,
   "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump": 1797639193.4543805,
   "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": 1797639193.4543805,
-  "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797639193.4543805
+  "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797639193.4543805,
+  "8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump": 1797642354.6600876,
+  "BiU8Q1LfMhDC8iGqrsQZaKDoYkipYMgifKdTtFKppump": 1797642354.6600876,
+  "4NCDPjCYD66Y7r1FrPBia5M8z3XemtHNKJzBKmh6pump": 1797642354.6600876,
+  "S69GHyNahPKB5uKKFLaNVnpvSxktW1gx24JLZV1pump": 1797642354.6600876,
+  "B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": 1797642354.6600876,
+  "6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump": 1797642354.6600876,
+  "D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump": 1797642354.6600876,
+  "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump": 1797642354.6600876
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -602,10 +604,28 @@
    "symbol": "CLANKER",
    "time": 1797629032.1780903,
    "entry": 0.0007565,
-   "last_x": 0.3,
+   "last_x": 0.25,
    "max_x": 1.0,
-   "min_x": 0.27,
+   "min_x": 0.25,
    "result": "stop"
+  },
+  "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": {
+   "symbol": "TRD",
+   "time": 1797642354.6600876,
+   "entry": 0.0002361,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
+   "symbol": "Claude",
+   "time": 1797642354.6600876,
+   "entry": 0.0002317,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
