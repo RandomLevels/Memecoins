@@ -1,15 +1,5 @@
 {
  "watch": {
-  "9R5bu8VxZPkNLxheKpWMdkGifeBMV4gZPFkb9Rmepump": 1797612608.722607,
-  "Cpc2RVDDZuSZAHFoBULwfSEwEqkEDAhnaCHmYFH8pump": 1797612608.722607,
-  "7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump": 1797612608.722607,
-  "38mmcwTekBvqTQFydoYprfsVeq7aAaNd2LXHjQDNETCH": 1797612608.722607,
-  "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump": 1797612608.722607,
-  "AFFYuVZmaCe4WoAvNqm7EaDSv4JNs8yYxHZiydH3pump": 1797612608.722607,
-  "zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL": 1797612608.722607,
-  "13cQEcTkrPfz4wxxEaeYw49T7iYnGzd4HTSLvoHMbitr": 1797612608.722607,
-  "GJ4Mkm7fiuXLkE7VsgS5fhvrXY3o6JqfviDZmLqrpump": 1797612608.722607,
-  "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump": 1797612608.722607,
   "HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG": 1797614474.9332976,
   "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump": 1797614474.9332976,
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797614474.9332976,
@@ -138,7 +128,9 @@
   "41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump": 1797654137.0221717,
   "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR": 1797654137.0221717,
   "749z4iauB95WxLS81H82JVX7fTtBDc6i4eXr27jCpump": 1797654137.0221717,
-  "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump": 1797654137.0221717
+  "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump": 1797654137.0221717,
+  "4mRS4gtTx5jLTDK9pFegqAoYbr3Tt36sr5y9ZqkPpump": 1797656297.4972217,
+  "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump": 1797656297.4972217
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -613,17 +605,17 @@
    "symbol": "TRD",
    "time": 1797642354.6600876,
    "entry": 0.0002361,
-   "last_x": 0.41,
+   "last_x": 0.36,
    "max_x": 1.09,
-   "min_x": 0.41,
+   "min_x": 0.36,
    "result": "stop"
   },
   "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": {
    "symbol": "Claude",
    "time": 1797642354.6600876,
    "entry": 0.0002317,
-   "last_x": 1.34,
-   "max_x": 1.43,
+   "last_x": 1.59,
+   "max_x": 1.59,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -640,10 +632,10 @@
    "symbol": "tip",
    "time": 1797649765.7846656,
    "entry": 0.000339,
-   "last_x": 1.06,
+   "last_x": 0.01,
    "max_x": 1.06,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.01,
+   "result": "stop"
   }
  }
 }
