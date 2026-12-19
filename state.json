@@ -82,7 +82,8 @@
   "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797686819.5552738,
   "zRGoDtHFY6Pnmdyk9HS4hFH9kJbJ1UEJwhJAANApump": 1797688703.832286,
   "Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN": 1797688703.832286,
-  "B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": 1797688703.832286
+  "B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": 1797688703.832286,
+  "2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF": 1797690244.9723258
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -620,7 +621,7 @@
    "symbol": "WHOSRIGHT",
    "time": 1797682177.5411713,
    "entry": 0.0002203,
-   "last_x": 0.64,
+   "last_x": 0.68,
    "max_x": 1.0,
    "min_x": 0.62,
    "result": "stop"
@@ -629,8 +630,8 @@
    "symbol": "INUTILITY",
    "time": 1797686819.5552738,
    "entry": 0.0002372,
-   "last_x": 1.05,
-   "max_x": 1.05,
+   "last_x": 1.12,
+   "max_x": 1.12,
    "min_x": 1.0,
    "result": ""
   }
