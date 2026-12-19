@@ -86,7 +86,10 @@
   "4sQQ89rPZHX643LdiWS3uZx5Vd1GNrSBpCpAJ5tApump": 1797713016.0843003,
   "7gYRrzuLgvCjWaLniuAEbNp4Z3RwQijrVLJ4gqCcpump": 1797713016.0843003,
   "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": 1797713016.0843003,
-  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797713016.0843003
+  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797713016.0843003,
+  "wN7psFgAjMUJ7iNoHVQPrBTjDzVb3eU4N7U8xARATTL": 1797714663.4342337,
+  "45iYZhxXkXvN8nH8By39WHdJfnBH4dsVg6fs4Kxxpump": 1797714663.4342337,
+  "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump": 1797714663.4342337
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -642,7 +645,7 @@
    "symbol": "INSTAR",
    "time": 1797709766.8386269,
    "entry": 0.0002243,
-   "last_x": 2.3,
+   "last_x": 2.15,
    "max_x": 2.3,
    "min_x": 1.0,
    "result": "hedef"
