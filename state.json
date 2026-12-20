@@ -1,7 +1,5 @@
 {
  "watch": {
-  "C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump": 1797762468.1120586,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797762468.1120586,
   "96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump": 1797764256.521182,
   "4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub": 1797764256.521182,
   "Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump": 1797764256.521182,
@@ -127,7 +125,14 @@
   "DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump": 1797804684.1028364,
   "EZschmjVqCQyTebez9Zd9WPuUL2szbf3jHvunKmJpump": 1797804684.1028364,
   "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump": 1797804684.1028364,
-  "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN": 1797804684.1028364
+  "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN": 1797804684.1028364,
+  "8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump": 1797807140.7505548,
+  "ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i": 1797807140.7505548,
+  "Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump": 1797807140.7505548,
+  "HyUDT572LFthvcDogkwsi22oKn4drToRcxEcb6LQpump": 1797807140.7505548,
+  "3VzLxCsjAaq6Vr2fgR4uWdzd29th28vaNWRXxJu3pump": 1797807140.7505548,
+  "CMDTLevSvLJ3E7iLQSUuZ8GuJEu68EC4Yz6qEGo26fxn": 1797807140.7505548,
+  "sky6p8FdqkAP1MxMaUfdXxoNwKUXUtBQXeP7JtZLD8U": 1797807140.7505548
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -746,28 +751,28 @@
    "symbol": "RUNES",
    "time": 1797792997.9614558,
    "entry": 0.0001428,
-   "last_x": 1.15,
+   "last_x": 0.61,
    "max_x": 1.5,
-   "min_x": 0.88,
+   "min_x": 0.61,
    "result": "hedef"
   },
   "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": {
    "symbol": "FROGBOY",
    "time": 1797799777.3320403,
    "entry": 0.000366,
-   "last_x": 0.43,
+   "last_x": 0.4,
    "max_x": 1.0,
-   "min_x": 0.43,
+   "min_x": 0.4,
    "result": "stop"
   },
   "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": {
    "symbol": "ETHCH",
    "time": 1797804684.1028364,
    "entry": 0.0002056,
-   "last_x": 1.0,
+   "last_x": 0.44,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.44,
+   "result": "stop"
   }
  }
 }
