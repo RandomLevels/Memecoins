@@ -1,8 +1,5 @@
 {
  "watch": {
-  "zRGoDtHFY6Pnmdyk9HS4hFH9kJbJ1UEJwhJAANApump": 1797688703.832286,
-  "Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN": 1797688703.832286,
-  "B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": 1797688703.832286,
   "2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF": 1797690244.9723258,
   "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump": 1797692047.236448,
   "5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH": 1797692047.236448,
@@ -103,7 +100,10 @@
   "AvMFKuCV9oFwM1YBRe6MSRUeEfVhQPSsuDghWzCpump": 1797730389.5653572,
   "9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump": 1797730389.5653572,
   "2MQxUi6kRyF8exzRQJ7nbzDKEyS2Vg9VpwuYdyLepump": 1797730389.5653572,
-  "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump": 1797730389.5653572
+  "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump": 1797730389.5653572,
+  "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": 1797732563.351178,
+  "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": 1797732563.351178,
+  "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump": 1797732563.351178
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -668,7 +668,7 @@
    "symbol": "DECLAUDE",
    "time": 1797720991.860766,
    "entry": 0.0003149,
-   "last_x": 1.38,
+   "last_x": 1.02,
    "max_x": 1.38,
    "min_x": 0.29,
    "result": "stop"
@@ -677,28 +677,28 @@
    "symbol": "OSTR",
    "time": 1797723759.0130765,
    "entry": 0.0002384,
-   "last_x": 0.65,
+   "last_x": 0.55,
    "max_x": 1.0,
-   "min_x": 0.65,
+   "min_x": 0.55,
    "result": "stop"
   },
   "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
    "symbol": "SANTABALLS",
    "time": 1797727644.2744627,
    "entry": 0.0002111,
-   "last_x": 0.96,
-   "max_x": 1.0,
+   "last_x": 1.69,
+   "max_x": 1.69,
    "min_x": 0.96,
-   "result": ""
+   "result": "hedef"
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
    "time": 1797727644.2744627,
    "entry": 0.0007926,
-   "last_x": 1.22,
-   "max_x": 1.22,
+   "last_x": 1.84,
+   "max_x": 1.84,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
