@@ -1,13 +1,5 @@
 {
  "watch": {
-  "2rfK7xSbWkTox33i2DhepWPs5uMEBp5aFgVFirZupump": 1797696978.1800594,
-  "H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump": 1797696978.1800594,
-  "2NaFbr8fErkjM52SaCWTf2H4F8vFW6hdrJmdj6Z71oZw": 1797696978.1800594,
-  "FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump": 1797696978.1800594,
-  "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump": 1797696978.1800594,
-  "F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump": 1797696978.1800594,
-  "AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump": 1797696978.1800594,
-  "ACAwdaRDLuZReaXZAPaxW9byYJrW4aS1YaM3UJYypump": 1797696978.1800594,
   "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump": 1797699095.2211297,
   "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge": 1797699095.2211297,
   "PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm": 1797700557.905628,
@@ -106,7 +98,11 @@
   "34sj68B5ZheVuL33HWGjF2ynZcLexPvhsL9TFi1spump": 1797739113.3679628,
   "4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump": 1797739113.3679628,
   "9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP": 1797739113.3679628,
-  "A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump": 1797739113.3679628
+  "A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump": 1797739113.3679628,
+  "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump": 1797741027.3106759,
+  "HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump": 1797741027.3106759,
+  "6tR5e5QNgWbGoxCeHR4nCTLJaYWR9JBfhQLAsKZEUMcu": 1797741027.3106759,
+  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797741027.3106759
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -689,16 +685,16 @@
    "symbol": "SANTABALLS",
    "time": 1797727644.2744627,
    "entry": 0.0002111,
-   "last_x": 1.0,
+   "last_x": 0.7,
    "max_x": 1.69,
-   "min_x": 0.96,
+   "min_x": 0.7,
    "result": "hedef"
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
    "time": 1797727644.2744627,
    "entry": 0.0007926,
-   "last_x": 1.8,
+   "last_x": 1.61,
    "max_x": 1.84,
    "min_x": 1.0,
    "result": "hedef"
@@ -707,8 +703,8 @@
    "symbol": "Claudn't",
    "time": 1797734726.9440894,
    "entry": 0.0003172,
-   "last_x": 1.08,
-   "max_x": 1.08,
+   "last_x": 1.15,
+   "max_x": 1.15,
    "min_x": 0.88,
    "result": ""
   }
