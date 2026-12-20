@@ -1,10 +1,5 @@
 {
  "watch": {
-  "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump": 1797692047.236448,
-  "5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH": 1797692047.236448,
-  "8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump": 1797692047.236448,
-  "7LKMGsDhNg17SSy5N8PnBupHRHYqUyQEai4VwXT6pump": 1797693483.8036697,
-  "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump": 1797693483.8036697,
   "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump": 1797695325.6700327,
   "8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump": 1797695325.6700327,
   "293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump": 1797695325.6700327,
@@ -106,7 +101,10 @@
   "Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump": 1797734726.9440894,
   "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": 1797734726.9440894,
   "4Fjafc4NZYBKufqBRMt6jmwGAiRDJq27QJGoQkx9pump": 1797734726.9440894,
-  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": 1797734726.9440894
+  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": 1797734726.9440894,
+  "Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH": 1797736794.556686,
+  "G4GfEaAMwGcmbfeaYxTGQCJLCy4WxFfLTMdXh6ieZUNE": 1797736794.556686,
+  "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn": 1797736794.556686
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -680,16 +678,16 @@
    "symbol": "OSTR",
    "time": 1797723759.0130765,
    "entry": 0.0002384,
-   "last_x": 0.61,
+   "last_x": 0.53,
    "max_x": 1.0,
-   "min_x": 0.55,
+   "min_x": 0.53,
    "result": "stop"
   },
   "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
    "symbol": "SANTABALLS",
    "time": 1797727644.2744627,
    "entry": 0.0002111,
-   "last_x": 1.06,
+   "last_x": 1.1,
    "max_x": 1.69,
    "min_x": 0.96,
    "result": "hedef"
@@ -698,7 +696,7 @@
    "symbol": "WAVE",
    "time": 1797727644.2744627,
    "entry": 0.0007926,
-   "last_x": 1.57,
+   "last_x": 1.73,
    "max_x": 1.84,
    "min_x": 1.0,
    "result": "hedef"
@@ -707,9 +705,9 @@
    "symbol": "Claudn't",
    "time": 1797734726.9440894,
    "entry": 0.0003172,
-   "last_x": 1.0,
+   "last_x": 0.88,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.88,
    "result": ""
   }
  }
