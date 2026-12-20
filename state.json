@@ -1,6 +1,5 @@
 {
  "watch": {
-  "2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF": 1797690244.9723258,
   "77KPz9WxjZgKhLsaksnhAZ7xvXD65mmzZ5gvmrH1pump": 1797692047.236448,
   "5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH": 1797692047.236448,
   "8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump": 1797692047.236448,
@@ -102,8 +101,12 @@
   "2MQxUi6kRyF8exzRQJ7nbzDKEyS2Vg9VpwuYdyLepump": 1797730389.5653572,
   "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump": 1797730389.5653572,
   "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH": 1797732563.351178,
-  "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": 1797732563.351178,
-  "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump": 1797732563.351178
+  "7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump": 1797732563.351178,
+  "76m1xzM2osoTsSLHV9gJz9NRHtwneG56iguEJerqpump": 1797734726.9440894,
+  "Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump": 1797734726.9440894,
+  "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump": 1797734726.9440894,
+  "4Fjafc4NZYBKufqBRMt6jmwGAiRDJq27QJGoQkx9pump": 1797734726.9440894,
+  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": 1797734726.9440894
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -668,7 +671,7 @@
    "symbol": "DECLAUDE",
    "time": 1797720991.860766,
    "entry": 0.0003149,
-   "last_x": 1.02,
+   "last_x": 0.84,
    "max_x": 1.38,
    "min_x": 0.29,
    "result": "stop"
@@ -677,7 +680,7 @@
    "symbol": "OSTR",
    "time": 1797723759.0130765,
    "entry": 0.0002384,
-   "last_x": 0.55,
+   "last_x": 0.61,
    "max_x": 1.0,
    "min_x": 0.55,
    "result": "stop"
@@ -686,7 +689,7 @@
    "symbol": "SANTABALLS",
    "time": 1797727644.2744627,
    "entry": 0.0002111,
-   "last_x": 1.69,
+   "last_x": 1.06,
    "max_x": 1.69,
    "min_x": 0.96,
    "result": "hedef"
@@ -695,10 +698,19 @@
    "symbol": "WAVE",
    "time": 1797727644.2744627,
    "entry": 0.0007926,
-   "last_x": 1.84,
+   "last_x": 1.57,
    "max_x": 1.84,
    "min_x": 1.0,
    "result": "hedef"
+  },
+  "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": {
+   "symbol": "Claudn't",
+   "time": 1797734726.9440894,
+   "entry": 0.0003172,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
