@@ -1,19 +1,5 @@
 {
  "watch": {
-  "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump": 1797684607.7154388,
-  "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": 1797684607.7154388,
-  "F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump": 1797684607.7154388,
-  "SoLsiSUb3D1PSVUvadrZeLmXt7qzsY3YH3JH4pzSt88": 1797684607.7154388,
-  "FxHyxjwmtGoXzc1UP1BqinncinWFMFCu23oKtMGNpump": 1797684607.7154388,
-  "8yr5GZSwEhmPBCRxPig6gkN5w3EoqGf9TdwWTA7UAauc": 1797684607.7154388,
-  "BG1Vp1yAHaRxjDRxWePSaCf8CmwQNREsgupa5V7GQqRF": 1797684607.7154388,
-  "8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq": 1797684607.7154388,
-  "31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump": 1797684607.7154388,
-  "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump": 1797686819.5552738,
-  "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump": 1797686819.5552738,
-  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797686819.5552738,
-  "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": 1797686819.5552738,
-  "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797686819.5552738,
   "zRGoDtHFY6Pnmdyk9HS4hFH9kJbJ1UEJwhJAANApump": 1797688703.832286,
   "Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN": 1797688703.832286,
   "B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": 1797688703.832286,
@@ -113,7 +99,11 @@
   "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump": 1797727644.2744627,
   "42fEcC8RE3XeZTsm7LNxcqeNiaSffRbQfRt26FQ1pump": 1797727644.2744627,
   "F7eRWkWd3oz1gsRNebynNsqY6917FrQe8kLNAdn9pump": 1797727644.2744627,
-  "3pku6G1XDcR3wnDbRGspMPrYAXyAFdorNUaUpRATTLED": 1797727644.2744627
+  "3pku6G1XDcR3wnDbRGspMPrYAXyAFdorNUaUpRATTLED": 1797727644.2744627,
+  "AvMFKuCV9oFwM1YBRe6MSRUeEfVhQPSsuDghWzCpump": 1797730389.5653572,
+  "9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump": 1797730389.5653572,
+  "2MQxUi6kRyF8exzRQJ7nbzDKEyS2Vg9VpwuYdyLepump": 1797730389.5653572,
+  "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump": 1797730389.5653572
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -678,8 +668,8 @@
    "symbol": "DECLAUDE",
    "time": 1797720991.860766,
    "entry": 0.0003149,
-   "last_x": 0.29,
-   "max_x": 1.28,
+   "last_x": 1.38,
+   "max_x": 1.38,
    "min_x": 0.29,
    "result": "stop"
   },
@@ -687,26 +677,26 @@
    "symbol": "OSTR",
    "time": 1797723759.0130765,
    "entry": 0.0002384,
-   "last_x": 0.76,
+   "last_x": 0.65,
    "max_x": 1.0,
-   "min_x": 0.76,
+   "min_x": 0.65,
    "result": "stop"
   },
   "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
    "symbol": "SANTABALLS",
    "time": 1797727644.2744627,
    "entry": 0.0002111,
-   "last_x": 1.0,
+   "last_x": 0.96,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.96,
    "result": ""
   },
   "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": {
    "symbol": "WAVE",
    "time": 1797727644.2744627,
    "entry": 0.0007926,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.22,
+   "max_x": 1.22,
    "min_x": 1.0,
    "result": ""
   }
