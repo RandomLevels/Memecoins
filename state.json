@@ -1,16 +1,5 @@
 {
  "watch": {
-  "FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump": 1797787992.9554574,
-  "DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump": 1797787992.9554574,
-  "4a1Wde8CQr1L6kV1RJSfH2WaFMiHGzr9ttHBMz65pump": 1797787992.9554574,
-  "9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden": 1797787992.9554574,
-  "BAWtPLwWDxxivjWknDmrXJAXKhJeec4MJDWrr9sfpump": 1797787992.9554574,
-  "SuY4jPkZzeQfJCWC5pskwfKKsJV1dL5exLrmdxoEcCW": 1797787992.9554574,
-  "FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump": 1797787992.9554574,
-  "6f78LVRbtLVSUh5x7SoxZ5dMEhftbegfQF4tMjni6fud": 1797787992.9554574,
-  "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn": 1797787992.9554574,
-  "FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump": 1797787992.9554574,
-  "3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump": 1797787992.9554574,
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797790414.927625,
   "FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump": 1797790414.927625,
   "6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher": 1797790414.927625,
@@ -137,7 +126,13 @@
   "FhAJNv5AUjFoZp65qZij6RqZUGagxX7kq88opUeepump": 1797828606.4687004,
   "5za2Q8f1zgRYJsSyvhUCshPMysrLgW4f7mCWnbFvFeKL": 1797828606.4687004,
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797828606.4687004,
-  "295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump": 1797828606.4687004
+  "295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump": 1797828606.4687004,
+  "3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump": 1797831939.4134452,
+  "HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump": 1797831939.4134452,
+  "3DGCyn5ryPgfYmgbAj6xnnudZSwKGvmCeE7HiXWxd95H": 1797831939.4134452,
+  "9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump": 1797831939.4134452,
+  "bropHosbQM54C8dMQxkTWxrHAkHR4FwSaQMUhwwLdKK": 1797831939.4134452,
+  "AeoUv5CV6adhyGAubXx2J5nozFtsfE8Knps322HXMNG3": 1797831939.4134452
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -801,7 +796,7 @@
    "symbol": "Cheese",
    "time": 1797819450.3668075,
    "entry": 0.0003259,
-   "last_x": 2.23,
+   "last_x": 1.98,
    "max_x": 2.23,
    "min_x": 1.0,
    "result": "hedef"
@@ -810,8 +805,8 @@
    "symbol": "SOLC",
    "time": 1797822424.8288121,
    "entry": 0.0002189,
-   "last_x": 2.51,
-   "max_x": 2.51,
+   "last_x": 2.87,
+   "max_x": 2.87,
    "min_x": 1.0,
    "result": "hedef"
   }
