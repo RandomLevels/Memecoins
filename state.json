@@ -1,8 +1,5 @@
 {
  "watch": {
-  "7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z": 1797852102.8105588,
-  "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797852102.8105588,
-  "8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump": 1797852102.8105588,
   "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": 1797854587.9414637,
   "AR2Gom61sUwyi9kCboukDd8UbbPKu5L73shmjfx7pump": 1797854587.9414637,
   "9S6zmSTc5WhupHMwQDYePnGt1Q4QrayNoxtto4jSpump": 1797854587.9414637,
@@ -130,7 +127,17 @@
   "Ez94mo15mZ9GAN7H2u1JnG1Xe2PP4SqdTeipYgLjJFh4": 1797894443.8940763,
   "5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC": 1797894443.8940763,
   "G6queH5BKRJYqzdScB4xD4nLFQm7zdQJfSxwMHyxpump": 1797894443.8940763,
-  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797894443.8940763
+  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797894443.8940763,
+  "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797896366.6201723,
+  "8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump": 1797896366.6201723,
+  "AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG": 1797896366.6201723,
+  "ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun": 1797896366.6201723,
+  "AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR": 1797896366.6201723,
+  "3CmbmKWtMbk1VZcU3enht1VB5qvT2GtTiJW9LenGNoVA": 1797896366.6201723,
+  "8VmwMsaeeb7Dm3vrSQCvXW15DKzDPN1ESDUf3NjPpump": 1797896366.6201723,
+  "GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi": 1797896366.6201723,
+  "13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump": 1797896366.6201723,
+  "4CVNR36VdB4SFB29s7rocFbEt9zYGvzYdAazMuQtpump": 1797896366.6201723
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -866,7 +873,7 @@
    "symbol": "CC",
    "time": 1797885895.724886,
    "entry": 0.0005941,
-   "last_x": 0.91,
+   "last_x": 1.12,
    "max_x": 1.25,
    "min_x": 0.62,
    "result": "stop"
@@ -875,10 +882,19 @@
    "symbol": "Cheesemas",
    "time": 1797885895.724886,
    "entry": 0.0003086,
-   "last_x": 0.28,
+   "last_x": 0.38,
    "max_x": 1.1,
    "min_x": 0.28,
    "result": "stop"
+  },
+  "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
+   "symbol": "OBLIT",
+   "time": 1797896366.6201723,
+   "entry": 0.0002468,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
