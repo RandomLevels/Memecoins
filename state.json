@@ -1,15 +1,5 @@
 {
  "watch": {
-  "vXdEWWgJKdRqhCqSoL58DaAwZ28zYfnYFKWFbEtCETH": 1797802158.8597286,
-  "J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump": 1797802158.8597286,
-  "F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump": 1797802158.8597286,
-  "EkELuBBYbfyyyLCsAZuqCXCZWc21kZyuZUpJSVp1moon": 1797802158.8597286,
-  "r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink": 1797802158.8597286,
-  "73vHH6fAXH94hNw9JpaAsGsVqCMA5bNWj2vUFToEpump": 1797802158.8597286,
-  "29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump": 1797802158.8597286,
-  "E1o4fwrYwKd2m7QKf9Ru2eTHZLCvSTUwNuvU7W1gpump": 1797802158.8597286,
-  "2puzdNa4yqXF8EGPzDyERQ24qbDhoyMCTu61u3dGETCH": 1797802158.8597286,
-  "3Hiu7EYU9wHhiH9L2FZW2qTE1KQC4RYZAqYqo3YGETCH": 1797802158.8597286,
   "EvA8LNyq8v2uv7uH3phrdorQSJPQoBJWiGXEKX5qETCH": 1797804684.1028364,
   "6tMwkjSxPmc3a1p47fLf4Nio3uj3qhjPibeXVPsbpump": 1797804684.1028364,
   "EsZQp1iBZu5rTp2yHfRwd5vLhh4tc6jJWfcZrihzETCH": 1797804684.1028364,
@@ -106,7 +96,10 @@
   "DMb8HBexXP52MQpG6J88kw2k3SrJi1MgPKm3SndEpump": 1797843309.1230013,
   "Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump": 1797843309.1230013,
   "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump": 1797843309.1230013,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797843309.1230013
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797843309.1230013,
+  "27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump": 1797846252.6499429,
+  "22JLsEGfDDsMPH9Jrkck8sTRpLbYBHRtBz3skk7Hpump": 1797846252.6499429,
+  "3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump": 1797846252.6499429
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -788,25 +781,25 @@
    "symbol": "Dariowa",
    "time": 1797840032.463668,
    "entry": 0.0002938,
-   "last_x": 1.17,
+   "last_x": 0.3,
    "max_x": 1.17,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.3,
+   "result": "stop"
   },
   "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": {
    "symbol": "BUTTHOLE",
    "time": 1797840032.463668,
    "entry": 0.000646,
-   "last_x": 0.6,
+   "last_x": 0.51,
    "max_x": 1.0,
-   "min_x": 0.6,
+   "min_x": 0.51,
    "result": "stop"
   },
   "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": {
    "symbol": "SPEPE",
    "time": 1797840032.463668,
    "entry": 0.0007738,
-   "last_x": 1.27,
+   "last_x": 1.03,
    "max_x": 1.27,
    "min_x": 1.0,
    "result": ""
@@ -815,10 +808,10 @@
    "symbol": "BANTHROPIC",
    "time": 1797843309.1230013,
    "entry": 0.0006944,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 3.43,
+   "max_x": 3.43,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
