@@ -1,17 +1,5 @@
 {
  "watch": {
-  "j9mzYU58xFCyqLQKbjMBghpg9E66HKEbC92e9SV3A2i": 1797779921.4997542,
-  "GmccRz2ziSpb1tYyPysMyb7c3LYdAhijoKurpmcypump": 1797779921.4997542,
-  "A3fCTeJwa8o6b5F9yKBV7TMBUj1jSS9FcsW8VfVmpump": 1797779921.4997542,
-  "sFvGUQBHP3bMYNLohQWZ96Y976sT9et4k6pbAv8pump": 1797779921.4997542,
-  "HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump": 1797782055.4774742,
-  "86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump": 1797782055.4774742,
-  "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797782055.4774742,
-  "4XQWA9JNUdGWogcQhEaVmJyifbVfHSh9r9mpP6Cypump": 1797782055.4774742,
-  "z8fKqttqXBz1McQQGiVBThKyjahiEhmMqGekKpMor1x": 1797782055.4774742,
-  "2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump": 1797782055.4774742,
-  "CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D": 1797782055.4774742,
-  "8DXqVUopcdviLvujTcpwEqkKzB43Arp6E1axzsEE5Btq": 1797782055.4774742,
   "DUMMkDYVfAfnfoYgepwwJFoVEVKRUpEUDyESdmAJpump": 1797784903.8563468,
   "GoqGcy2A6eJU8epwYGfJffVEBX2DbzfEoUpCKPdZpump": 1797784903.8563468,
   "5KcLKcnHmaw53eU1yuCLLCGbFCVhrfcbiXkUkjGPpump": 1797784903.8563468,
@@ -137,7 +125,15 @@
   "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH": 1797822424.8288121,
   "5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump": 1797822424.8288121,
   "13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump": 1797822424.8288121,
-  "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump": 1797822424.8288121
+  "DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump": 1797822424.8288121,
+  "8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump": 1797825393.9780686,
+  "G7gpms6GvC7t9XUGYaidd7fnfKUnDZyYLn6RtYsUETCH": 1797825393.9780686,
+  "5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn": 1797825393.9780686,
+  "AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump": 1797825393.9780686,
+  "37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF": 1797825393.9780686,
+  "4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump": 1797825393.9780686,
+  "Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump": 1797825393.9780686,
+  "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": 1797825393.9780686
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -783,10 +779,10 @@
    "symbol": "SCLAUDE",
    "time": 1797811251.479322,
    "entry": 0.0002531,
-   "last_x": 1.29,
+   "last_x": 0.66,
    "max_x": 1.29,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.66,
+   "result": "stop"
   },
   "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
    "symbol": "MISANTHROPIC",
@@ -801,7 +797,7 @@
    "symbol": "Cheese",
    "time": 1797819450.3668075,
    "entry": 0.0003259,
-   "last_x": 2.22,
+   "last_x": 1.98,
    "max_x": 2.22,
    "min_x": 1.0,
    "result": "hedef"
@@ -810,8 +806,8 @@
    "symbol": "SOLC",
    "time": 1797822424.8288121,
    "entry": 0.0002189,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.06,
+   "max_x": 1.06,
    "min_x": 1.0,
    "result": ""
   }
