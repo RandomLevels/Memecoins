@@ -1,10 +1,5 @@
 {
  "watch": {
-  "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump": 1797767513.85061,
-  "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump": 1797767513.85061,
-  "36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump": 1797767513.85061,
-  "G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump": 1797767513.85061,
-  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797767513.85061,
   "EFuoP3ECPwToG37wv2GV7kSPcQbwVHuygGcEbyVWpump": 1797769120.391301,
   "9LyFrnsTJCF9byFNbmsd8sDDdfXMkbehBs3KimxpRUNE": 1797769120.391301,
   "J1cxscMCMtaPuz1ZHeGtY8XmzbBoRjJEBBHonFgFpump": 1797769120.391301,
@@ -131,7 +126,12 @@
   "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump": 1797809147.3158438,
   "7jxFeDLDTZT2eeeDmPQEFYk6dSMYVjfKJXgVWX7epump": 1797809147.3158438,
   "GKa5rhYpCPY94M65pF6fEbZizKUMS1xDmczSJBMYztrd": 1797809147.3158438,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797809147.3158438
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797809147.3158438,
+  "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797811251.479322,
+  "4FjSfawhiU7sxPPXMPW7usu5dKVubS1u9XfMLat6pump": 1797811251.479322,
+  "5jC1ALpUDKvQpSBUPS273v3YdSsGzduc8Fw3xjYUpump": 1797811251.479322,
+  "EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump": 1797811251.479322,
+  "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": 1797811251.479322
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -759,7 +759,7 @@
    "symbol": "FROGBOY",
    "time": 1797799777.3320403,
    "entry": 0.000366,
-   "last_x": 0.36,
+   "last_x": 0.39,
    "max_x": 1.0,
    "min_x": 0.36,
    "result": "stop"
@@ -768,10 +768,28 @@
    "symbol": "ETHCH",
    "time": 1797804684.1028364,
    "entry": 0.0002056,
-   "last_x": 0.31,
+   "last_x": 0.26,
    "max_x": 1.0,
-   "min_x": 0.31,
+   "min_x": 0.26,
    "result": "stop"
+  },
+  "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": {
+   "symbol": "SCLAUDE",
+   "time": 1797811251.479322,
+   "entry": 0.0002531,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
+   "symbol": "MISANTHROPIC",
+   "time": 1797811251.479322,
+   "entry": 0.0006942,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
