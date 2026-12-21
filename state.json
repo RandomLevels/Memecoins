@@ -1,12 +1,5 @@
 {
  "watch": {
-  "HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup": 1797843309.1230013,
-  "BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump": 1797843309.1230013,
-  "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797843309.1230013,
-  "DMb8HBexXP52MQpG6J88kw2k3SrJi1MgPKm3SndEpump": 1797843309.1230013,
-  "Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump": 1797843309.1230013,
-  "GxomosiB7ftJTCCYFYHs61gYatSjXN4KhKx5neufpump": 1797843309.1230013,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797843309.1230013,
   "27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump": 1797846252.6499429,
   "22JLsEGfDDsMPH9Jrkck8sTRpLbYBHRtBz3skk7Hpump": 1797846252.6499429,
   "3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump": 1797846252.6499429,
@@ -107,7 +100,16 @@
   "Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump": 1797885895.724886,
   "G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc": 1797885895.724886,
   "DqpPHofwThJjeATUwwfBKMTRhsedNxRSPZiJEmWmCQQH": 1797885895.724886,
-  "2W5pHcvWbF14aXi4EwkoWAtjxH3fYFDjV6wq8C2Spump": 1797885895.724886
+  "2W5pHcvWbF14aXi4EwkoWAtjxH3fYFDjV6wq8C2Spump": 1797885895.724886,
+  "Hn7xiYugATcBrikktZUg2wZ1FWi1SbPJ5pwSwLFQ4gza": 1797888085.6258683,
+  "EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump": 1797888085.6258683,
+  "B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": 1797888085.6258683,
+  "2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump": 1797888085.6258683,
+  "2PbKrx19EaGAE9pBrwA5eFFc64W3q4EbNJWRpiCNpump": 1797888085.6258683,
+  "BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH": 1797888085.6258683,
+  "DBDSsNJLxP6eUY1fVnRVrGwhtMiroyXEQh2FaW8bhide": 1797888085.6258683,
+  "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump": 1797888085.6258683,
+  "8Lv2MPUETLrGXAj2ngHzDKQkmcUar3up45GjXL6Upump": 1797888085.6258683
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -834,7 +836,7 @@
    "symbol": "BUBU",
    "time": 1797874000.2761648,
    "entry": 0.0001859,
-   "last_x": 0.92,
+   "last_x": 0.98,
    "max_x": 1.0,
    "min_x": 0.89,
    "result": ""
@@ -843,17 +845,17 @@
    "symbol": "CC",
    "time": 1797885895.724886,
    "entry": 0.0005941,
-   "last_x": 1.0,
+   "last_x": 0.62,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.62,
+   "result": "stop"
   },
   "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": {
    "symbol": "Cheesemas",
    "time": 1797885895.724886,
    "entry": 0.0003086,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.1,
+   "max_x": 1.1,
    "min_x": 1.0,
    "result": ""
   }
