@@ -80,7 +80,15 @@
   "8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump": 1797852102.8105588,
   "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": 1797854587.9414637,
   "AR2Gom61sUwyi9kCboukDd8UbbPKu5L73shmjfx7pump": 1797854587.9414637,
-  "9S6zmSTc5WhupHMwQDYePnGt1Q4QrayNoxtto4jSpump": 1797854587.9414637
+  "9S6zmSTc5WhupHMwQDYePnGt1Q4QrayNoxtto4jSpump": 1797854587.9414637,
+  "9pptaS4L5thfQaNs84hnabW9t7R9KeKJbXjnZxphpump": 1797857765.7139282,
+  "HEh5hEFXPn1YqzaLbABxRakrjjgsGrmyNtuwK1DJpump": 1797857765.7139282,
+  "iuCWuVQjPiTHrpZyA36bgeHKodUHxPRSw1cfwPvpump": 1797857765.7139282,
+  "A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump": 1797857765.7139282,
+  "5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797857765.7139282,
+  "4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump": 1797857765.7139282,
+  "3DnJ9q8HtQ8dWRyr7GKxFmhpseVfz8Cpxej7RsJUpump": 1797857765.7139282,
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797857765.7139282
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -798,7 +806,7 @@
    "symbol": "MYSANTA",
    "time": 1797852102.8105588,
    "entry": 0.0002471,
-   "last_x": 0.98,
+   "last_x": 0.99,
    "max_x": 1.0,
    "min_x": 0.98,
    "result": ""
