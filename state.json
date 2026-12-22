@@ -1,10 +1,5 @@
 {
  "watch": {
-  "95MXiD6Z7yWbsjdH7oXNATe7ahUNoKGDvyiXVwSxpump": 1797937004.745259,
-  "F51YWPXaFXpKCrxsrbzj1BGBmB9YjqwBJoGxN5o5pump": 1797937004.745259,
-  "9mLsqiSZNVoFZuMsjXHr1RWhdo83NF7sFYrBNHz9pump": 1797937004.745259,
-  "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump": 1797937004.745259,
-  "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": 1797937004.745259,
   "5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump": 1797939050.0004973,
   "AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ": 1797939050.0004973,
   "BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot": 1797941550.6585715,
@@ -135,7 +130,18 @@
   "ECMi7zsSKzx8s5YVLFtaosLNtmhbS6f2Dwfp16n7pump": 1797978434.695775,
   "GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump": 1797978434.695775,
   "14ecLJ1dBj98jdePfXbgNmYum2g6HmCY2qKWQ8XEpump": 1797978434.695775,
-  "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump": 1797978434.695775
+  "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump": 1797978434.695775,
+  "3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE": 1797980335.3859587,
+  "A455ap9tuSkdVL54myMY9jR5YzE8iTJbwKHcFmDorniq": 1797980335.3859587,
+  "7B3xKjBMLuMmkuVtNCmia4nwgof37v4XSEdTefdMmZEC": 1797980335.3859587,
+  "FZhbGPASBsajbJbwUqpamGVnYv8rpwHxR13Vmic5pump": 1797980335.3859587,
+  "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": 1797980335.3859587,
+  "8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797980335.3859587,
+  "26QehLqaR4KSGpNHHRiqXSRLjRn5gUx6f8hGEerZ412c": 1797980335.3859587,
+  "RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump": 1797980335.3859587,
+  "3bdmrWR32cKAWzpikbPJ5RxM6KHgDfxXgexCe3NbDZEC": 1797980335.3859587,
+  "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS": 1797980335.3859587,
+  "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump": 1797980335.3859587
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -979,7 +985,7 @@
    "symbol": "zANT",
    "time": 1797974296.5144935,
    "entry": 0.0001534,
-   "last_x": 1.75,
+   "last_x": 1.01,
    "max_x": 1.75,
    "min_x": 1.0,
    "result": "hedef"
@@ -997,7 +1003,7 @@
    "symbol": "GRINCH",
    "time": 1797976464.7103665,
    "entry": 0.0002283,
-   "last_x": 0.51,
+   "last_x": 1.0,
    "max_x": 1.0,
    "min_x": 0.51,
    "result": "stop"
@@ -1006,17 +1012,17 @@
    "symbol": "NOTE",
    "time": 1797976464.7103665,
    "entry": 0.0001998,
-   "last_x": 0.96,
+   "last_x": 0.38,
    "max_x": 1.0,
-   "min_x": 0.96,
-   "result": ""
+   "min_x": 0.38,
+   "result": "stop"
   },
   "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": {
    "symbol": "ROBO",
    "time": 1797978434.695775,
    "entry": 0.0001844,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.29,
+   "max_x": 1.29,
    "min_x": 1.0,
    "result": ""
   }
