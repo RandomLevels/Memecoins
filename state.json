@@ -1,11 +1,5 @@
 {
  "watch": {
-  "GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump": 1797863714.8452804,
-  "2vK8Uo8tYzef2TWAnHpBwx1wcZsKNysXdG349qGApump": 1797863714.8452804,
-  "5mP7EqohreYTbYvgfTh5faaHYounxDFf4xBMaQZZpump": 1797863714.8452804,
-  "G8NQF5Q9GwEeoCA4FuappzDe4R89YpPfkj4Luo76pump": 1797863714.8452804,
-  "CraqfL116QggM22czMd9SMAqCuPERVi6W5Wc7N9bRXsr": 1797863714.8452804,
-  "295BT92Rigercw9FLGFfxGyun6srx3p66x9M5oEBpump": 1797863714.8452804,
   "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump": 1797866557.2814233,
   "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump": 1797866557.2814233,
   "2jSbhyDY6igTQgYv4bjJKjkcmmUBFDtpyW1vCWi7pump": 1797866557.2814233,
@@ -152,7 +146,12 @@
   "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump": 1797904791.881137,
   "2WVthqDUqTfmKniBvXz2guGwCAJSNTHKGnebUeBvpump": 1797904791.881137,
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797904791.881137,
-  "A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump": 1797904791.881137
+  "A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump": 1797904791.881137,
+  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": 1797907562.1052616,
+  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": 1797907562.1052616,
+  "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797907562.1052616,
+  "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": 1797907562.1052616,
+  "AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump": 1797907562.1052616
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -906,7 +905,7 @@
    "symbol": "OBLIT",
    "time": 1797896366.6201723,
    "entry": 0.0002468,
-   "last_x": 0.58,
+   "last_x": 0.61,
    "max_x": 1.0,
    "min_x": 0.35,
    "result": "stop"
@@ -915,8 +914,8 @@
    "symbol": "CLANKER",
    "time": 1797898243.356388,
    "entry": 0.0006876,
-   "last_x": 0.94,
-   "max_x": 1.0,
+   "last_x": 1.11,
+   "max_x": 1.11,
    "min_x": 0.94,
    "result": ""
   },
@@ -924,7 +923,7 @@
    "symbol": "Pilly",
    "time": 1797901441.7471411,
    "entry": 0.0007835,
-   "last_x": 0.87,
+   "last_x": 0.88,
    "max_x": 1.0,
    "min_x": 0.87,
    "result": ""
