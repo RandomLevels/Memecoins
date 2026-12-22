@@ -1,7 +1,5 @@
 {
  "watch": {
-  "5Vzy5286H275GXyU4tgEk25kXztTRi16o3LGA91Rpump": 1797939050.0004973,
-  "AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ": 1797939050.0004973,
   "BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot": 1797941550.6585715,
   "GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump": 1797941550.6585715,
   "C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump": 1797941550.6585715,
@@ -143,7 +141,15 @@
   "98njWv4xv188tTeHi92mFKJPBngWpu17kMQ9YUZupump": 1797982110.5923486,
   "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797982110.5923486,
   "37wAQdPiotA5AnBxMRHeG2JxWXPRz8KYz9Y5E52Ypump": 1797982110.5923486,
-  "CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump": 1797982110.5923486
+  "CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump": 1797982110.5923486,
+  "HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump": 1797983952.183429,
+  "B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU": 1797983952.183429,
+  "FmjGxDHWKnT9oc4TgT2EvZZHSCgWao75vEDDoYYkpump": 1797983952.183429,
+  "wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump": 1797983952.183429,
+  "GxtCiXhVE7avLC6CA5c1Y5oSCNNuWjALcP8vmofgpump": 1797983952.183429,
+  "2gAjYWfmi3FnN6fLfRturuRzfSzkroR62sTdE2Kqpump": 1797983952.183429,
+  "5zwvT7rX36oPBqoXocZ2UgM3mXqdjXReQEDfjFN7pump": 1797983952.183429,
+  "2319mMeRVm124PvYN8QXcGWDYr2XnJiyDKcGxYRcpump": 1797983952.183429
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -987,7 +993,7 @@
    "symbol": "zANT",
    "time": 1797974296.5144935,
    "entry": 0.0001534,
-   "last_x": 0.69,
+   "last_x": 1.07,
    "max_x": 1.75,
    "min_x": 0.69,
    "result": "hedef"
@@ -1005,7 +1011,7 @@
    "symbol": "GRINCH",
    "time": 1797976464.7103665,
    "entry": 0.0002283,
-   "last_x": 1.16,
+   "last_x": 0.87,
    "max_x": 1.16,
    "min_x": 0.51,
    "result": "stop"
@@ -1014,7 +1020,7 @@
    "symbol": "NOTE",
    "time": 1797976464.7103665,
    "entry": 0.0001998,
-   "last_x": 0.38,
+   "last_x": 0.52,
    "max_x": 1.0,
    "min_x": 0.38,
    "result": "stop"
@@ -1023,7 +1029,7 @@
    "symbol": "ROBO",
    "time": 1797978434.695775,
    "entry": 0.0001844,
-   "last_x": 1.89,
+   "last_x": 1.8,
    "max_x": 1.89,
    "min_x": 1.0,
    "result": "hedef"
@@ -1032,19 +1038,19 @@
    "symbol": "ZSHIB",
    "time": 1797982110.5923486,
    "entry": 0.0002004,
-   "last_x": 1.0,
+   "last_x": 0.9,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.9,
    "result": ""
   },
   "DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": {
    "symbol": "KISHU",
    "time": 1797982110.5923486,
    "entry": 0.0002122,
-   "last_x": 1.0,
+   "last_x": 0.3,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.3,
+   "result": "stop"
   }
  }
 }
