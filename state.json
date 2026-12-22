@@ -92,7 +92,13 @@
   "7V97mtgrdBbbU22zY2msogjCH7UZ9e2iKhzPSZuzwQRM": 1797953497.1343546,
   "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797953497.1343546,
   "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump": 1797953497.1343546,
-  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": 1797953497.1343546
+  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": 1797953497.1343546,
+  "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump": 1797956523.6255946,
+  "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump": 1797956523.6255946,
+  "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj": 1797956523.6255946,
+  "8J2Aki7mWHjsQ5yp6fQK8huBY3xqa95FFKvPaF1LF5wK": 1797956523.6255946,
+  "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump": 1797956523.6255946,
+  "5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump": 1797956523.6255946
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -909,7 +915,7 @@
    "symbol": "ADA",
    "time": 1797948105.2191358,
    "entry": 0.0001743,
-   "last_x": 2.23,
+   "last_x": 1.65,
    "max_x": 2.23,
    "min_x": 1.0,
    "result": "hedef"
@@ -918,19 +924,19 @@
    "symbol": "Grinch",
    "time": 1797948105.2191358,
    "entry": 0.0006963,
-   "last_x": 1.15,
+   "last_x": 0.92,
    "max_x": 1.2,
-   "min_x": 1.0,
+   "min_x": 0.92,
    "result": ""
   },
   "DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump": {
    "symbol": "Trilly",
    "time": 1797953497.1343546,
    "entry": 0.0003152,
-   "last_x": 1.0,
+   "last_x": 0.21,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.21,
+   "result": "stop"
   }
  }
 }
