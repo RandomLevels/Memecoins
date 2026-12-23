@@ -105,7 +105,13 @@
   "8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump": 1798055689.5121357,
   "5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump": 1798055689.5121357,
   "7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump": 1798055689.5121357,
-  "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1798055689.5121357
+  "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1798055689.5121357,
+  "41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump": 1798057535.451424,
+  "9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump": 1798057535.451424,
+  "EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump": 1798057535.451424,
+  "CULT9bTDd6UVVMfwNviBgfkNv5tARvDWoGreJRhentai": 1798057535.451424,
+  "HF4NAYsqkehVtva9YpxRiugQeozrwX8Zxfo7hU5Rpump": 1798057535.451424,
+  "8TVr3U85V3Uazkxd5DJbmzdUWaxhQdEGNNGJ7eNTpump": 1798057535.451424
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1057,34 +1063,34 @@
    "symbol": "CHIPS",
    "time": 1798045027.1960168,
    "entry": 8.799e-05,
-   "last_x": 0.66,
+   "last_x": 0.44,
    "max_x": 1.07,
-   "min_x": 0.66,
+   "min_x": 0.44,
    "result": "stop"
   },
   "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
    "symbol": "NETCHY",
    "time": 1798047384.0294023,
    "entry": 0.000156,
-   "last_x": 0.4,
+   "last_x": 0.13,
    "max_x": 1.0,
-   "min_x": 0.4,
+   "min_x": 0.13,
    "result": "stop"
   },
   "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump": {
    "symbol": "humanso",
    "time": 1798049954.7323084,
    "entry": 0.0002685,
-   "last_x": 0.18,
+   "last_x": 0.16,
    "max_x": 1.0,
-   "min_x": 0.18,
+   "min_x": 0.16,
    "result": "stop"
   },
   "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": {
    "symbol": "KEKIUS",
    "time": 1798053308.1969032,
    "entry": 0.0001731,
-   "last_x": 0.53,
+   "last_x": 0.58,
    "max_x": 1.0,
    "min_x": 0.53,
    "result": "stop"
