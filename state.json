@@ -1,9 +1,5 @@
 {
  "watch": {
-  "5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump": 1798020542.418353,
-  "ECTJQQNApJ4Q4t11PUmRSkcw2urmQapcWLtxHApGpump": 1798020542.418353,
-  "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump": 1798020542.418353,
-  "EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH": 1798020542.418353,
   "GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump": 1798023109.9846067,
   "BZN986xKnqK2QAhp9xvdzf92giZE8xjCW6vsiZaqzZ93": 1798023109.9846067,
   "6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump": 1798023109.9846067,
@@ -117,7 +113,20 @@
   "6ZDaKvguvWEURSi6tE8YfgDjgPv8TcHPd9pPqyT2pump": 1798061942.072599,
   "7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump": 1798061942.072599,
   "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1798061942.072599,
-  "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump": 1798061942.072599
+  "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump": 1798061942.072599,
+  "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": 1798064245.7649074,
+  "3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump": 1798064245.7649074,
+  "2ggEZxifU8Xpb9LHf5qhfPj11ZhfeFqLWUZAMhZGpump": 1798064245.7649074,
+  "5CEToedhxuUdwTpM8DSnhZGNQnjPaeJ1fXp2Xsjjbite": 1798064245.7649074,
+  "FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump": 1798064245.7649074,
+  "4G74bu2c6CWQfWtLGm6GW6kV2r4qu6tETWQoCnfcpump": 1798064245.7649074,
+  "3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump": 1798064245.7649074,
+  "76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump": 1798064245.7649074,
+  "9ZSv3N1Z2qQw3xsDfiBWG4cVLRHWRAmh6iauT214pump": 1798064245.7649074,
+  "HHDy5abesYs3oHazXHsdmHBYvmvFH6xontUEjPUtpump": 1798064245.7649074,
+  "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump": 1798064245.7649074,
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798064245.7649074,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798064245.7649074
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1087,7 +1096,7 @@
    "symbol": "humanso",
    "time": 1798049954.7323084,
    "entry": 0.0002685,
-   "last_x": 0.13,
+   "last_x": 0.14,
    "max_x": 1.0,
    "min_x": 0.11,
    "result": "stop"
@@ -1096,7 +1105,7 @@
    "symbol": "KEKIUS",
    "time": 1798053308.1969032,
    "entry": 0.0001731,
-   "last_x": 0.52,
+   "last_x": 0.68,
    "max_x": 1.0,
    "min_x": 0.52,
    "result": "stop"
@@ -1105,16 +1114,16 @@
    "symbol": "Monkey",
    "time": 1798059873.8844612,
    "entry": 0.0002088,
-   "last_x": 0.64,
+   "last_x": 0.3,
    "max_x": 1.0,
-   "min_x": 0.64,
+   "min_x": 0.3,
    "result": "stop"
   },
   "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
    "symbol": "ELONIUS",
    "time": 1798059873.8844612,
    "entry": 0.0003112,
-   "last_x": 0.82,
+   "last_x": 0.93,
    "max_x": 1.0,
    "min_x": 0.82,
    "result": ""
