@@ -1,11 +1,5 @@
 {
  "watch": {
-  "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump": 1797956523.6255946,
-  "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump": 1797956523.6255946,
-  "6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj": 1797956523.6255946,
-  "8J2Aki7mWHjsQ5yp6fQK8huBY3xqa95FFKvPaF1LF5wK": 1797956523.6255946,
-  "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump": 1797956523.6255946,
-  "5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump": 1797956523.6255946,
   "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump": 1797959390.247414,
   "DM2uMTjVbHiu6UGeaq4eR3msA3XxG4rfa48quYP2pump": 1797959390.247414,
   "Hb8TGu7KMqYQJ7TgkHy94LMYKVkdyyPkrcKomsXHz7rL": 1797959390.247414,
@@ -153,7 +147,17 @@
   "Ab3uAro4WftNC3GZ5TAWFe8eZrRti5aSEawLswVkAvXZ": 1797998886.5648637,
   "6YezRDmPfvBE1z3YF9YYah1EjNW57MKeawS4vyoymYa9": 1797998886.5648637,
   "HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump": 1797998886.5648637,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797998886.5648637
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797998886.5648637,
+  "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798001772.9375284,
+  "H5MuoKi791LFJb8euMZTbXm9MgfvEzYDgMZQptW6pump": 1798001772.9375284,
+  "EF6LzZygmgHyQmKe3Fba9LBbvEYL18t1WkdFrQVGpump": 1798001772.9375284,
+  "GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump": 1798001772.9375284,
+  "DMMRS7QGD9m2jRhNDngWx6H8vaanxKzXv4EdvjTGVERN": 1798001772.9375284,
+  "DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump": 1798001772.9375284,
+  "3FHuors9symJcJVCdEbqvBg8JAmRjLCh3Keg4J1spump": 1798001772.9375284,
+  "926Vy5JSNgrp7UWugDS2SihY4wLo8DCpjxTh4uDtzJMS": 1798001772.9375284,
+  "8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump": 1798001772.9375284,
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798001772.9375284
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1069,7 +1073,7 @@
    "symbol": "SYRUP",
    "time": 1797993041.81388,
    "entry": 0.0004045,
-   "last_x": 0.39,
+   "last_x": 0.42,
    "max_x": 1.0,
    "min_x": 0.39,
    "result": "stop"
@@ -1078,8 +1082,8 @@
    "symbol": "SOLG",
    "time": 1797995860.4136314,
    "entry": 0.0003028,
-   "last_x": 1.42,
-   "max_x": 1.42,
+   "last_x": 1.74,
+   "max_x": 1.74,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -1087,10 +1091,10 @@
    "symbol": "ZEPE",
    "time": 1797998886.5648637,
    "entry": 0.0002613,
-   "last_x": 1.0,
+   "last_x": 0.22,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.22,
+   "result": "stop"
   }
  }
 }
