@@ -1,15 +1,5 @@
 {
  "watch": {
-  "ESkDZ93ZHVzHthJMuosNYZny1rDhUNVZ9VGaCrsEpump": 1798007232.9529977,
-  "9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump": 1798007232.9529977,
-  "7gF7uMzMXGUQGqwpt9UW6RqQ8vHPm9pLYwiJqvTfpump": 1798007232.9529977,
-  "3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump": 1798007232.9529977,
-  "8unpWEC5XTY3fbiPhCdcBUeg341BZjHQn33eme9qhego": 1798007232.9529977,
-  "7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump": 1798007232.9529977,
-  "rbVBUQbAQvTdYAy5PpUAFQ9SKCxCkFCA6c1kjRRpump": 1798007232.9529977,
-  "7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump": 1798007232.9529977,
-  "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND": 1798007232.9529977,
-  "57F7mENpbS6QNCCdt6Vdm698ea4Lr3Xy3yXdBqLspump": 1798007232.9529977,
   "HpQ1sE9Z3p9ai2uyV7aYQ1G7h88CWzXMrQs4qMWrpump": 1798011593.3281963,
   "4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA": 1798011593.3281963,
   "8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump": 1798011593.3281963,
@@ -103,7 +93,17 @@
   "DEyeDEgzCL5Qfz9F58NKySrCgHGd1i2FC6qkSXQnXB6r": 1798049954.7323084,
   "Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump": 1798049954.7323084,
   "HWjeNZfpthHHHfRJm1XpuvfW73C2QdoS3ZHVDAEipump": 1798049954.7323084,
-  "HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD": 1798049954.7323084
+  "HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD": 1798049954.7323084,
+  "GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump": 1798053308.1969032,
+  "9GMBwg1EoDPRu7YmNWHFWrMdz7HsE9CrqUXmNWYVpump": 1798053308.1969032,
+  "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump": 1798053308.1969032,
+  "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump": 1798053308.1969032,
+  "71o2bQRc6uf74h4p2o9TB9NQSwWcLub991kcQTt7pump": 1798053308.1969032,
+  "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump": 1798053308.1969032,
+  "4yvcHJjXLaswtqhQsh1vySwKfpecA5MakGwMLMqapump": 1798053308.1969032,
+  "6drt3ytabRoAwVzkLYpb7czmdA6cqX5pSCswuFUvpump": 1798053308.1969032,
+  "gwBsw8adumY9RytXDSvGwSDsdahdGfBokzLunwQVCjf": 1798053308.1969032,
+  "2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump": 1798053308.1969032
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1055,8 +1055,8 @@
    "symbol": "CHIPS",
    "time": 1798045027.1960168,
    "entry": 8.799e-05,
-   "last_x": 0.93,
-   "max_x": 1.0,
+   "last_x": 1.07,
+   "max_x": 1.07,
    "min_x": 0.79,
    "result": "stop"
   },
@@ -1064,7 +1064,7 @@
    "symbol": "NETCHY",
    "time": 1798047384.0294023,
    "entry": 0.000156,
-   "last_x": 0.42,
+   "last_x": 0.47,
    "max_x": 1.0,
    "min_x": 0.42,
    "result": "stop"
@@ -1073,6 +1073,15 @@
    "symbol": "humanso",
    "time": 1798049954.7323084,
    "entry": 0.0002685,
+   "last_x": 0.67,
+   "max_x": 1.0,
+   "min_x": 0.67,
+   "result": "stop"
+  },
+  "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": {
+   "symbol": "KEKIUS",
+   "time": 1798053308.1969032,
+   "entry": 0.0001731,
    "last_x": 1.0,
    "max_x": 1.0,
    "min_x": 1.0,
