@@ -1,8 +1,5 @@
 {
  "watch": {
-  "Cxiy96TVx6SBzLAh8zKrvSRwTzQyTySQUWJGF8zPpump": 1798025258.617851,
-  "9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump": 1798025258.617851,
-  "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798025258.617851,
   "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump": 1798027503.6931436,
   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": 1798027503.6931436,
   "6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump": 1798027503.6931436,
@@ -142,7 +139,15 @@
   "97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump": 1798068383.3478625,
   "H4RiX1QqAutg7ioZDtcXPvKm93QKxKsa2awBh3gKpump": 1798068383.3478625,
   "8jWkgjDgLDiikf6yMQbrBEZHFvT5BsnqvGgpJSm9Bdbz": 1798068383.3478625,
-  "3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS": 1798068383.3478625
+  "3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS": 1798068383.3478625,
+  "21dsjBi5vYRYNiJDAvVHf82j7JGK8QmuppvdqCqWpump": 1798070263.4846792,
+  "7D7JNGiGyRsLS2UcZiaH6b3E5WbqYMsT74NBketEpump": 1798070263.4846792,
+  "LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY": 1798070263.4846792,
+  "DVd4TopCBsrCJnjhuNsLESVAnJLvQguC7y1HXMBUpump": 1798070263.4846792,
+  "AURfJQAiv7cdVk55vfjzRQBnXtLHAodUp1GGeBkfDAk5": 1798070263.4846792,
+  "3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump": 1798070263.4846792,
+  "G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump": 1798070263.4846792,
+  "DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump": 1798070263.4846792
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1139,7 +1144,7 @@
    "symbol": "ELONIUS",
    "time": 1798059873.8844612,
    "entry": 0.0003112,
-   "last_x": 0.94,
+   "last_x": 0.75,
    "max_x": 1.0,
    "min_x": 0.74,
    "result": "stop"
@@ -1148,16 +1153,16 @@
    "symbol": "QBTC",
    "time": 1798066495.4239485,
    "entry": 0.0002378,
-   "last_x": 0.73,
+   "last_x": 0.69,
    "max_x": 1.0,
-   "min_x": 0.73,
+   "min_x": 0.69,
    "result": "stop"
   },
   "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
    "symbol": "PLEDGY",
    "time": 1798066495.4239485,
    "entry": 0.0001993,
-   "last_x": 0.77,
+   "last_x": 0.89,
    "max_x": 1.0,
    "min_x": 0.77,
    "result": "stop"
