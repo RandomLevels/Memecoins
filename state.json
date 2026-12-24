@@ -1,8 +1,5 @@
 {
  "watch": {
-  "4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump": 1798030600.221605,
-  "5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump": 1798030600.221605,
-  "7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump": 1798030600.221605,
   "FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi": 1798033758.8746088,
   "FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA": 1798033758.8746088,
   "6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump": 1798033758.8746088,
@@ -154,7 +151,22 @@
   "AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump": 1798072685.0300875,
   "58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump": 1798072685.0300875,
   "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump": 1798072685.0300875,
-  "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798072685.0300875
+  "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798072685.0300875,
+  "7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump": 1798076676.781411,
+  "9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump": 1798076676.781411,
+  "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump": 1798076676.781411,
+  "AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump": 1798076676.781411,
+  "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump": 1798076676.781411,
+  "2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH": 1798076676.781411,
+  "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump": 1798076676.781411,
+  "9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ": 1798076676.781411,
+  "56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump": 1798076676.781411,
+  "9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump": 1798076676.781411,
+  "7iwQXUQiJXzFLjqTHbzvgpjnv9N2htdyr6GLnARupump": 1798076676.781411,
+  "7gEDWVEaXFi9AtSeG7hZyUgESYG1DJXXtqJAFf4tpump": 1798076676.781411,
+  "7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump": 1798076676.781411,
+  "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump": 1798076676.781411,
+  "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798076676.781411
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1160,7 +1172,7 @@
    "symbol": "QBTC",
    "time": 1798066495.4239485,
    "entry": 0.0002378,
-   "last_x": 0.62,
+   "last_x": 0.79,
    "max_x": 1.0,
    "min_x": 0.62,
    "result": "stop"
@@ -1169,7 +1181,7 @@
    "symbol": "PLEDGY",
    "time": 1798066495.4239485,
    "entry": 0.0001993,
-   "last_x": 0.67,
+   "last_x": 0.87,
    "max_x": 1.0,
    "min_x": 0.67,
    "result": "stop"
@@ -1178,10 +1190,10 @@
    "symbol": "XMAS",
    "time": 1798072685.0300875,
    "entry": 0.000312,
-   "last_x": 1.0,
+   "last_x": 0.3,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.3,
+   "result": "stop"
   }
  }
 }
