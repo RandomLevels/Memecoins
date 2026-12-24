@@ -1,9 +1,5 @@
 {
  "watch": {
-  "B5oqVJCjReGwmL3cwuptQYX7ZKrjMDSugS5cEQ2Cbond": 1798107269.4097817,
-  "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": 1798107269.4097817,
-  "6ar4nHRTmCRgoixBSuWgwK2oKAqpDP75WGx1HCtPVQ2p": 1798107269.4097817,
-  "8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump": 1798107269.4097817,
   "FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump": 1798110013.9507148,
   "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU": 1798110013.9507148,
   "5SDYdKvwLPk3ghcVqjr94S9otATHTYa9KcdmexonXLdg": 1798110013.9507148,
@@ -116,9 +112,17 @@
   "4GLgrxNEjgi77jwZWLuBx3pgpCfFWu86ozKx1o2apump": 1798148225.0396345,
   "3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump": 1798148225.0396345,
   "Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump": 1798148225.0396345,
-  "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798148225.0396345,
-  "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": 1798148225.0396345,
-  "FBCRJeBfZh3uJJH9jci7nB1msfQu61pM1dwEpe2gMMB5": 1798148225.0396345
+  "FBCRJeBfZh3uJJH9jci7nB1msfQu61pM1dwEpe2gMMB5": 1798148225.0396345,
+  "7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump": 1798150494.1679027,
+  "5Y7A4zLdsXkBZJ1hxn2DHogeXKgy39LmVFFHKU12hTUo": 1798150494.1679027,
+  "matMa9owYCqEeiQ7ctoFDsYbjsufnbHZBLA3x1dRLne": 1798150494.1679027,
+  "5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump": 1798150494.1679027,
+  "9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump": 1798150494.1679027,
+  "GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump": 1798150494.1679027,
+  "Awho1TomV5ZiaEK5VS4B8woaLJT6x4cxyNGL4goJgrwV": 1798150494.1679027,
+  "2yJRr1RYiuv9gSwCq5J5u4gEHXpz88QCQs2Eu66Lpump": 1798150494.1679027,
+  "8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump": 1798150494.1679027,
+  "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump": 1798150494.1679027
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1263,6 +1267,33 @@
    "max_x": 1.0,
    "min_x": 0.01,
    "result": "stop"
+  },
+  "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": {
+   "symbol": "SI",
+   "time": 1798150494.1679027,
+   "entry": 0.000892,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": {
+   "symbol": "ONLYPUMP",
+   "time": 1798150494.1679027,
+   "entry": 0.0004722,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
+   "symbol": "SA",
+   "time": 1798150494.1679027,
+   "entry": 0.0002618,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
