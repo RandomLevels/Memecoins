@@ -1,10 +1,5 @@
 {
  "watch": {
-  "8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump": 1798098278.5064812,
-  "HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump": 1798098278.5064812,
-  "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump": 1798098278.5064812,
-  "7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump": 1798098278.5064812,
-  "8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump": 1798098278.5064812,
   "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798101494.2071345,
   "EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy": 1798101494.2071345,
   "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump": 1798101494.2071345,
@@ -104,7 +99,15 @@
   "HNMpZFAxbU7syxgJQ3x8wby4WSxN5WfFhHEjCu7gvDpE": 1798139580.914995,
   "F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump": 1798139580.914995,
   "C5pNdLTiWANL4BXxHa43Pwf9msD6CoAcVtKfDA2pSoLC": 1798139580.914995,
-  "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798139580.914995
+  "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798139580.914995,
+  "HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump": 1798141849.447064,
+  "HLbVUpG79NuPDPmpmbLoq4hNXn7NDQAmBuaXAjvsZMK7": 1798141849.447064,
+  "5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6": 1798141849.447064,
+  "GhWqmrdy2ZMGEXaN1hv7RMn4FjNGpSwAi5MhT4sCpump": 1798141849.447064,
+  "4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump": 1798141849.447064,
+  "8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump": 1798141849.447064,
+  "5boWQHarbxqr2yttprvV6KDcHM74LDvqSoH3R8Bhpump": 1798141849.447064,
+  "CW8dhScf3iJoxJZUzGTknVPezM8MWFQvaSyGXqHTpump": 1798141849.447064
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1209,7 +1212,7 @@
    "symbol": "ZECT",
    "time": 1798132412.87887,
    "entry": 0.0002058,
-   "last_x": 2.23,
+   "last_x": 1.96,
    "max_x": 2.23,
    "min_x": 1.0,
    "result": "hedef"
@@ -1227,28 +1230,28 @@
    "symbol": "ANTC",
    "time": 1798136533.9999573,
    "entry": 0.0002268,
-   "last_x": 0.92,
+   "last_x": 0.59,
    "max_x": 1.0,
-   "min_x": 0.92,
-   "result": ""
+   "min_x": 0.59,
+   "result": "stop"
   },
   "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": {
    "symbol": "RUDOLPH",
    "time": 1798139580.914995,
    "entry": 0.0002225,
-   "last_x": 1.0,
+   "last_x": 0.6,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.6,
+   "result": "stop"
   },
   "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump": {
    "symbol": "SA",
    "time": 1798139580.914995,
    "entry": 0.0001309,
-   "last_x": 1.0,
+   "last_x": 0.01,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.01,
+   "result": "stop"
   }
  }
 }
