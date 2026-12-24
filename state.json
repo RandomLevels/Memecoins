@@ -1,20 +1,5 @@
 {
  "watch": {
-  "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": 1798055689.5121357,
-  "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798055689.5121357,
-  "9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump": 1798055689.5121357,
-  "79tkEHLB8S3zHmpedtBASWmiUXrpRjWJCcpSmbaaAZRC": 1798055689.5121357,
-  "7HDPnTtFV257J37mgQg5F2K4JuXjktC2xP8v7nM1pump": 1798055689.5121357,
-  "8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump": 1798055689.5121357,
-  "5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump": 1798055689.5121357,
-  "7Y4wofkC9bvdqVBkHizkCA8V4sn98458B3JKBRmCpump": 1798055689.5121357,
-  "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1798055689.5121357,
-  "41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump": 1798057535.451424,
-  "9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump": 1798057535.451424,
-  "EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump": 1798057535.451424,
-  "CULT9bTDd6UVVMfwNviBgfkNv5tARvDWoGreJRhentai": 1798057535.451424,
-  "HF4NAYsqkehVtva9YpxRiugQeozrwX8Zxfo7hU5Rpump": 1798057535.451424,
-  "8TVr3U85V3Uazkxd5DJbmzdUWaxhQdEGNNGJ7eNTpump": 1798057535.451424,
   "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": 1798059873.8844612,
   "BfaFcjYHjhWZjbSdQ9AXQgJGK1DgfHQzV3WpWmq5pump": 1798059873.8844612,
   "Fqk1HUjchkWv3xUNZZLj8yoLS8KkN4LHWhFUoywZpump": 1798059873.8844612,
@@ -148,7 +133,10 @@
   "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump": 1798098278.5064812,
   "7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump": 1798098278.5064812,
   "8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump": 1798098278.5064812,
-  "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": 1798098278.5064812
+  "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798101494.2071345,
+  "EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy": 1798101494.2071345,
+  "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump": 1798101494.2071345,
+  "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798101494.2071345
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1199,7 +1187,7 @@
    "symbol": "KolMas",
    "time": 1798088422.2928343,
    "entry": 0.0003521,
-   "last_x": 1.8,
+   "last_x": 1.64,
    "max_x": 2.7,
    "min_x": 0.61,
    "result": "stop"
@@ -1217,10 +1205,19 @@
    "symbol": "QSOLC",
    "time": 1798094092.8745859,
    "entry": 0.000324,
-   "last_x": 3.02,
-   "max_x": 3.02,
+   "last_x": 3.87,
+   "max_x": 3.87,
    "min_x": 1.0,
    "result": "hedef"
+  },
+  "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": {
+   "symbol": "KEKIUS",
+   "time": 1798101494.2071345,
+   "entry": 0.0002248,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
