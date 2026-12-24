@@ -1,10 +1,5 @@
 {
  "watch": {
-  "FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump": 1798110013.9507148,
-  "6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU": 1798110013.9507148,
-  "5SDYdKvwLPk3ghcVqjr94S9otATHTYa9KcdmexonXLdg": 1798110013.9507148,
-  "DFM82mVdPTDkprUAdtYcjjf8ghoEKq1ZhyDALsgXpump": 1798110013.9507148,
-  "EG9Uxg1rB61ji58fPYtrXuQMQ86d7oqetDtZgdWKpump": 1798110013.9507148,
   "H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump": 1798112516.9451675,
   "CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump": 1798112516.9451675,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798112516.9451675,
@@ -126,7 +121,12 @@
   "ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump": 1798152897.6782393,
   "rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump": 1798152897.6782393,
   "5EhMigEPSY8jzWKLwByf89r6xmmb2GgMzYWou2cTpump": 1798152897.6782393,
-  "6Lxc97NPKwB2kCKsfB4JrivhBCzq2agxdYStFgNTpump": 1798152897.6782393
+  "6Lxc97NPKwB2kCKsfB4JrivhBCzq2agxdYStFgNTpump": 1798152897.6782393,
+  "2TChDAa4jHhdW9WGZmn4ZSDcsfdpjAUGt9LTAjZpndwE": 1798154845.312917,
+  "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": 1798154845.312917,
+  "openFetfZiHGjCpa92hF1xUhjtS8Wd31D62Ht3Bevvu": 1798154845.312917,
+  "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": 1798154845.312917,
+  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798154845.312917
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1276,16 +1276,16 @@
    "symbol": "SI",
    "time": 1798150494.1679027,
    "entry": 0.000892,
-   "last_x": 0.96,
+   "last_x": 0.77,
    "max_x": 1.0,
-   "min_x": 0.96,
-   "result": ""
+   "min_x": 0.77,
+   "result": "stop"
   },
   "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": {
    "symbol": "ONLYPUMP",
    "time": 1798150494.1679027,
    "entry": 0.0004722,
-   "last_x": 0.16,
+   "last_x": 0.22,
    "max_x": 1.0,
    "min_x": 0.16,
    "result": "stop"
@@ -1294,7 +1294,7 @@
    "symbol": "SA",
    "time": 1798150494.1679027,
    "entry": 0.0002618,
-   "last_x": 1.27,
+   "last_x": 1.21,
    "max_x": 1.27,
    "min_x": 1.0,
    "result": ""
