@@ -1,16 +1,5 @@
 {
  "watch": {
-  "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": 1798059873.8844612,
-  "BfaFcjYHjhWZjbSdQ9AXQgJGK1DgfHQzV3WpWmq5pump": 1798059873.8844612,
-  "Fqk1HUjchkWv3xUNZZLj8yoLS8KkN4LHWhFUoywZpump": 1798059873.8844612,
-  "GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump": 1798059873.8844612,
-  "EbtrCxYmmcDQyWqn3ZkHeKWSZWUsYqmkN3FCCRQSpump": 1798059873.8844612,
-  "4Ak8cuu1xw6gbukgX75dTMuovsVkyW9onCRpBJPwUY8U": 1798059873.8844612,
-  "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump": 1798059873.8844612,
-  "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump": 1798059873.8844612,
-  "3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump": 1798059873.8844612,
-  "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump": 1798059873.8844612,
-  "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": 1798059873.8844612,
   "2vNheMcHkP6UXGu9UZKsTBpehS6rRJYxZ8S5W7oipump": 1798061942.072599,
   "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump": 1798061942.072599,
   "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump": 1798061942.072599,
@@ -136,7 +125,12 @@
   "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798101494.2071345,
   "EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy": 1798101494.2071345,
   "2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump": 1798101494.2071345,
-  "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798101494.2071345
+  "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798101494.2071345,
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798104392.601373,
+  "Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump": 1798104392.601373,
+  "9Gb8tT6vGNUZ6q7oeUS9XnnRe5XwXLKFBhnE6d5kc8FD": 1798104392.601373,
+  "bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC": 1798104392.601373,
+  "47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump": 1798104392.601373
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1205,8 +1199,8 @@
    "symbol": "QSOLC",
    "time": 1798094092.8745859,
    "entry": 0.000324,
-   "last_x": 3.87,
-   "max_x": 3.87,
+   "last_x": 3.95,
+   "max_x": 3.95,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -1214,10 +1208,10 @@
    "symbol": "KEKIUS",
    "time": 1798101494.2071345,
    "entry": 0.0002248,
-   "last_x": 1.0,
+   "last_x": 0.01,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.01,
+   "result": "stop"
   }
  }
 }
