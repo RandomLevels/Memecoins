@@ -1,11 +1,5 @@
 {
  "watch": {
-  "Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump": 1798091180.9950788,
-  "2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump": 1798091180.9950788,
-  "CFYCTqsdQ5w2YGXTMgx6GCf1pFmfvrpBqVB7nu2759wy": 1798091180.9950788,
-  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1798091180.9950788,
-  "mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump": 1798091180.9950788,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798091180.9950788,
   "6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump": 1798094092.8745859,
   "Gy2iyXYE8PfNLAF2T5kciwtbJf7MAndjEGnTyLPUpump": 1798094092.8745859,
   "B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book": 1798094092.8745859,
@@ -86,7 +80,17 @@
   "BHpznM3keSTmC7KvQCRxYGhVMqV7NXcBfriMWouuARNx": 1798132412.87887,
   "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump": 1798132412.87887,
   "HcjxFgRTW6qZhUgsMinmSor84i62nFLkeX3swgLWpump": 1798132412.87887,
-  "6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH": 1798132412.87887
+  "6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH": 1798132412.87887,
+  "CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump": 1798134626.093449,
+  "BLMfps2SwWWrzoDTAJKWUuuqWrmEY5pY1K5XzGppump": 1798134626.093449,
+  "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump": 1798134626.093449,
+  "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump": 1798134626.093449,
+  "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798134626.093449,
+  "4tbTBcZ8SW2SdhhSjK2L7tL6MkdpWXLTjp8f6HC5pump": 1798134626.093449,
+  "4ufhX8MGHKxVNZnuieVMMePhsRW3AcjzryQgS43Ypump": 1798134626.093449,
+  "5xYELjGTtHWrLimrgmDmF2gfDbRosBLykxKU5PuBVSey": 1798134626.093449,
+  "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 1798134626.093449,
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798134626.093449
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1182,7 +1186,7 @@
    "symbol": "KEKIUS",
    "time": 1798127323.7551088,
    "entry": 0.0004649,
-   "last_x": 2.33,
+   "last_x": 2.18,
    "max_x": 2.48,
    "min_x": 1.0,
    "result": "hedef"
@@ -1191,19 +1195,19 @@
    "symbol": "ZECT",
    "time": 1798132412.87887,
    "entry": 0.0002058,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.38,
+   "max_x": 1.38,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   },
   "CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump": {
    "symbol": "SantaHat",
    "time": 1798132412.87887,
    "entry": 0.0002696,
-   "last_x": 1.0,
+   "last_x": 0.65,
    "max_x": 1.0,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.65,
+   "result": "stop"
   }
  }
 }
