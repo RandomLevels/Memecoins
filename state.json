@@ -85,12 +85,24 @@
   "BLMfps2SwWWrzoDTAJKWUuuqWrmEY5pY1K5XzGppump": 1798134626.093449,
   "BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump": 1798134626.093449,
   "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump": 1798134626.093449,
-  "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": 1798134626.093449,
   "4tbTBcZ8SW2SdhhSjK2L7tL6MkdpWXLTjp8f6HC5pump": 1798134626.093449,
   "4ufhX8MGHKxVNZnuieVMMePhsRW3AcjzryQgS43Ypump": 1798134626.093449,
   "5xYELjGTtHWrLimrgmDmF2gfDbRosBLykxKU5PuBVSey": 1798134626.093449,
   "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 1798134626.093449,
-  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798134626.093449
+  "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798134626.093449,
+  "DjUNWtkd13X9WArBXYnS4qjpRw5hic95665ZWcKvpump": 1798136533.9999573,
+  "8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump": 1798136533.9999573,
+  "2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc": 1798136533.9999573,
+  "GjpysLN3HRho9bw6VcKpW2X5pZqDeNPGbTGckPFvpump": 1798136533.9999573,
+  "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": 1798136533.9999573,
+  "3YPW1FMgpCaZM7iJnPCJaNZs5PemsJ771MZmFToLpump": 1798136533.9999573,
+  "6WLaa9jFhYGYmfnCPMUF6WnSnit1gBe3bpohvnPoCyYL": 1798136533.9999573,
+  "3YDVu5bUSwNKdn7obFsTTqeiWKheRvy5eJqDKvxnHB1G": 1798136533.9999573,
+  "EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump": 1798136533.9999573,
+  "4YMcgmc2oFX62jDxDEhiPwhNjGCFrv4cWpB87AEcpump": 1798136533.9999573,
+  "H6s4u7QW9CCL7R3U2c2kqQgjZHpjoGD14j8S4RuzYXqr": 1798136533.9999573,
+  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1798136533.9999573,
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798136533.9999573
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1186,7 +1198,7 @@
    "symbol": "KEKIUS",
    "time": 1798127323.7551088,
    "entry": 0.0004649,
-   "last_x": 2.18,
+   "last_x": 2.31,
    "max_x": 2.48,
    "min_x": 1.0,
    "result": "hedef"
@@ -1195,8 +1207,8 @@
    "symbol": "ZECT",
    "time": 1798132412.87887,
    "entry": 0.0002058,
-   "last_x": 1.38,
-   "max_x": 1.38,
+   "last_x": 1.74,
+   "max_x": 1.74,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -1204,10 +1216,19 @@
    "symbol": "SantaHat",
    "time": 1798132412.87887,
    "entry": 0.0002696,
-   "last_x": 0.65,
+   "last_x": 0.01,
    "max_x": 1.0,
-   "min_x": 0.65,
+   "min_x": 0.01,
    "result": "stop"
+  },
+  "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": {
+   "symbol": "ANTC",
+   "time": 1798136533.9999573,
+   "entry": 0.0002268,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
