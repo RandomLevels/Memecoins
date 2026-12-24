@@ -1,15 +1,5 @@
 {
  "watch": {
-  "GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump": 1798053308.1969032,
-  "9GMBwg1EoDPRu7YmNWHFWrMdz7HsE9CrqUXmNWYVpump": 1798053308.1969032,
-  "3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump": 1798053308.1969032,
-  "4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump": 1798053308.1969032,
-  "71o2bQRc6uf74h4p2o9TB9NQSwWcLub991kcQTt7pump": 1798053308.1969032,
-  "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump": 1798053308.1969032,
-  "4yvcHJjXLaswtqhQsh1vySwKfpecA5MakGwMLMqapump": 1798053308.1969032,
-  "6drt3ytabRoAwVzkLYpb7czmdA6cqX5pSCswuFUvpump": 1798053308.1969032,
-  "gwBsw8adumY9RytXDSvGwSDsdahdGfBokzLunwQVCjf": 1798053308.1969032,
-  "2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump": 1798053308.1969032,
   "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": 1798055689.5121357,
   "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798055689.5121357,
   "9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump": 1798055689.5121357,
@@ -152,7 +142,13 @@
   "B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book": 1798094092.8745859,
   "FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump": 1798094092.8745859,
   "4vHpcQkio3BYhugh3WUTJyareeNgvAHqj3Mi8Pg5pump": 1798094092.8745859,
-  "qtVgR1TMqB8co6XQES7oGM188Br7yJVeFDdeqb7xFsL": 1798094092.8745859
+  "qtVgR1TMqB8co6XQES7oGM188Br7yJVeFDdeqb7xFsL": 1798094092.8745859,
+  "8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump": 1798098278.5064812,
+  "HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump": 1798098278.5064812,
+  "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump": 1798098278.5064812,
+  "7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump": 1798098278.5064812,
+  "8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump": 1798098278.5064812,
+  "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": 1798098278.5064812
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1185,7 +1181,7 @@
    "symbol": "JUNE",
    "time": 1798085588.4930615,
    "entry": 0.0008724,
-   "last_x": 1.51,
+   "last_x": 1.43,
    "max_x": 1.84,
    "min_x": 1.0,
    "result": "hedef"
@@ -1203,7 +1199,7 @@
    "symbol": "KolMas",
    "time": 1798088422.2928343,
    "entry": 0.0003521,
-   "last_x": 2.7,
+   "last_x": 1.8,
    "max_x": 2.7,
    "min_x": 0.61,
    "result": "stop"
@@ -1221,10 +1217,10 @@
    "symbol": "QSOLC",
    "time": 1798094092.8745859,
    "entry": 0.000324,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 3.02,
+   "max_x": 3.02,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
