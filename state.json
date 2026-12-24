@@ -1,8 +1,5 @@
 {
  "watch": {
-  "H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump": 1798112516.9451675,
-  "CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump": 1798112516.9451675,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798112516.9451675,
   "AtJDKZrGDMpyVYAW1WtaBVfuk14D2apQ5eMGZ89zpump": 1798115008.1710405,
   "EAvZTKBVkKssN3ev3nDnzeq8CxyrenaDrB7vHctgpump": 1798115008.1710405,
   "3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump": 1798115008.1710405,
@@ -126,7 +123,14 @@
   "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": 1798154845.312917,
   "openFetfZiHGjCpa92hF1xUhjtS8Wd31D62Ht3Bevvu": 1798154845.312917,
   "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": 1798154845.312917,
-  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798154845.312917
+  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798154845.312917,
+  "AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o": 1798156709.6645489,
+  "3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump": 1798156709.6645489,
+  "9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump": 1798156709.6645489,
+  "FpwikRAg5F7dP4Hs3NsxD9Ru2sZNuPzJGpGNA7mWUiUz": 1798156709.6645489,
+  "EfoaLSbvc2xYr1dSxWEdcvbcSXhxSMbKR8iqC1dvpump": 1798156709.6645489,
+  "3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump": 1798156709.6645489,
+  "AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump": 1798156709.6645489
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1276,8 +1280,8 @@
    "symbol": "SI",
    "time": 1798150494.1679027,
    "entry": 0.000892,
-   "last_x": 0.77,
-   "max_x": 1.0,
+   "last_x": 1.04,
+   "max_x": 1.04,
    "min_x": 0.77,
    "result": "stop"
   },
@@ -1285,19 +1289,19 @@
    "symbol": "ONLYPUMP",
    "time": 1798150494.1679027,
    "entry": 0.0004722,
-   "last_x": 0.22,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.16,
+   "min_x": 0.0,
    "result": "stop"
   },
   "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
    "symbol": "SA",
    "time": 1798150494.1679027,
    "entry": 0.0002618,
-   "last_x": 1.21,
-   "max_x": 1.27,
+   "last_x": 1.4,
+   "max_x": 1.4,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
