@@ -1,13 +1,5 @@
 {
  "watch": {
-  "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump": 1798148225.0396345,
-  "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798148225.0396345,
-  "D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump": 1798148225.0396345,
-  "2mXwck4uPE7zYSSJ9D92x5zxt7S9EKeYpRVw4nbM5xBn": 1798148225.0396345,
-  "4GLgrxNEjgi77jwZWLuBx3pgpCfFWu86ozKx1o2apump": 1798148225.0396345,
-  "3iAb5g1yu8SFtrqPSfoQkHnosXjWQX7HnfYi94wApump": 1798148225.0396345,
-  "Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump": 1798148225.0396345,
-  "FBCRJeBfZh3uJJH9jci7nB1msfQu61pM1dwEpe2gMMB5": 1798148225.0396345,
   "7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump": 1798150494.1679027,
   "5Y7A4zLdsXkBZJ1hxn2DHogeXKgy39LmVFFHKU12hTUo": 1798150494.1679027,
   "matMa9owYCqEeiQ7ctoFDsYbjsufnbHZBLA3x1dRLne": 1798150494.1679027,
@@ -93,7 +85,12 @@
   "BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC": 1798187852.1004422,
   "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump": 1798187852.1004422,
   "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798190502.6305962,
-  "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798190502.6305962
+  "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798190502.6305962,
+  "CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump": 1798193225.731989,
+  "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump": 1798193225.731989,
+  "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump": 1798193225.731989,
+  "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798193225.731989,
+  "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": 1798193225.731989
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1297,8 +1294,8 @@
    "symbol": "JESUS",
    "time": 1798184912.1860766,
    "entry": 0.0003299,
-   "last_x": 2.09,
-   "max_x": 2.12,
+   "last_x": 2.26,
+   "max_x": 2.26,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -1306,19 +1303,19 @@
    "symbol": "SANT",
    "time": 1798184912.1860766,
    "entry": 0.0004367,
-   "last_x": 0.96,
+   "last_x": 0.79,
    "max_x": 1.21,
-   "min_x": 0.96,
-   "result": ""
+   "min_x": 0.79,
+   "result": "stop"
   },
   "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
    "symbol": "DSI",
    "time": 1798187852.1004422,
    "entry": 0.0002026,
-   "last_x": 1.25,
-   "max_x": 1.25,
+   "last_x": 1.64,
+   "max_x": 1.64,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
