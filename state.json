@@ -1,8 +1,5 @@
 {
  "watch": {
-  "EpWB3C3b9otjyvEkgTi2qfij9u9PJsnthLXBzhafpump": 1798146189.016139,
-  "9AA2orHF2dziWG95pWS7Jf3XrTUPrt6kniobnqDApump": 1798146189.016139,
-  "5AnfoHHXLzs9qStvzE9KypPaC2BdhEHs1A7gdGDRwSVR": 1798146189.016139,
   "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump": 1798148225.0396345,
   "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798148225.0396345,
   "D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump": 1798148225.0396345,
@@ -94,7 +91,9 @@
   "B7EQwNn1KKVx7jcq4se11wb5dDAEEZG6c6VFmHgSpump": 1798187852.1004422,
   "HRgXGXuijXhtHZDcuv5mWLkD1tKxGfJ2fGFN5ApUPzts": 1798187852.1004422,
   "BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC": 1798187852.1004422,
-  "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump": 1798187852.1004422
+  "DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump": 1798187852.1004422,
+  "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798190502.6305962,
+  "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798190502.6305962
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1298,7 +1297,7 @@
    "symbol": "JESUS",
    "time": 1798184912.1860766,
    "entry": 0.0003299,
-   "last_x": 2.12,
+   "last_x": 2.09,
    "max_x": 2.12,
    "min_x": 1.0,
    "result": "hedef"
@@ -1307,17 +1306,17 @@
    "symbol": "SANT",
    "time": 1798184912.1860766,
    "entry": 0.0004367,
-   "last_x": 1.21,
+   "last_x": 0.96,
    "max_x": 1.21,
-   "min_x": 1.0,
+   "min_x": 0.96,
    "result": ""
   },
   "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
    "symbol": "DSI",
    "time": 1798187852.1004422,
    "entry": 0.0002026,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.25,
+   "max_x": 1.25,
    "min_x": 1.0,
    "result": ""
   }
