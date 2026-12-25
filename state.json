@@ -1,13 +1,5 @@
 {
  "watch": {
-  "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": 1798129793.2699218,
-  "7tErrampGFAKEFUQBxXZPAXxxzGR3PpSu8RvmM18j9c3": 1798129793.2699218,
-  "BempRejQAcQPzpn9KwNAsEaVuaBMg2YjU64aHKyWpump": 1798129793.2699218,
-  "3kCfA5VFMGsUtWw8tdSQ5Rb3PTeoQdu14LuCaoadpump": 1798129793.2699218,
-  "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump": 1798129793.2699218,
-  "355suw97etRk9353GZzVvKENFbRCopKrzKxM4RLrpump": 1798129793.2699218,
-  "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": 1798129793.2699218,
-  "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump": 1798129793.2699218,
   "4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump": 1798132412.87887,
   "25YvoqZBwCrHc93mac7RjRJW8NJ8W23PGCFaHiGTpump": 1798132412.87887,
   "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798132412.87887,
@@ -122,12 +114,18 @@
   "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E": 1798168729.6100557,
   "9BP6c3eCkJc3rikFLMQSG5KLhTUfYV6ge4eKgLRbpump": 1798168729.6100557,
   "5oPsBoEtehYc3VxaFTwrd3KqAHbKrZdJ6LPsoQHFpump": 1798168729.6100557,
-  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": 1798172027.9811816,
   "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798172027.9811816,
   "5MWEU3A4ZDKWvVR4d3xFdaqkc5YxWu7UaqsphMECpump": 1798172027.9811816,
   "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump": 1798172027.9811816,
   "HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump": 1798172027.9811816,
-  "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798172027.9811816
+  "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798172027.9811816,
+  "DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump": 1798175089.150535,
+  "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump": 1798175089.150535,
+  "2zMERLkGDC5Ji6DgFQ9JcvThPppGF2i3SwRodzs6pump": 1798175089.150535,
+  "P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump": 1798175089.150535,
+  "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798175089.150535,
+  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": 1798175089.150535,
+  "ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump": 1798175089.150535
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1304,19 +1302,28 @@
    "symbol": "SANTAKEK",
    "time": 1798163079.8425605,
    "entry": 0.0004948,
-   "last_x": 1.24,
+   "last_x": 0.02,
    "max_x": 1.26,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.02,
+   "result": "stop"
   },
   "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": {
    "symbol": "JESUS",
    "time": 1798165823.8098757,
    "entry": 0.0004401,
-   "last_x": 1.41,
+   "last_x": 0.0,
    "max_x": 1.41,
-   "min_x": 1.0,
+   "min_x": 0.0,
    "result": "hedef"
+  },
+  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
+   "symbol": "2099",
+   "time": 1798175089.150535,
+   "entry": 0.0004625,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
