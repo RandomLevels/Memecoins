@@ -1,10 +1,5 @@
 {
  "watch": {
-  "CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump": 1798193225.731989,
-  "F4swWjigMFBFi1FZaG6YJBtHpuPZYeSj3CGBMdiWpump": 1798193225.731989,
-  "AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump": 1798193225.731989,
-  "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798193225.731989,
-  "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": 1798193225.731989,
   "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP": 1798195633.5978992,
   "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump": 1798195633.5978992,
   "BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump": 1798195633.5978992,
@@ -91,7 +86,16 @@
   "5wxmMk9r3jMvqseFeMr5xWLPdqHWvzjoB9XZYoktpum": 1798234654.93411,
   "2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump": 1798234654.93411,
   "6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump": 1798234654.93411,
-  "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": 1798234654.93411
+  "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": 1798234654.93411,
+  "A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump": 1798236879.8252316,
+  "8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump": 1798236879.8252316,
+  "8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump": 1798236879.8252316,
+  "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde": 1798236879.8252316,
+  "FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump": 1798236879.8252316,
+  "5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump": 1798236879.8252316,
+  "7qZxG6ntNkbMmDJM5CEgdcJUqqHGtESGtTEuB6ErWXwr": 1798236879.8252316,
+  "DuBughVsUoxAxN4Kd46TTW7JKAHchTVJfpFBzWvRSk53": 1798236879.8252316,
+  "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": 1798236879.8252316
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1340,7 +1344,7 @@
    "symbol": "GOAT",
    "time": 1798226672.0177524,
    "entry": 0.0002387,
-   "last_x": 1.1,
+   "last_x": 0.83,
    "max_x": 1.47,
    "min_x": 0.59,
    "result": "stop"
@@ -1349,16 +1353,16 @@
    "symbol": "wobbles",
    "time": 1798226672.0177524,
    "entry": 0.0003383,
-   "last_x": 0.75,
+   "last_x": 0.27,
    "max_x": 1.0,
-   "min_x": 0.52,
+   "min_x": 0.27,
    "result": "stop"
   },
   "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": {
    "symbol": "DOGEHELP",
    "time": 1798232679.1321526,
    "entry": 0.0002273,
-   "last_x": 0.66,
+   "last_x": 0.72,
    "max_x": 1.0,
    "min_x": 0.66,
    "result": "stop"
@@ -1367,8 +1371,8 @@
    "symbol": "ZECARD",
    "time": 1798232679.1321526,
    "entry": 0.0001758,
-   "last_x": 1.41,
-   "max_x": 1.41,
+   "last_x": 1.57,
+   "max_x": 1.57,
    "min_x": 1.0,
    "result": "hedef"
   }
