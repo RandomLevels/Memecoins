@@ -1,9 +1,5 @@
 {
  "watch": {
-  "69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP": 1798195633.5978992,
-  "3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump": 1798195633.5978992,
-  "BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump": 1798195633.5978992,
-  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798195633.5978992,
   "AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump": 1798197893.636189,
   "Hysvqx9RJWZgVBf8BEgWgdjTnsKYBHQX6BNhU9DWpump": 1798197893.636189,
   "7gdhmRUeYad9pewzv22hjkfpDA7gWsRaoBCKEsPTXj7Z": 1798197893.636189,
@@ -95,7 +91,12 @@
   "5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump": 1798236879.8252316,
   "7qZxG6ntNkbMmDJM5CEgdcJUqqHGtESGtTEuB6ErWXwr": 1798236879.8252316,
   "DuBughVsUoxAxN4Kd46TTW7JKAHchTVJfpFBzWvRSk53": 1798236879.8252316,
-  "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": 1798236879.8252316
+  "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": 1798236879.8252316,
+  "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki": 1798238946.8477242,
+  "Hg49fZCemYB3uSuHyaD3fWeLP6TANdNXa1ke4cLSGx4S": 1798238946.8477242,
+  "3pY4zef7vD4Qvk7inE9QHbZseCMR2UmEVBwWfo4vpump": 1798238946.8477242,
+  "5ZZJzQjWPmh4cGhwqK8xSHNrvnZEneVfhq7jQfCGpump": 1798238946.8477242,
+  "ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD": 1798238946.8477242
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1344,7 +1345,7 @@
    "symbol": "GOAT",
    "time": 1798226672.0177524,
    "entry": 0.0002387,
-   "last_x": 0.83,
+   "last_x": 1.26,
    "max_x": 1.47,
    "min_x": 0.59,
    "result": "stop"
@@ -1353,7 +1354,7 @@
    "symbol": "wobbles",
    "time": 1798226672.0177524,
    "entry": 0.0003383,
-   "last_x": 0.27,
+   "last_x": 0.38,
    "max_x": 1.0,
    "min_x": 0.27,
    "result": "stop"
@@ -1362,7 +1363,7 @@
    "symbol": "DOGEHELP",
    "time": 1798232679.1321526,
    "entry": 0.0002273,
-   "last_x": 0.72,
+   "last_x": 0.67,
    "max_x": 1.0,
    "min_x": 0.66,
    "result": "stop"
@@ -1371,8 +1372,8 @@
    "symbol": "ZECARD",
    "time": 1798232679.1321526,
    "entry": 0.0001758,
-   "last_x": 1.57,
-   "max_x": 1.57,
+   "last_x": 1.82,
+   "max_x": 1.82,
    "min_x": 1.0,
    "result": "hedef"
   }
