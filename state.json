@@ -1,9 +1,5 @@
 {
  "watch": {
-  "9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump": 1798213052.823213,
-  "AS6hRCSdsypQqM1QaRrcHkLjgNsu2FkjJw4zoUGjiVjh": 1798213052.823213,
-  "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump": 1798213052.823213,
-  "3fg7ZdLyT4jzgWMp8M2d5gFe44fyV88CHf9TzTS4pump": 1798213052.823213,
   "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump": 1798215520.9624453,
   "FYtmzgvspFbjPYXcgZWcX8wnh75jUt9i6zaMK3Gwpump": 1798215520.9624453,
   "ueyui5DGnVkauQ84Fgkwe6hefd6cDP3EgCAz3Eypump": 1798215520.9624453,
@@ -112,7 +108,11 @@
   "2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump": 1798253575.6700783,
   "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": 1798255723.308091,
   "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump": 1798255723.308091,
-  "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump": 1798255723.308091
+  "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump": 1798255723.308091,
+  "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798258466.2466934,
+  "8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump": 1798258466.2466934,
+  "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": 1798258466.2466934,
+  "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump": 1798258466.2466934
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1397,16 +1397,16 @@
    "symbol": "Pepe++",
    "time": 1798251088.1995044,
    "entry": 0.0001771,
-   "last_x": 0.76,
+   "last_x": 0.4,
    "max_x": 1.0,
-   "min_x": 0.74,
+   "min_x": 0.4,
    "result": "stop"
   },
   "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": {
    "symbol": "PEPE++",
    "time": 1798251088.1995044,
    "entry": 0.0001383,
-   "last_x": 0.82,
+   "last_x": 0.92,
    "max_x": 1.26,
    "min_x": 0.82,
    "result": ""
@@ -1415,7 +1415,7 @@
    "symbol": "JellyStocks",
    "time": 1798251088.1995044,
    "entry": 0.0007471,
-   "last_x": 0.79,
+   "last_x": 1.01,
    "max_x": 1.14,
    "min_x": 0.79,
    "result": "stop"
