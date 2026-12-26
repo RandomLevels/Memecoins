@@ -1,8 +1,5 @@
 {
  "watch": {
-  "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump": 1798285173.2215576,
-  "HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump": 1798285173.2215576,
-  "FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ": 1798285173.2215576,
   "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump": 1798287001.3472295,
   "9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump": 1798287001.3472295,
   "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1798287001.3472295,
@@ -123,9 +120,11 @@
   "4utCXva9vLA5cCGtBfKjQWYyASTNzDUC532KvVfhpump": 1798326798.6815813,
   "9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH": 1798326798.6815813,
   "6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4": 1798326798.6815813,
-  "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798326798.6815813,
   "memecFFGPFM2eEumQmLmZyqMNuB4sTchKQ8gKXRUs8y": 1798326798.6815813,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798326798.6815813
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798326798.6815813,
+  "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump": 1798328429.3495991,
+  "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": 1798328429.3495991,
+  "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798328429.3495991
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1509,33 +1508,42 @@
    "symbol": "$1PILLY",
    "time": 1798323299.8180096,
    "entry": 0.0004488,
-   "last_x": 1.14,
-   "max_x": 1.2,
+   "last_x": 1.59,
+   "max_x": 1.59,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   },
   "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump": {
    "symbol": "ZAPP",
    "time": 1798323299.8180096,
    "entry": 0.0005063,
-   "last_x": 0.34,
+   "last_x": 0.0,
    "max_x": 1.06,
-   "min_x": 0.34,
+   "min_x": 0.0,
    "result": "stop"
   },
   "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump": {
    "symbol": "BELIEVE",
    "time": 1798325119.97285,
    "entry": 0.0003235,
-   "last_x": 0.64,
+   "last_x": 0.42,
    "max_x": 1.0,
-   "min_x": 0.64,
+   "min_x": 0.42,
    "result": "stop"
   },
   "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": {
    "symbol": "1SOL",
    "time": 1798326798.6815813,
    "entry": 0.001273,
+   "last_x": 1.27,
+   "max_x": 1.27,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": {
+   "symbol": "$1T",
+   "time": 1798328429.3495991,
+   "entry": 0.0006126,
    "last_x": 1.0,
    "max_x": 1.0,
    "min_x": 1.0,
