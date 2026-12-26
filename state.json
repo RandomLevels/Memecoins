@@ -98,7 +98,12 @@
   "CHxHgaY81GmksN59Mk4EU8MbQbqWn7vpo2E6MoEF6b9z": 1798314719.952981,
   "Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9": 1798314719.952981,
   "i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick": 1798314719.952981,
-  "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798314719.952981
+  "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798314719.952981,
+  "2uz6AaxaJTMvC4XErjjdn26XgebZfKrjEy8KNZ9Npump": 1798316128.9202552,
+  "G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1": 1798316128.9202552,
+  "56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump": 1798316128.9202552,
+  "EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": 1798316128.9202552,
+  "ow9RCNLa1G1AHFkU17FTTRfizdzZUxBoULTVYKwyHan": 1798316128.9202552
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1464,7 +1469,7 @@
    "symbol": "ZANT",
    "time": 1798312854.988545,
    "entry": 0.0003633,
-   "last_x": 1.52,
+   "last_x": 1.43,
    "max_x": 1.52,
    "min_x": 1.0,
    "result": "hedef"
