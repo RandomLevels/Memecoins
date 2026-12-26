@@ -1,6 +1,5 @@
 {
  "watch": {
-  "2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump": 1798279904.271714,
   "HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump": 1798283489.155531,
   "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump": 1798283489.155531,
   "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798283489.155531,
@@ -103,14 +102,19 @@
   "Fx8VB2JJZhVrknewxEHk3ENsEkBgcdKxyFtooobcpump": 1798319735.3320048,
   "8M4gshwXqD66As6Dmjvz6vfZo83cym2skvYDHfDppump": 1798319735.3320048,
   "41AHAeYW6a4yehMFPvfa5DtqaM3BeaE2d6A7VqqBpump": 1798319735.3320048,
-  "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798321568.787515,
   "5N2yHsGD5SjTc1r3RctCrL67LPT8DB7F6pDT9oAvpump": 1798321568.787515,
   "18FX9CMFbnxzK4ijn435Xc9NPX2ooXC6n2sC8iADV94": 1798321568.787515,
   "7GwzRcHTVr7EciqNscynNWxxqcdzKEyD87shNpDrpump": 1798321568.787515,
-  "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump": 1798321568.787515,
   "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798321568.787515,
   "4ti22CaiKtD1WgJoMEx29adbmNtjYYA8c6DNVzhjpump": 1798321568.787515,
-  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798321568.787515
+  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798321568.787515,
+  "5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork": 1798323299.8180096,
+  "2hZVShAcFyGWmCRNPSkekxBhniA1DD6d7CC1K6Nn4LTz": 1798323299.8180096,
+  "9rxQtUxRi32RMzHu3fVf2mhmyHdaqrXi25HsFWEXpump": 1798323299.8180096,
+  "8HtdQkDMbWP9TkwsYpTjnCymRmGvdWUXNu67Xpyjpump": 1798323299.8180096,
+  "GgvdFjV7mHLn6idmPpYduc4S3R4gDn36rjqZMfBuXXX": 1798323299.8180096,
+  "BJ5CHEGjni1qw9DgnpgQqBTRfgXtb4GXKAFVF2J9pump": 1798323299.8180096,
+  "2FNxHLL1zboxtkWLukw7iDvTQZkuRNphKt3zKGk4pump": 1798323299.8180096
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1476,7 +1480,7 @@
    "symbol": "ZANT",
    "time": 1798312854.988545,
    "entry": 0.0003633,
-   "last_x": 1.19,
+   "last_x": 1.35,
    "max_x": 1.52,
    "min_x": 1.0,
    "result": "hedef"
@@ -1489,6 +1493,24 @@
    "max_x": 1.0,
    "min_x": 0.0,
    "result": "stop"
+  },
+  "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": {
+   "symbol": "$1PILLY",
+   "time": 1798323299.8180096,
+   "entry": 0.0004488,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump": {
+   "symbol": "ZAPP",
+   "time": 1798323299.8180096,
+   "entry": 0.0005063,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
