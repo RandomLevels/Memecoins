@@ -1,9 +1,5 @@
 {
  "watch": {
-  "x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z": 1798205665.2073817,
-  "CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump": 1798205665.2073817,
-  "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798205665.2073817,
-  "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech": 1798205665.2073817,
   "ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump": 1798208463.8720748,
   "EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump": 1798210799.7967982,
   "5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump": 1798210799.7967982,
@@ -109,12 +105,14 @@
   "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798244350.5351386,
   "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump": 1798248324.7838683,
   "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": 1798248324.7838683,
-  "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump": 1798248324.7838683,
   "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump": 1798248324.7838683,
   "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump": 1798248324.7838683,
   "k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump": 1798248324.7838683,
   "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": 1798248324.7838683,
-  "HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump": 1798248324.7838683
+  "HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump": 1798248324.7838683,
+  "46H2zqDyuEuighmUD1Yzb84iVmNHWDknCPeUijj3pump": 1798251088.1995044,
+  "5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump": 1798251088.1995044,
+  "5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump": 1798251088.1995044
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1394,6 +1392,33 @@
    "max_x": 2.7,
    "min_x": 1.0,
    "result": "hedef"
+  },
+  "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump": {
+   "symbol": "Pepe++",
+   "time": 1798251088.1995044,
+   "entry": 0.0001771,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": {
+   "symbol": "PEPE++",
+   "time": 1798251088.1995044,
+   "entry": 0.0001383,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
+   "symbol": "JellyStocks",
+   "time": 1798251088.1995044,
+   "entry": 0.0007471,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
