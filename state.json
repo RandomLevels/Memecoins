@@ -1,11 +1,5 @@
 {
  "watch": {
-  "D4Tg3xfsjr7CjqStmefT3wZaif9d9956JHVCu7Zzpump": 1798217870.5061994,
-  "FQJVGwwurbxmnj6L55xMJiXmrVw54wgndEjSfr9zdact": 1798217870.5061994,
-  "6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": 1798217870.5061994,
-  "HCaDqfuQcyBYri3PJs8DNeFURnK9hFPDitqpBiu2pump": 1798219745.0184362,
-  "CKfbYSRC71BzzHEoVmthy8h7V1oeb3iWLyzJEGJ9qnqJ": 1798219745.0184362,
-  "29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump": 1798219745.0184362,
   "7XCeJJ32aXEAuChYWfLxsVg9STr29tvrJ5LUy3Atcray": 1798221605.8121657,
   "7dwDRTZe7NfhqVWbWQG5BcKmXh6Qobcyu1LsxuoJyZ4w": 1798221605.8121657,
   "3gSHjSYxeWdEJmyFqwkab24jLKAFUimkK5QLbHW7W5WD": 1798221605.8121657,
@@ -107,7 +101,8 @@
   "DAVX2aAD5hSarp8xntPYq3XfswYHJqhWGWUsgHKvnda3": 1798260964.7592423,
   "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump": 1798260964.7592423,
   "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump": 1798260964.7592423,
-  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798260964.7592423
+  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798260964.7592423,
+  "CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump": 1798262968.605011
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1401,24 +1396,33 @@
    "symbol": "PEPE++",
    "time": 1798251088.1995044,
    "entry": 0.0001383,
-   "last_x": 0.6,
+   "last_x": 0.34,
    "max_x": 1.26,
-   "min_x": 0.6,
+   "min_x": 0.34,
    "result": "stop"
   },
   "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": {
    "symbol": "JellyStocks",
    "time": 1798251088.1995044,
    "entry": 0.0007471,
-   "last_x": 0.59,
+   "last_x": 0.0,
    "max_x": 1.14,
-   "min_x": 0.59,
+   "min_x": 0.0,
    "result": "stop"
   },
   "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": {
    "symbol": "STARKT",
    "time": 1798260964.7592423,
    "entry": 0.0006709,
+   "last_x": 0.0,
+   "max_x": 1.0,
+   "min_x": 0.0,
+   "result": "stop"
+  },
+  "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": {
+   "symbol": "FMM",
+   "time": 1798262968.605011,
+   "entry": 0.0002194,
    "last_x": 1.0,
    "max_x": 1.0,
    "min_x": 1.0,
