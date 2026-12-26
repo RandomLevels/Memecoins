@@ -60,7 +60,6 @@
   "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798265286.0570087,
   "5223yHRXkkUvp1jjhammddPndzrf81W2yDsPuTGLpump": 1798265286.0570087,
   "13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf": 1798265286.0570087,
-  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798265286.0570087,
   "BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump": 1798265286.0570087,
   "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump": 1798265286.0570087,
   "4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump": 1798268248.5380094,
@@ -76,13 +75,14 @@
   "G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump": 1798273567.846773,
   "J9YbX4cv93K8tWgpybnHGfVvjUR32dUobbvDMo74pump": 1798273567.846773,
   "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa": 1798273567.846773,
-  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": 1798275887.1242688,
   "CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump": 1798275887.1242688,
   "28xZEyvhuDAvW867pvrXmASVM2qJL19EybynGMiAETCH": 1798275887.1242688,
   "H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump": 1798275887.1242688,
   "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump": 1798277882.2250686,
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798277882.2250686,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798277882.2250686
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798277882.2250686,
+  "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": 1798279904.271714,
+  "2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump": 1798279904.271714
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1412,8 +1412,26 @@
    "symbol": "ARRAKEEN",
    "time": 1798275887.1242688,
    "entry": 0.001171,
-   "last_x": 1.22,
+   "last_x": 1.05,
    "max_x": 1.22,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": {
+   "symbol": "FlyTrader",
+   "time": 1798279904.271714,
+   "entry": 0.0002501,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": {
+   "symbol": "Freenet",
+   "time": 1798279904.271714,
+   "entry": 0.0003534,
+   "last_x": 1.0,
+   "max_x": 1.0,
    "min_x": 1.0,
    "result": ""
   }
