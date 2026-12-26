@@ -1,11 +1,5 @@
 {
  "watch": {
-  "QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump": 1798242612.095232,
-  "y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump": 1798242612.095232,
-  "FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump": 1798242612.095232,
-  "9RwRiEAo3aLAC8hyV44gu9RhM2FEQFmyrpKbxbfwpump": 1798242612.095232,
-  "BTiggzoC7hf54GVaEic8D8Ty3BrVhyWw14KwcAnuFZ4N": 1798242612.095232,
-  "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": 1798242612.095232,
   "FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump": 1798244350.5351386,
   "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump": 1798244350.5351386,
   "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798244350.5351386,
@@ -61,14 +55,16 @@
   "6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump": 1798277882.2250686,
   "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798277882.2250686,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798277882.2250686,
-  "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": 1798279904.271714,
   "2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump": 1798279904.271714,
   "HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump": 1798283489.155531,
   "64MWN63e19qaw2HEecX6btUJSSbWwZgrw74bjFVVpump": 1798283489.155531,
   "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798283489.155531,
   "DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump": 1798285173.2215576,
   "HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump": 1798285173.2215576,
-  "FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ": 1798285173.2215576
+  "FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ": 1798285173.2215576,
+  "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump": 1798287001.3472295,
+  "9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump": 1798287001.3472295,
+  "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1798287001.3472295
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1398,8 +1394,8 @@
    "symbol": "ARRAKEEN",
    "time": 1798275887.1242688,
    "entry": 0.001171,
-   "last_x": 1.37,
-   "max_x": 1.37,
+   "last_x": 1.46,
+   "max_x": 1.46,
    "min_x": 1.0,
    "result": "hedef"
   },
@@ -1407,7 +1403,7 @@
    "symbol": "FlyTrader",
    "time": 1798279904.271714,
    "entry": 0.0002501,
-   "last_x": 0.53,
+   "last_x": 0.57,
    "max_x": 1.0,
    "min_x": 0.53,
    "result": "stop"
@@ -1416,10 +1412,19 @@
    "symbol": "Freenet",
    "time": 1798279904.271714,
    "entry": 0.0003534,
-   "last_x": 0.86,
+   "last_x": 0.6,
    "max_x": 1.0,
-   "min_x": 0.63,
+   "min_x": 0.6,
    "result": "stop"
+  },
+  "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": {
+   "symbol": "zMeme",
+   "time": 1798287001.3472295,
+   "entry": 0.0001528,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
