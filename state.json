@@ -1,13 +1,5 @@
 {
  "watch": {
-  "BmuVLw8oz6NZir1y5AHvvGoE2skrwaQyuyCai2F4pump": 1798310609.8102617,
-  "5BFe4bEduq6cmfQyFkVmAZ5QJWHEi6mejQ5deV4qpump": 1798310609.8102617,
-  "G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ": 1798310609.8102617,
-  "E8QzsxUeVsECNSMes6nMJDvJhq45utHD6xvSCw8gpump": 1798310609.8102617,
-  "DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump": 1798310609.8102617,
-  "3fDrVcBtopBc74pEbsVV1MRKddGEWGUYqhbTkRkWpump": 1798310609.8102617,
-  "Cras9L2BU5L3aKATW3hHkY3vsn8f85BiajUjLbujpump": 1798310609.8102617,
-  "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798310609.8102617,
   "8Y67fGx18hnQV439YALb3G4TPqDp9GBuZKdiX2t8pump": 1798312854.988545,
   "73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump": 1798312854.988545,
   "2vpynoTBsJ6WFoyiDuBKfvbTsi55otYMQPbMtvhcPRnT": 1798312854.988545,
@@ -106,14 +98,17 @@
   "89nAuKv4pMhJce78eZGYDy27Wa4LdVcC6e48gLmkpump": 1798344601.6297917,
   "5upB9avRKrQdmXYgyTfmwQo9v1ShMzGkZQyRmUtTpump": 1798347283.0791752,
   "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump": 1798347283.0791752,
-  "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump": 1798347283.0791752,
   "7hA2np5J82TY5FoJ4dKMoaPceQDd1QutYU1iwQKememe": 1798347283.0791752,
   "GcaJTUa5tkmD1MJtBvZHNz47KNCQs2LXb4kVhxkFpump": 1798351771.2467198,
   "4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump": 1798351771.2467198,
   "BBuXPzBvBJ2uNoRFbsvmy5AR3vNiGZCToKbDc8Xpump": 1798351771.2467198,
   "DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump": 1798351771.2467198,
   "EazPeRMzT4fTu5nN6doXHqY8G26ayeQmfGd8GrC7pump": 1798351771.2467198,
-  "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump": 1798351771.2467198
+  "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump": 1798351771.2467198,
+  "FntxLNFEhCooJuowE2NDWWJreHBtpkAN56aKEaahpump": 1798354638.4519002,
+  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798354638.4519002,
+  "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump": 1798354638.4519002,
+  "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP": 1798354638.4519002
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1551,9 +1546,18 @@
    "symbol": "Rogalik",
    "time": 1798349408.2232547,
    "entry": 0.0002533,
-   "last_x": 0.96,
+   "last_x": 0.48,
    "max_x": 1.0,
-   "min_x": 0.96,
+   "min_x": 0.48,
+   "result": "stop"
+  },
+  "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump": {
+   "symbol": "BUNKER",
+   "time": 1798354638.4519002,
+   "entry": 0.0003035,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
    "result": ""
   }
  }
