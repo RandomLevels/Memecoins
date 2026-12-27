@@ -1,10 +1,5 @@
 {
  "watch": {
-  "BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump": 1798305074.4021182,
-  "511uj7mZ76dpfkMKsmsmNg5EHmYvEStBeHt1HFDuXbwP": 1798305074.4021182,
-  "8YMLNyUvyvDYgZp1xiz3JvGdivkXBGK1UfAzk8hgpump": 1798305074.4021182,
-  "EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump": 1798305074.4021182,
-  "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": 1798305074.4021182,
   "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump": 1798306753.123771,
   "3jxnC2TnpyaagRJ56jyNw2xN8UQeTLBp78FKwRRapump": 1798306753.123771,
   "38E7jh4WnUUm1LTcE1hj3DFAwe4hvQV8vbfvshVTpump": 1798306753.123771,
@@ -112,7 +107,6 @@
   "56MLKq7iSQSkc9FBvfYsXGsBF6ZnxnnpRog3aeW6uMhM": 1798341566.1210766,
   "DciB1HmRqp6fnJRzwu2LXCQzZwyHeqd7B8mprBvjfkBU": 1798344601.6297917,
   "81UMKhVgjN5osgBTVJQSWhZrVZ3rwdsMPZZbgnihpump": 1798344601.6297917,
-  "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump": 1798344601.6297917,
   "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump": 1798344601.6297917,
   "FwwZ6pL9ssAaE4sdtCekft6S8QkxvG4rfjmTDhR72RE7": 1798344601.6297917,
   "7axfAkftr1hpqgzfnf4zLKxYDfd8kimt8Erz6Ap2pump": 1798344601.6297917,
@@ -1557,6 +1551,15 @@
    "max_x": 1.16,
    "min_x": 0.0,
    "result": "stop"
+  },
+  "Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump": {
+   "symbol": "Rogalik",
+   "time": 1798349408.2232547,
+   "entry": 0.0002533,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
