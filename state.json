@@ -104,7 +104,10 @@
   "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump": 1798406015.0994425,
   "GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump": 1798406015.0994425,
   "6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd": 1798406015.0994425,
-  "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX": 1798406015.0994425
+  "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX": 1798406015.0994425,
+  "GqvanALKQwGUZQ5CFvsSaf7ny4q65bFNZ7r8qRM1pump": 1798407755.0830913,
+  "CdN73rp8L4vx4G9Pvw3e9ZYSzXrP6cBcnwxo8ou3pump": 1798407755.0830913,
+  "3vb79g8pBveJfApWrRaSPvSziYkq7U2HLs7U9LHUpump": 1798407755.0830913
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1587,7 +1590,7 @@
    "symbol": "PERC",
    "time": 1798394185.078654,
    "entry": 0.0001769,
-   "last_x": 0.24,
+   "last_x": 0.25,
    "max_x": 1.0,
    "min_x": 0.19,
    "result": "stop"
@@ -1596,10 +1599,10 @@
    "symbol": "RUSHPAD",
    "time": 1798406015.0994425,
    "entry": 0.0001883,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.54,
+   "max_x": 1.54,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
