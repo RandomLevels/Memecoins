@@ -1,6 +1,5 @@
 {
  "watch": {
-  "7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump": 1798362474.0938666,
   "CP2kMmXoJ5xVsZZpAXX7gj5ZBWbFWwqGXjqnGNnQpump": 1798364566.023912,
   "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH": 1798364566.023912,
   "8o7gWi9iuFe2bLzdDMjSuYLLbcMSJbKz3FuUPhM2YF4b": 1798364566.023912,
@@ -101,7 +100,11 @@
   "7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump": 1798404119.6550558,
   "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798404119.6550558,
   "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump": 1798404119.6550558,
-  "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump": 1798404119.6550558
+  "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump": 1798404119.6550558,
+  "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump": 1798406015.0994425,
+  "GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump": 1798406015.0994425,
+  "6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd": 1798406015.0994425,
+  "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX": 1798406015.0994425
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1584,10 +1587,19 @@
    "symbol": "PERC",
    "time": 1798394185.078654,
    "entry": 0.0001769,
-   "last_x": 0.19,
+   "last_x": 0.24,
    "max_x": 1.0,
    "min_x": 0.19,
    "result": "stop"
+  },
+  "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
+   "symbol": "RUSHPAD",
+   "time": 1798406015.0994425,
+   "entry": 0.0001883,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
