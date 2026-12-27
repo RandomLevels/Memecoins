@@ -1,11 +1,5 @@
 {
  "watch": {
-  "3BYsH9QPhkdfwgWrT8xpwBC9Qc5XnF1xeyh9gaMV5dp9": 1798293968.2434967,
-  "ER8LzY7Brid2DkdYU1pM66C68UqkkpEGLtrRhEkVpump": 1798293968.2434967,
-  "5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump": 1798293968.2434967,
-  "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": 1798293968.2434967,
-  "EoyBk4D8tRS2wykAQR1D1JyoMZg2XU71JkENr2xJpump": 1798293968.2434967,
-  "E2gioTi95oJ9Ax7DX5amoFr8hqTvSPKftVtqru8Mzhrc": 1798293968.2434967,
   "CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump": 1798295809.9781623,
   "C3inWTEZLfCsKdt2dV2VpwysKk9QoTCsdgXeUJgtcave": 1798295809.9781623,
   "FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump": 1798295809.9781623,
@@ -134,7 +128,11 @@
   "5SDKkjFk9smhixbj6zqyRmdAWcmd8DJkWRCrudS1pump": 1798336143.394853,
   "HhwcP8xaLnZTHyBFZdNzHzRbQkKU5WYEn2AK9CMMpump": 1798336143.394853,
   "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump": 1798336143.394853,
-  "3bu2JcFLAnrDNM4HeXR33TEHqBV2aGpYEFN4K1H6pump": 1798336143.394853
+  "3bu2JcFLAnrDNM4HeXR33TEHqBV2aGpYEFN4K1H6pump": 1798336143.394853,
+  "QNTHvMNPbj2fBVEFmsggwXGjP2xybWDC7FhtDjtJyvK": 1798338638.8534985,
+  "C6BTd1LeNVB33473cYHAc9iGbWdN7GPHKmaEbkuSpump": 1798338638.8534985,
+  "37ZAWhy7Kr3NwHpbGsxPSQ7sLP3JVhpcxuZkx2Skpump": 1798338638.8534985,
+  "5NLQXpXx1yfaZMR1xwPooA4MkNUc7gPk4yudhWyKxqQJ": 1798338638.8534985
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1545,7 +1543,7 @@
    "symbol": "1SOL",
    "time": 1798326798.6815813,
    "entry": 0.001273,
-   "last_x": 0.64,
+   "last_x": 0.71,
    "max_x": 1.52,
    "min_x": 0.64,
    "result": "hedef"
@@ -1554,17 +1552,17 @@
    "symbol": "$1T",
    "time": 1798328429.3495991,
    "entry": 0.0006126,
-   "last_x": 0.39,
+   "last_x": 0.33,
    "max_x": 1.0,
-   "min_x": 0.37,
+   "min_x": 0.33,
    "result": "stop"
   },
   "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump": {
    "symbol": "TORRES",
    "time": 1798336143.394853,
    "entry": 0.0003384,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.16,
+   "max_x": 1.16,
    "min_x": 1.0,
    "result": ""
   }
