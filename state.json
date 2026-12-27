@@ -1,8 +1,5 @@
 {
  "watch": {
-  "3nF5KLCNSE3AKktTc9wzio4ZCftnV7FkNHvEFWMGpump": 1798329939.066314,
-  "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump": 1798329939.066314,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798329939.066314,
   "4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa": 1798333122.9220068,
   "73jVFXgXu6SY77LzsQypt36FVwNtk7NEenQRnXospump": 1798333122.9220068,
   "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump": 1798333122.9220068,
@@ -83,7 +80,10 @@
   "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798372569.1598413,
   "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798372569.1598413,
   "9LGxAeDjMGUy83E7udAaNqWxvfscQau1WEvi8cLPNLtH": 1798372569.1598413,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798372569.1598413
+  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798372569.1598413,
+  "DSK98himxHMAYeCtUztaVRvT726K5ESqmnTCc3jApump": 1798374476.8520236,
+  "6hfgVpG8XgXqsjzNEmUwfNu4oc48cZPRaVdcdED9pump": 1798374476.8520236,
+  "GgyLxhtwM3dH4JUy3mEsEg9teLWSS2Jvb6PW1Te7pump": 1798374476.8520236
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1557,9 +1557,9 @@
    "symbol": "Hedwig",
    "time": 1798368491.5990512,
    "entry": 0.0003953,
-   "last_x": 1.09,
+   "last_x": 0.91,
    "max_x": 1.09,
-   "min_x": 1.0,
+   "min_x": 0.91,
    "result": ""
   }
  }
