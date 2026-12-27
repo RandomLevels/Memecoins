@@ -1,11 +1,5 @@
 {
  "watch": {
-  "GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump": 1798287001.3472295,
-  "9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump": 1798287001.3472295,
-  "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1798287001.3472295,
-  "8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump": 1798289532.5442061,
-  "89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump": 1798289532.5442061,
-  "2KeRyQACSUpvkVQu4aryfT9AQk5ngfPc48PJiN5Apump": 1798289532.5442061,
   "EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP": 1798291887.0904198,
   "EtcXG4pvfv5dcXKvebtJ9iA4ViBskkr5TaZeRCHepump": 1798291887.0904198,
   "96JmupnkaExhPimpzMa6pS32onQuyvkR4WcGqZNZFAce": 1798291887.0904198,
@@ -127,7 +121,17 @@
   "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798328429.3495991,
   "3nF5KLCNSE3AKktTc9wzio4ZCftnV7FkNHvEFWMGpump": 1798329939.066314,
   "H6brrF18CCVjcebqbRAqDqhwMHn1LLXGYXPMtWBYpump": 1798329939.066314,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798329939.066314
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798329939.066314,
+  "4eidqpPhSqeqhCSoRn2zHMU3HvMWzyHdrxFYMHjnpuqa": 1798333122.9220068,
+  "73jVFXgXu6SY77LzsQypt36FVwNtk7NEenQRnXospump": 1798333122.9220068,
+  "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump": 1798333122.9220068,
+  "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump": 1798333122.9220068,
+  "6H6DBgmrXHAJtGB15fhJ1bvEjNxCFnBUfYJDc2Kcpump": 1798333122.9220068,
+  "sF6vCkvbbjh6qWf1DLSZHexg1jsGEaLMp1WM5wRpump": 1798333122.9220068,
+  "H96g9dpHk4LNixKq83eRkj7y4sgf5j7t8EY8vhdPpump": 1798333122.9220068,
+  "H7R1FM34sVxiGcgJ456rza81YLUv8RJjnt3hQiCpSHWg": 1798333122.9220068,
+  "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES": 1798333122.9220068,
+  "5q3gvKtmGhpM7xdckMUoBay4q7tqFD68L6d4UDaVpump": 1798333122.9220068
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1511,7 +1515,7 @@
    "symbol": "$1PILLY",
    "time": 1798323299.8180096,
    "entry": 0.0004488,
-   "last_x": 0.88,
+   "last_x": 1.45,
    "max_x": 1.59,
    "min_x": 0.88,
    "result": "hedef"
@@ -1529,16 +1533,16 @@
    "symbol": "BELIEVE",
    "time": 1798325119.97285,
    "entry": 0.0003235,
-   "last_x": 0.09,
+   "last_x": 0.0,
    "max_x": 1.0,
-   "min_x": 0.09,
+   "min_x": 0.0,
    "result": "stop"
   },
   "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": {
    "symbol": "1SOL",
    "time": 1798326798.6815813,
    "entry": 0.001273,
-   "last_x": 1.52,
+   "last_x": 1.41,
    "max_x": 1.52,
    "min_x": 1.0,
    "result": "hedef"
@@ -1547,9 +1551,9 @@
    "symbol": "$1T",
    "time": 1798328429.3495991,
    "entry": 0.0006126,
-   "last_x": 0.42,
+   "last_x": 0.37,
    "max_x": 1.0,
-   "min_x": 0.42,
+   "min_x": 0.37,
    "result": "stop"
   }
  }
