@@ -89,7 +89,13 @@
   "LhsyZuWwR85JCcuLgjU4KieE1jqTkaAUehFQh75pump": 1798398733.4742992,
   "6eMpGkn5HUmCAVp17Av5embnfS2Vxe2sqLYMKrakpump": 1798398733.4742992,
   "6QbyhA6KzHkvtkpnQGBvT7rnqqu1aDTUFDK5r5Hypump": 1798398733.4742992,
-  "8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump": 1798398733.4742992
+  "8MB6AbxqecuPVJqf8A9RXsgroKewdDrfqXw3mFsspump": 1798398733.4742992,
+  "CybEFhCBq1wWefhRQh3ZHio146PRA3FJ5gL8AzPZpump": 1798400614.664246,
+  "7tz7y4Ew5mcMAre1nwUMBGTqK6ZU5cgxEVURXtcapump": 1798400614.664246,
+  "4aZk4ifky8hy59dZ37LDAr3Ui8qqCkDTSLjhB94STuQu": 1798400614.664246,
+  "FPre1piACEgSvDnxwbxkE5ghnDMZNsjYAcW2romsCH68": 1798400614.664246,
+  "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP": 1798400614.664246,
+  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798400614.664246
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1572,9 +1578,9 @@
    "symbol": "PERC",
    "time": 1798394185.078654,
    "entry": 0.0001769,
-   "last_x": 0.58,
+   "last_x": 0.44,
    "max_x": 1.0,
-   "min_x": 0.55,
+   "min_x": 0.44,
    "result": "stop"
   }
  }
