@@ -1,14 +1,5 @@
 {
  "watch": {
-  "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump": 1798390810.5741851,
-  "2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump": 1798390810.5741851,
-  "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": 1798390810.5741851,
-  "14ewQbPx11xvtDAbc2MU2PfZUTEB2HDgrMgTJJP6adit": 1798390810.5741851,
-  "GLX72EkKtUM5yTbhEu4WtrvcXhhPQzkDwpXHHBkTpump": 1798390810.5741851,
-  "7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump": 1798390810.5741851,
-  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798390810.5741851,
-  "FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": 1798392456.787052,
-  "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump": 1798392456.787052,
   "JCHnGeAnw9g44HfZvQVG8e82gJqRFzCYntu7ccf9pump": 1798394185.078654,
   "CpLpHwLMDZfaDtaYenAgGvEuhZZsWptbGYnr7XPTpump": 1798394185.078654,
   "35Ccv6UMGCMSXmwb3gnu2HCauUwhVu87CBpbcrD5Y7jm": 1798394185.078654,
@@ -98,7 +89,6 @@
   "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": 1798427178.163172,
   "CWwULHy2ufWBMVhYV9NJADwjVbzBFouou2KgyzgXcPCT": 1798430290.4883776,
   "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": 1798430290.4883776,
-  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798430290.4883776,
   "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH": 1798430290.4883776,
   "24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump": 1798430290.4883776,
   "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798430290.4883776,
@@ -110,7 +100,10 @@
   "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": 1798433859.425245,
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798433859.425245,
   "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump": 1798433859.425245,
-  "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo": 1798433859.425245
+  "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo": 1798433859.425245,
+  "7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS": 1798437111.6331756,
+  "DfjXPZWHhYem1Rd7FZgPxKkrU9YDjEpsyXDMHC8buEEE": 1798437111.6331756,
+  "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump": 1798437111.6331756
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1629,7 +1622,7 @@
    "symbol": "CLAVICULAR",
    "time": 1798424284.4917834,
    "entry": 0.0007816,
-   "last_x": 1.25,
+   "last_x": 1.46,
    "max_x": 1.55,
    "min_x": 1.0,
    "result": "hedef"
@@ -1638,8 +1631,17 @@
    "symbol": "RUSHMINE",
    "time": 1798424284.4917834,
    "entry": 0.0004533,
-   "last_x": 1.27,
-   "max_x": 1.27,
+   "last_x": 1.35,
+   "max_x": 1.35,
+   "min_x": 1.0,
+   "result": "hedef"
+  },
+  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
+   "symbol": "2027",
+   "time": 1798437111.6331756,
+   "entry": 0.0002938,
+   "last_x": 1.0,
+   "max_x": 1.0,
    "min_x": 1.0,
    "result": ""
   }
