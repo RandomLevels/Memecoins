@@ -1,7 +1,5 @@
 {
  "watch": {
-  "E9TE8TAoYE6ndYjLnasgFVyCcF6BkJDahoS7F9vqpump": 1798457511.1269586,
-  "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump": 1798457511.1269586,
   "Bww1qHmdwiy3ZgHo56CPnvwzVtqFBGWkRATTgopCpump": 1798460286.4229982,
   "5QoYoGboVbJuiXdqKJ7V1FaxY817LcfJ6YoHTQiDpump": 1798460286.4229982,
   "GxW9QEtBgv52mxQgtNoa5aoF3UpPANb6C3JJRqxfpump": 1798460286.4229982,
@@ -128,7 +126,6 @@
   "DoX5ThvuhBkGWJiNGe7My2nVu9xe84eGAHLLcvQhiSjZ": 1798497201.513883,
   "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798497201.513883,
   "3eQRA8aSJSUSpAi3ERT1DpaUpbzGqmoXLReDbBPgtxsv": 1798499839.4004493,
-  "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": 1798499839.4004493,
   "9QjeTY2GMZrFswdjrkSBNK8KxeFi4p5CNExN7r2zpump": 1798499839.4004493,
   "shitwBX8trhKjHWoi2LcQjYmjHV1uQiVZoDCkBQSdR7": 1798499839.4004493,
   "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH": 1798499839.4004493,
@@ -138,7 +135,16 @@
   "dRqdH1U8jctmAL9EzxFJRhJ5eLP8nDqFxcW4Dijpump": 1798499839.4004493,
   "HuVPid2nseKhpTUxa2SZUxdDYGsqnsmpuzdjVKbapump": 1798499839.4004493,
   "CCh5tWSTzNNtXo6uuiScXGSwRvxrTExdPypzk2Nqpump": 1798499839.4004493,
-  "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798499839.4004493
+  "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798499839.4004493,
+  "Grq4VwKNmYBHhay3Zq6Xcs12ALrCZC33x4qHKSsdpump": 1798502061.35424,
+  "8LCkjZuqDJMt2KsVHwTjHJEzkXqwf98F2KGNk7F3pump": 1798502061.35424,
+  "2thMpTR9yHixm31cZigRffpLyccvhU9B19QCKioqBryK": 1798502061.35424,
+  "Cv1wSqNg8L5PxDrdUV85Z7xPDCgYeGwDj49xG4BpYAWE": 1798502061.35424,
+  "7qA88brwKDj29wfUvvJFn5xD5xBnzmz2p3hvfjqKpump": 1798502061.35424,
+  "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump": 1798502061.35424,
+  "HMtKRnSNNNytqjYrW46DbBD8pHhuD13osr5jMA6mpump": 1798502061.35424,
+  "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump": 1798502061.35424,
+  "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump": 1798502061.35424
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1720,9 +1726,18 @@
    "symbol": "warcoin",
    "time": 1798497201.513883,
    "entry": 0.001367,
-   "last_x": 0.84,
+   "last_x": 0.76,
    "max_x": 1.0,
-   "min_x": 0.84,
+   "min_x": 0.76,
+   "result": "stop"
+  },
+  "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": {
+   "symbol": "CI",
+   "time": 1798502061.35424,
+   "entry": 0.0002456,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
    "result": ""
   }
  }
