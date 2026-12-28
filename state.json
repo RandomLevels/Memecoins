@@ -1,12 +1,5 @@
 {
  "watch": {
-  "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump": 1798406015.0994425,
-  "GbajNrWvBpLZSvEcNngbmKMvGvSVN9XEevsuAZgnpump": 1798406015.0994425,
-  "6DDRce8xnHaoYBbEdWpHjF275rXpVJEVUjvNhJinfctd": 1798406015.0994425,
-  "92Q7ktQq5zUVFMY2NLe68iHMyF9Utz8M2YSwcMeUYqPX": 1798406015.0994425,
-  "GqvanALKQwGUZQ5CFvsSaf7ny4q65bFNZ7r8qRM1pump": 1798407755.0830913,
-  "CdN73rp8L4vx4G9Pvw3e9ZYSzXrP6cBcnwxo8ou3pump": 1798407755.0830913,
-  "3vb79g8pBveJfApWrRaSPvSziYkq7U2HLs7U9LHUpump": 1798407755.0830913,
   "29FzeD86LVYkFZdZmLKGGVWumJczoMmG9ri8643Fpump": 1798409657.5682096,
   "2wKn9CdxUBSrC1hRoUnbHdQiLVg6YmMteDU2uKEoSKH7": 1798409657.5682096,
   "XPxwZEXrrcdMdS52irEXL3qU3oHQjpkEkvLrVJjpump": 1798409657.5682096,
@@ -92,7 +85,14 @@
   "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump": 1798448747.062361,
   "CM8HcX494omKc54prqD9FqB8bz9KCYbWRa8LPitvpump": 1798448747.062361,
   "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": 1798448747.062361,
-  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798448747.062361
+  "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": 1798448747.062361,
+  "BeeEdJyoE32fkeDZk1tn74GTwzfbVnoNMGKzBc6hJkUg": 1798452009.4751282,
+  "Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump": 1798452009.4751282,
+  "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump": 1798452009.4751282,
+  "DYi6ng3Cp5coVcJBQoBRZPHWUYrvjBUCf4U3PJ1Upump": 1798452009.4751282,
+  "H8iMHUPrZJ9skHmfxB1QiKnpQqxWJa9Vu5by9rwpveAi": 1798452009.4751282,
+  "3nPsAgkaEiGRfrvjGqvnsYLgND93a4un4NE4eQg9pump": 1798452009.4751282,
+  "HhVYxDJKzCUiy85Zrw8PoS89w5g58FxH5MtwXoc2pump": 1798452009.4751282
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1638,7 +1638,7 @@
    "symbol": "Max",
    "time": 1798440335.2197895,
    "entry": 0.0003968,
-   "last_x": 0.86,
+   "last_x": 0.93,
    "max_x": 1.0,
    "min_x": 0.86,
    "result": ""
@@ -1647,8 +1647,8 @@
    "symbol": "BONNIE",
    "time": 1798448747.062361,
    "entry": 0.0008066,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.12,
+   "max_x": 1.12,
    "min_x": 1.0,
    "result": ""
   }
