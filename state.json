@@ -1,11 +1,5 @@
 {
  "watch": {
-  "fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump": 1798541996.5536785,
-  "2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump": 1798541996.5536785,
-  "2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump": 1798541996.5536785,
-  "2j4khg1VDiThKnGyyR9LdZfuFsk35B7heQdyCAzWpump": 1798541996.5536785,
-  "CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki": 1798541996.5536785,
-  "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump": 1798541996.5536785,
   "6g6f1k2AGXGGwXfwVugZ5DqzKqP2Dimpa4zPXzQP1yNb": 1798544469.7300966,
   "8imdYLYrBWwxMQK1NzHw2nwUAC6FfvUSbRMaRJ2Tpump": 1798547056.2827048,
   "5MbNjaqrgY3jZHjBPYBtAMeXwGfFs79mkhKiDWkqpump": 1798550909.4870033,
@@ -125,7 +119,10 @@
   "73Gmk5Cwby9SGEL8KcMGiLZ1QFacsvGNYRsCHhn4pump": 1798584185.3269732,
   "6k1CKD3xSFoWm2hGAEpXt1VFvmsDaMwSKZNWVVQEbskt": 1798584185.3269732,
   "12TaWQQ3q7LqCPgEn8zcCwL8NGuuFS9FBuEgtjBkudos": 1798584185.3269732,
-  "Crf3xffxTUd47btqhvYfsLHxedFFpP4DPb6Y6gA6CvNW": 1798584185.3269732
+  "Crf3xffxTUd47btqhvYfsLHxedFFpP4DPb6Y6gA6CvNW": 1798584185.3269732,
+  "BnkUuR8V3rqyDdvEfptLxRWfaipmUYGVym6URLWz4Tm9": 1798586056.6992397,
+  "8AsSsQVYMdGg3pkjLG1ibuYMmyjya5991bCabgjwordy": 1798586056.6992397,
+  "Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump": 1798586056.6992397
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1797,26 +1794,26 @@
    "symbol": "MEME2027",
    "time": 1798582303.9741426,
    "entry": 0.0001933,
-   "last_x": 1.08,
+   "last_x": 0.46,
    "max_x": 1.08,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.46,
+   "result": "stop"
   },
   "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": {
    "symbol": "Max",
    "time": 1798582303.9741426,
    "entry": 0.00109,
-   "last_x": 1.23,
+   "last_x": 0.13,
    "max_x": 1.23,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.13,
+   "result": "stop"
   },
   "7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": {
    "symbol": "QZEC",
    "time": 1798582303.9741426,
    "entry": 0.0009865,
-   "last_x": 1.13,
-   "max_x": 1.13,
+   "last_x": 1.26,
+   "max_x": 1.26,
    "min_x": 1.0,
    "result": ""
   },
@@ -1824,10 +1821,10 @@
    "symbol": "2027",
    "time": 1798582303.9741426,
    "entry": 0.0003723,
-   "last_x": 1.13,
-   "max_x": 1.13,
+   "last_x": 1.62,
+   "max_x": 1.62,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
