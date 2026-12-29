@@ -1,8 +1,5 @@
 {
  "watch": {
-  "4E1mXBasMMVByWQE1rnLy8tZ3mSpKtWxQJ6ondRXpump": 1798539295.4635077,
-  "4PaMZVQvikQqwiUggdsCiWn6hWeHGAK61dRKkSA7pump": 1798539295.4635077,
-  "4Dt735TWZuCvXj6vTr51DGmTb7aeAip1P64RTNG5pump": 1798539295.4635077,
   "fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump": 1798541996.5536785,
   "2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump": 1798541996.5536785,
   "2csPS1eq1fr6fYfdqA1h3uSHEKte62KZU9UCfsqFpump": 1798541996.5536785,
@@ -123,7 +120,12 @@
   "4z8Y6MbTiEkco6zZnwCyeMZKSCjwTYJt59Uz6jQKpump": 1798582303.9741426,
   "ByLM3eZ8Kfbrwy9oCBQVTRic6NdDNXbKrVNizkSpump": 1798582303.9741426,
   "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": 1798582303.9741426,
-  "C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP": 1798582303.9741426
+  "C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP": 1798582303.9741426,
+  "4q1GoqNx1L6JW4P36va252YvvJGgAq1EU6RP6RUZpets": 1798584185.3269732,
+  "73Gmk5Cwby9SGEL8KcMGiLZ1QFacsvGNYRsCHhn4pump": 1798584185.3269732,
+  "6k1CKD3xSFoWm2hGAEpXt1VFvmsDaMwSKZNWVVQEbskt": 1798584185.3269732,
+  "12TaWQQ3q7LqCPgEn8zcCwL8NGuuFS9FBuEgtjBkudos": 1798584185.3269732,
+  "Crf3xffxTUd47btqhvYfsLHxedFFpP4DPb6Y6gA6CvNW": 1798584185.3269732
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1777,26 +1779,26 @@
    "symbol": "2028",
    "time": 1798569890.0676966,
    "entry": 0.0005727,
-   "last_x": 0.23,
+   "last_x": 0.14,
    "max_x": 1.0,
-   "min_x": 0.23,
+   "min_x": 0.14,
    "result": "stop"
   },
   "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump": {
    "symbol": "Wifyear",
    "time": 1798580060.1192827,
    "entry": 0.0002275,
-   "last_x": 0.58,
+   "last_x": 0.01,
    "max_x": 1.0,
-   "min_x": 0.58,
+   "min_x": 0.01,
    "result": "stop"
   },
   "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": {
    "symbol": "MEME2027",
    "time": 1798582303.9741426,
    "entry": 0.0001933,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.08,
+   "max_x": 1.08,
    "min_x": 1.0,
    "result": ""
   },
@@ -1804,8 +1806,8 @@
    "symbol": "Max",
    "time": 1798582303.9741426,
    "entry": 0.00109,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.23,
+   "max_x": 1.23,
    "min_x": 1.0,
    "result": ""
   },
@@ -1813,8 +1815,8 @@
    "symbol": "QZEC",
    "time": 1798582303.9741426,
    "entry": 0.0009865,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.13,
+   "max_x": 1.13,
    "min_x": 1.0,
    "result": ""
   },
@@ -1822,8 +1824,8 @@
    "symbol": "2027",
    "time": 1798582303.9741426,
    "entry": 0.0003723,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.13,
+   "max_x": 1.13,
    "min_x": 1.0,
    "result": ""
   }
