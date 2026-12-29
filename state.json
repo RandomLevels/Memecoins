@@ -1,15 +1,5 @@
 {
  "watch": {
-  "7w9kiCxhwJgYPkRgM6DKfardiGU5KqdDNUoT2j9Ppump": 1798483862.1639793,
-  "hLJ6VjghVkswKktpTb1g5oeg5ndTc5mR3xRptJysUqp": 1798483862.1639793,
-  "8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798483862.1639793,
-  "Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ": 1798483862.1639793,
-  "67aupykxX4EQcMRnZcsqqpo1qcEwhate52CrBJXPpump": 1798483862.1639793,
-  "E76Hhpofwr3v9Ukiv2imXESmgXaLCUyhs4yefrcypump": 1798483862.1639793,
-  "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump": 1798483862.1639793,
-  "3EqWzHWKR6cKxrwYp6joD5nz2s7T1v4HCodBHdnQavvi": 1798483862.1639793,
-  "HyRRohQmwar6VXj1PdfTvEwo4KYt7JjcXerwYiBspump": 1798483862.1639793,
-  "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump": 1798483862.1639793,
   "8Pm76xQ49QZJLmFeLtQkpbicnwHvjb9LkKr4acgdpump": 1798486398.878923,
   "6NoodZAZMNnRQdXnsRrGT9N56Drb4Wmho8fv47kzpump": 1798486398.878923,
   "C4AvwVyGvDbC3XovuL4yEd2crkSupAwFL9f6RC7jpump": 1798486398.878923,
@@ -131,7 +121,14 @@
   "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798524874.3452325,
   "XAiGFgW23CgFbACbd63wWcyoxsuqLh8LzeGtUsApump": 1798524874.3452325,
   "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP": 1798524874.3452325,
-  "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump": 1798524874.3452325
+  "CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump": 1798524874.3452325,
+  "3ztqtg5hKVsPt4pE8UAADDi85dpW2QHo9Wc9PKfgpump": 1798529573.9774303,
+  "DJNbZUgNXMSA95QXewinECHmg8Nj6ZLWUYm6KZw9pump": 1798529573.9774303,
+  "4HHfbuYY3YBYnykZCDrxbzjDcDJSFaaMEHoDqAcR2YuJ": 1798529573.9774303,
+  "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798529573.9774303,
+  "93NeHnJgSUB8MGpm8sQqVSPYq6drCH4xTaNcN1FUpump": 1798529573.9774303,
+  "GW4MHrrNrK8FinapG8BM1FSkQyH33zWVX64RfzjCHKDf": 1798529573.9774303,
+  "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP": 1798529573.9774303
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1731,16 +1728,16 @@
    "symbol": "SUCHIR",
    "time": 1798520098.1293797,
    "entry": 0.0004103,
-   "last_x": 1.07,
+   "last_x": 0.55,
    "max_x": 1.07,
-   "min_x": 1.0,
-   "result": ""
+   "min_x": 0.55,
+   "result": "stop"
   },
   "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
    "symbol": "SI",
    "time": 1798520098.1293797,
    "entry": 0.0002843,
-   "last_x": 1.19,
+   "last_x": 1.02,
    "max_x": 1.19,
    "min_x": 1.0,
    "result": ""
@@ -1749,10 +1746,19 @@
    "symbol": "TERREVA",
    "time": 1798520098.1293797,
    "entry": 0.0002747,
-   "last_x": 0.34,
+   "last_x": 0.01,
    "max_x": 1.0,
-   "min_x": 0.34,
+   "min_x": 0.01,
    "result": "stop"
+  },
+  "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": {
+   "symbol": "QUANT",
+   "time": 1798529573.9774303,
+   "entry": 0.000284,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
