@@ -128,10 +128,17 @@
   "8djL73pAGMmHP4oXauPBHSoVJardSEz42xACJY5jc3bm": 1798588007.2953925,
   "4uraqLajEmREGJwtaA4QW4FuwzowR413wc5zJJB8crau": 1798588007.2953925,
   "29YBtdQhUKMSQEJ6QDEcY4RtmE7UW3PLwxA3kznZpump": 1798588007.2953925,
-  "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798588007.2953925,
   "8JEtEq7VFS5wugFPyZDeHTB9GVgDVWuCfdfcF716pump": 1798588007.2953925,
   "6rjhs7CcePisUMsx15AjsytfPMdLrNz9F8NGN2HsLeep": 1798588007.2953925,
-  "8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump": 1798588007.2953925
+  "8XpyXJt2gSvsunwWbQxRRfUbrj4RLFVsJwqAR57Qpump": 1798588007.2953925,
+  "4W4tVm9EFc4aqDu7HxcDKqVNfNogsrVrLX2WY3ozpump": 1798589872.915517,
+  "9D33uDuQXxEcqo1xoNUPdoJrxwgChgYqTwqPJ4zBpump": 1798589872.915517,
+  "4R9zQwkdNHEVN4BmnL7uutDu3aUPKNALhigskeompump": 1798589872.915517,
+  "4Yfo9pGahNAJQ8HxFu9K5651NfuYkPRQWhHitBDHpump": 1798589872.915517,
+  "2SPtjCi3Tq9e8SweGKkHrmhpp7TGYYXDJf84A7zM9UEX": 1798589872.915517,
+  "13UqMBNgqsXKCcMcevJ8wbsMrW6Jopr1zC2kFoHFgoat": 1798589872.915517,
+  "3ctUi5784TQPkgncfFKYbvik8HbicYYCVYniztXX2djF": 1798589872.915517,
+  "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump": 1798589872.915517
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1803,7 +1810,7 @@
    "symbol": "MEME2027",
    "time": 1798582303.9741426,
    "entry": 0.0001933,
-   "last_x": 0.66,
+   "last_x": 0.59,
    "max_x": 1.08,
    "min_x": 0.46,
    "result": "stop"
@@ -1812,7 +1819,7 @@
    "symbol": "Max",
    "time": 1798582303.9741426,
    "entry": 0.00109,
-   "last_x": 1.09,
+   "last_x": 0.85,
    "max_x": 1.23,
    "min_x": 0.13,
    "result": "stop"
@@ -1821,19 +1828,28 @@
    "symbol": "QZEC",
    "time": 1798582303.9741426,
    "entry": 0.0009865,
-   "last_x": 0.99,
+   "last_x": 0.95,
    "max_x": 1.26,
-   "min_x": 0.99,
+   "min_x": 0.95,
    "result": ""
   },
   "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump": {
    "symbol": "2027",
    "time": 1798582303.9741426,
    "entry": 0.0003723,
-   "last_x": 0.96,
+   "last_x": 1.29,
    "max_x": 1.62,
    "min_x": 0.96,
    "result": "hedef"
+  },
+  "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": {
+   "symbol": "Claudinator",
+   "time": 1798589872.915517,
+   "entry": 0.001243,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
