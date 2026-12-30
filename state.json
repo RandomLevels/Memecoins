@@ -1,13 +1,5 @@
 {
  "watch": {
-  "EJ5vQemFoSWAhSDLM3xMTcKwJWPuB4YyoFQJgWjcUHdK": 1798567222.5052962,
-  "GTBFUV7gVB2Egxt5kaFgtSX27tffB5p1gHjD8mHppump": 1798567222.5052962,
-  "4FH8aSt6vWwVLv5VWd7pEKL487PxBbh98B1dTHFupump": 1798567222.5052962,
-  "71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump": 1798567222.5052962,
-  "DzgheiUqbTPyT1HAH8m3Qc4wdSVtW3bPAa3Sv4Qhpump": 1798567222.5052962,
-  "EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump": 1798567222.5052962,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798567222.5052962,
-  "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798567222.5052962,
   "78SUoThKCPZtEDp1g5C42dnE3KpGziu1D7jiUFjupump": 1798569890.0676966,
   "4hwfp4DSSBY6td6goZbuXdjwizvaFhYGdCBwBumwpump": 1798569890.0676966,
   "aDMZjExA8TzVa3icbNCVDu9pnYKAxLcxwrgyywppump": 1798569890.0676966,
@@ -148,8 +140,14 @@
   "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump": 1798608774.7693217,
   "GAmqJcvYeJx1bt8X5XcetNMjPKQVz2zYz4L31etNpump": 1798608774.7693217,
   "49jvE5bkbzj35QHrYxPdksatoPfbWB5kPGbGFeKvpump": 1798608774.7693217,
-  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798608774.7693217,
-  "2rLR6D4kNN3qhuv5e3jJFkjA8JF5ALex6rRX6jPupump": 1798608774.7693217
+  "2rLR6D4kNN3qhuv5e3jJFkjA8JF5ALex6rRX6jPupump": 1798608774.7693217,
+  "Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump": 1798611673.0987008,
+  "9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump": 1798611673.0987008,
+  "4jsoKVbHXgb2ywD9dnHUwwPXSGxTeSB81XmDSzx3pump": 1798611673.0987008,
+  "2c9P1qnDdtaQs14RVawFotDaJ5Rzv6KwpRdjKPRPpump": 1798611673.0987008,
+  "Y5hGU8e72NczgzcLhTF6zkqSHKH9hLaycBtjhXDpump": 1798611673.0987008,
+  "8H8kDNvzMnosKwNsbv1m7ce2AyZZucnWh4bJWfX2pump": 1798611673.0987008,
+  "hDpn6kRdqTn6AgdDc1UAgL6uhjjjfpXPJh7hLqnpump": 1798611673.0987008
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1861,6 +1859,15 @@
    "max_x": 1.0,
    "min_x": 0.32,
    "result": "stop"
+  },
+  "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
+   "symbol": "AINN",
+   "time": 1798611673.0987008,
+   "entry": 0.0003043,
+   "last_x": 1.0,
+   "max_x": 1.0,
+   "min_x": 1.0,
+   "result": ""
   }
  }
 }
