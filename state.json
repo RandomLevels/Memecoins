@@ -106,7 +106,10 @@
   "EV5FEAbD9Fj1riMhoN5duyQYQdtooABoQJBCdRSfpump": 1798752555.1154306,
   "BSGwzHfZsxFKCihMK8AQszJ7WFe6humSWtRhfY4epump": 1798752555.1154306,
   "P26io37Xxh1kDjGXKpcU67e3c6ZECKS21bWoeMNpump": 1798752555.1154306,
-  "27oigFPt9uXqDYkMETm1KBwwMrAvrk4XtsbKJgT9pump": 1798752555.1154306
+  "27oigFPt9uXqDYkMETm1KBwwMrAvrk4XtsbKJgT9pump": 1798752555.1154306,
+  "AJwkZbmcFvs1JDoC1u9B54LyiqsEpcJa6AZkSu1Npump": 1798754685.4083047,
+  "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump": 1798754685.4083047,
+  "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798754685.4083047
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1931,7 +1934,7 @@
    "symbol": "Optimi",
    "time": 1798750726.7045376,
    "entry": 0.0001681,
-   "last_x": 0.22,
+   "last_x": 0.6,
    "max_x": 1.0,
    "min_x": 0.22,
    "result": "stop"
