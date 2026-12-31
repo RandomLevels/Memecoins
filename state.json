@@ -1,10 +1,5 @@
 {
  "watch": {
-  "DjogZNkPkirfXWRwdi1MJk1hkKAe2yo6FihAheMspump": 1798631947.3885255,
-  "Cek3nCGzp74zvH45VAHxP1HU7Tfvwpm2waQaRFuPpump": 1798631947.3885255,
-  "7x1moYe83xR7ShFrbJNkiZNyh1eNGvszRKskMXPqfXMN": 1798631947.3885255,
-  "orr5KU654EFv7RuykHMPBKgSG7XyEVsZMXTeGi4pump": 1798631947.3885255,
-  "4YMTFM7xstnRqUGFLwZURQ42wW737rbCMV5reG7sSJsf": 1798631947.3885255,
   "Z2R1JKCqToNKqzWxzWosuarkSnmQo3R3xRTxvgipump": 1798634581.1513653,
   "9b3dEFfBrpFw24CNa57o6VLkgyKB7KF4gLmBYmPcpump": 1798634581.1513653,
   "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798634581.1513653,
@@ -116,11 +111,14 @@
   "GYFeybQkR9nw2MkCbq7WmeiNdwBTyGikAnPSvuT4pump": 1798672979.9138267,
   "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798672979.9138267,
   "DQpwL8wSFpkWwrwFhyty1oSUk3yLDHSanzJScXUGpump": 1798674868.077278,
-  "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": 1798674868.077278,
   "64w6jQJB96x9TMTeLgu5pC3rTGwdtAKXQQXHs6E6CURV": 1798674868.077278,
   "vE6joLEedq58feSREL45u7goFtMVpiymjdHZ23ypump": 1798674868.077278,
   "GWxyKDVcSq6w5atuTbnhrpaq4WPVCYU524ypMm9vpump": 1798674868.077278,
-  "HkRm2ivuWdv6efP6Km2jADvniWzcpY15ycUmWHKnpump": 1798674868.077278
+  "HkRm2ivuWdv6efP6Km2jADvniWzcpY15ycUmWHKnpump": 1798674868.077278,
+  "HTXXNGjyhNLnvzeqWE3G32aKKja6La37dYYWnewspump": 1798676734.0847936,
+  "2qpaM6Fqf7YGb9dwKrpQYGYwPSfKrqrVCQUioDP4pump": 1798676734.0847936,
+  "Ae4KdNwUQoZsReV2D4cVLx6gt2sq1Mg34w8HdP63tumH": 1798676734.0847936,
+  "AvbQPxJqXhi7btA87LggTdnvVaeKhQHChpScqULwP9WW": 1798676734.0847936
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1873,16 +1871,16 @@
    "symbol": "PNN",
    "time": 1798664432.2611775,
    "entry": 0.0002159,
-   "last_x": 0.31,
+   "last_x": 0.19,
    "max_x": 1.0,
-   "min_x": 0.2,
+   "min_x": 0.19,
    "result": "stop"
   },
   "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump": {
    "symbol": "Max",
    "time": 1798671181.6846128,
    "entry": 0.0003138,
-   "last_x": 1.45,
+   "last_x": 0.73,
    "max_x": 1.45,
    "min_x": 0.62,
    "result": "stop"
@@ -1891,8 +1889,17 @@
    "symbol": "POPEMAX",
    "time": 1798672979.9138267,
    "entry": 0.0004467,
-   "last_x": 1.03,
-   "max_x": 1.03,
+   "last_x": 1.08,
+   "max_x": 1.08,
+   "min_x": 1.0,
+   "result": ""
+  },
+  "6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump": {
+   "symbol": "MM",
+   "time": 1798676734.0847936,
+   "entry": 0.0003193,
+   "last_x": 1.0,
+   "max_x": 1.0,
    "min_x": 1.0,
    "result": ""
   }
