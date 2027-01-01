@@ -1,8 +1,5 @@
 {
  "watch": {
-  "9UHaPbDqQaWQARsHpAPLDYT6NEhQjh5mfdonJaEppump": 1798779063.3071234,
-  "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump": 1798779063.3071234,
-  "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": 1798779063.3071234,
   "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump": 1798782162.8267074,
   "yqi8nCZGrGAQQBTSSXgjvqcJxDMKoTBk7NJT2Bkpump": 1798782162.8267074,
   "9H8iVVQycrmhMRQTFie6ZrdUgid8iye7Z78pJrn8pump": 1798782162.8267074,
@@ -88,7 +85,18 @@
   "4b9gdWKwgGEDndcgtPptxQVFNpzaDnLqB5HcW3vXpump": 1798820610.9202995,
   "6PgQTnhQUUfyMC5HKcu7uyobKDKyEZ2mFYJo7R4sQr4c": 1798820610.9202995,
   "4b7GGGJdHuBXE2zPUNaAqddYZmzZxK8Yp2xMNNU1pump": 1798820610.9202995,
-  "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": 1798820610.9202995
+  "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": 1798820610.9202995,
+  "AnHroHPsMvHEKEQBwhS59p28hTyiKTr2F6CuGLfK8Ncw": 1798823075.1711981,
+  "2DK1Erg2ZyX7Ebt64TyUMJJZjHNx3ejhXkwEpLeyqcfF": 1798823075.1711981,
+  "8N9BMyw3P6QXNFZNoSRkXseCt6vaNodASrGQS1y3pump": 1798823075.1711981,
+  "FZE3KBbVbpFUUEm3XcXfi57hfaHgVHaZwHgrv2iopump": 1798823075.1711981,
+  "D9mJ8z4Ky4rV6yc1wUMyd2BqKKf2R5gy729rw7xspump": 1798823075.1711981,
+  "8sK57UpDRa7Yh6oVHWqc7HajpZJmEEEiPbNpYFuvpump": 1798823075.1711981,
+  "CVvgpaLyauK5HiEATCtEHzRsApToAGqZZHEgcMM3pump": 1798823075.1711981,
+  "82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump": 1798823075.1711981,
+  "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW": 1798823075.1711981,
+  "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump": 1798823075.1711981,
+  "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ": 1798823075.1711981
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1940,8 +1948,8 @@
    "symbol": "DIABLO",
    "time": 1798812396.9691556,
    "entry": 0.000144,
-   "last_x": 3.63,
-   "max_x": 3.63,
+   "last_x": 3.67,
+   "max_x": 3.67,
    "min_x": 0.59,
    "result": "stop"
   },
@@ -1949,19 +1957,19 @@
    "symbol": "MARGARET",
    "time": 1798820610.9202995,
    "entry": 0.0001905,
-   "last_x": 1.0,
+   "last_x": 0.9,
    "max_x": 1.0,
-   "min_x": 1.0,
+   "min_x": 0.9,
    "result": ""
   },
   "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump": {
    "symbol": "GG",
    "time": 1798820610.9202995,
    "entry": 0.0001929,
-   "last_x": 1.0,
-   "max_x": 1.0,
+   "last_x": 1.69,
+   "max_x": 1.69,
    "min_x": 1.0,
-   "result": ""
+   "result": "hedef"
   }
  }
 }
