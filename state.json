@@ -96,7 +96,11 @@
   "82dJaCMmxG7zd3MKrbAQvX1yHKnTvmE1BueviX9npump": 1798823075.1711981,
   "F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW": 1798823075.1711981,
   "Hd8tEA6exR8qDbVqvKWELvNTr15pUMVBpXQHoe3ypump": 1798823075.1711981,
-  "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ": 1798823075.1711981
+  "6KyeVZzxeWdtkPSPisnvqbZva5VwmkfXihvweQdrXqyQ": 1798823075.1711981,
+  "YuitYfFBNiFx29bJmiAYRDuX2mD8SJbK6TFovz5Bnqe": 1798825046.4641118,
+  "Cb2mF664Fqza172i5Sr2kmMeDYKSu2uHNBaG2zZJpump": 1798825046.4641118,
+  "JADvpSz2Q8SCtyc4EyHXGbxCtUWzEpGaPVttJHUbpump": 1798825046.4641118,
+  "417uhF4Jzijpuj6AbXMbVk9he8JzDcS3LBY41sfgpump": 1798825046.4641118
  },
  "alerts": {
   "abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump": {
@@ -1948,8 +1952,8 @@
    "symbol": "DIABLO",
    "time": 1798812396.9691556,
    "entry": 0.000144,
-   "last_x": 3.67,
-   "max_x": 3.67,
+   "last_x": 3.68,
+   "max_x": 3.68,
    "min_x": 0.59,
    "result": "stop"
   },
@@ -1957,16 +1961,16 @@
    "symbol": "MARGARET",
    "time": 1798820610.9202995,
    "entry": 0.0001905,
-   "last_x": 0.9,
+   "last_x": 0.72,
    "max_x": 1.0,
-   "min_x": 0.9,
-   "result": ""
+   "min_x": 0.72,
+   "result": "stop"
   },
   "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump": {
    "symbol": "GG",
    "time": 1798820610.9202995,
    "entry": 0.0001929,
-   "last_x": 1.69,
+   "last_x": 1.07,
    "max_x": 1.69,
    "min_x": 1.0,
    "result": "hedef"
